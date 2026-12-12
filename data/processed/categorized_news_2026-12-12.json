@@ -1,0 +1,2813 @@
+{
+  "policy": [
+    {
+      "id": "news_f063ffa7af7f",
+      "title": "NorthWest Copper Announces Results of 2026 AGM",
+      "content": "TORONTO, Dec. 11, 2026 (GLOBE NEWSWIRE) -- NorthWest Copper Corp. (“NorthWest” or the “Company”) (TSXV: NWST) is pleased to announce the results of voting",
+      "url": "https://biztoc.com/x/da1d6bae60d17d95",
+      "source": "Biztoc.com",
+      "source_type": "news",
+      "author": null,
+      "published_at": "2026-12-11T12:09:46Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Biztoc.com"
+        },
+        "author": null,
+        "title": "NorthWest Copper Announces Results of 2026 AGM",
+        "description": "TORONTO, Dec. 11, 2026 (GLOBE NEWSWIRE) -- NorthWest Copper Corp. (“NorthWest” or the “Company”) (TSXV: NWST) is pleased to announce the results of voting",
+        "url": "https://biztoc.com/x/da1d6bae60d17d95",
+        "urlToImage": "https://biztoc.com/cdn/996/og.png",
+        "publishedAt": "2026-12-11T12:09:46Z",
+        "content": "TORONTO, Dec. 11, 2026 (GLOBE NEWSWIRE) -- NorthWest Copper Corp. (NorthWest or the Company) (TSXV: NWST) is pleased to announce the results of voting\r\nThis story appeared on financialpost.com, 2026-… [+14 chars]",
+        "priority_weight": 1.5,
+        "search_keyword": "Copper",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.5,
+      "mentioned_companies": [
+        "Copper"
+      ],
+      "importance_score": 5,
+      "ai_summary": "",
+      "business_relevance": 1.0,
+      "relevance_reason": "",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "",
+      "impact_type": [],
+      "industry_action": "",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_c0d8827545a0",
+      "title": "Washington state judge rules Coinbase staking is not a security",
+      "content": "A Washington administrative law judge ruled in favor of Coinbase in a staking enforcement case dating back to June 2023, though the ruling is not final.",
+      "url": "https://cointelegraph.com/news/washington-judge-rules-coinbase-staking-service-not-securities",
+      "source": "Cointelegraph",
+      "source_type": "news",
+      "author": "Cointelegraph by Zoltan Vardai",
+      "published_at": "2026-12-11T09:14:53Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by Zoltan Vardai",
+        "title": "Washington state judge rules Coinbase staking is not a security",
+        "description": "A Washington administrative law judge ruled in favor of Coinbase in a staking enforcement case dating back to June 2023, though the ruling is not final.",
+        "url": "https://cointelegraph.com/news/washington-judge-rules-coinbase-staking-service-not-securities",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9J1JRZP0MSD8QX0DQSQTF5F/hi-the-action-against-coinbase-is-bad-news-2-1280x853.webp",
+        "publishedAt": "2026-12-11T09:14:53Z",
+        "content": "An administrative law judge in Washington state ruled Thursday that Coinbases crypto staking service does not constitute a securities offering under state law, siding with the exchange in an enforcem… [+2944 chars]",
+        "priority_weight": 1.0,
+        "search_keyword": "stablecoin",
+        "source_quality": "high"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [
+        "Coinbase"
+      ],
+      "importance_score": 7,
+      "ai_summary": "华盛顿州法官裁定Coinbase的质押不是证券。",
+      "business_relevance": 0.7,
+      "relevance_reason": "涉及加密货币监管",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "high",
+      "impact_type": [
+        "监管影响",
+        "市场趋势"
+      ],
+      "industry_action": "关注监管动态，评估影响。",
+      "industry_subcategory": "custody_mpc_risk",
+      "industry_subcategory_name": "托管与风险"
+    },
+    {
+      "id": "news_e911efe0f089",
+      "title": "Morning Minute: Crypto’s Race to Post-Quantum Accelerates",
+      "content": "Coinbase shared new details on its post-quantum plans, and Ethereum devs are sacrificing roadmap features to push post-quantum faster.",
+      "url": "https://decrypt.co/385003/morning-minute-cryptos-race-to-post-quantum-accelerates",
+      "source": "Decrypt",
+      "source_type": "news",
+      "author": "Tyler Warner",
+      "published_at": "2026-12-11T13:33:44Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Decrypt"
+        },
+        "author": "Tyler Warner",
+        "title": "Morning Minute: Crypto’s Race to Post-Quantum Accelerates",
+        "description": "Coinbase shared new details on its post-quantum plans, and Ethereum devs are sacrificing roadmap features to push post-quantum faster.",
+        "url": "https://decrypt.co/385003/morning-minute-cryptos-race-to-post-quantum-accelerates",
+        "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2026/04/quantum-decrypt-style-gID_7.jpg",
+        "publishedAt": "2026-12-11T13:33:44Z",
+        "content": "Morning Minute is a daily newsletter written by Tyler Warner. The analysis and opinions expressed are his own and do not necessarily reflect those of Decrypt. And check out our daily news show 'FOMO … [+6671 chars]",
+        "priority_weight": 1.0,
+        "search_keyword": "stablecoin",
+        "source_quality": "high"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [],
+      "importance_score": 7,
+      "ai_summary": "加密行业在后量子技术方面加速发展。",
+      "business_relevance": 0.5,
+      "relevance_reason": "提到加密技术发展",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "技术发展",
+        "市场趋势"
+      ],
+      "industry_action": "关注后量子技术对安全性的影响。",
+      "industry_subcategory": "regulation_licensing",
+      "industry_subcategory_name": "监管牌照"
+    },
+    {
+      "id": "news_841e432893cd",
+      "title": "FDIC board approves final rule implementing GENIUS Act for payment stablecoins",
+      "content": "The rule mandates 1:1 reserve backing, a two-day redemption window, and corporate deposit insurance treatment for stablecoin reserves.",
+      "url": "https://biztoc.com/x/763d12db8d2a78a6",
+      "source": "Biztoc.com",
+      "source_type": "news",
+      "author": null,
+      "published_at": "2026-12-11T09:24:11Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Biztoc.com"
+        },
+        "author": null,
+        "title": "FDIC board approves final rule implementing GENIUS Act for payment stablecoins",
+        "description": "The rule mandates 1:1 reserve backing, a two-day redemption window, and corporate deposit insurance treatment for stablecoin reserves.",
+        "url": "https://biztoc.com/x/763d12db8d2a78a6",
+        "urlToImage": "https://cdn.biztoc.com/763d12db8d2a78a6_s.webp",
+        "publishedAt": "2026-12-11T09:24:11Z",
+        "content": "The rule mandates 1:1 reserve backing, a two-day redemption window, and corporate deposit insurance treatment for stablecoin reserves.\r\nThis story appeared on theblock.co, 2026-12-11 09:10:43.",
+        "priority_weight": 1.0,
+        "search_keyword": "stablecoin",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.9,
+      "mentioned_companies": [],
+      "importance_score": 8,
+      "ai_summary": "FDIC批准稳定币支付相关的最终规则。",
+      "business_relevance": 0.9,
+      "relevance_reason": "涉及稳定币监管政策",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "high",
+      "impact_type": [
+        "监管影响",
+        "市场趋势",
+        "竞争格局"
+      ],
+      "industry_action": "关注稳定币监管动态，调整合规策略。",
+      "industry_subcategory": "stablecoin_payments",
+      "industry_subcategory_name": "稳定币支付"
+    },
+    {
+      "id": "news_59b3578ded29",
+      "title": "Greenlane Announces Review of Strategic Alternatives",
+      "content": "Strongly Positioned with Approximately $7.5 Million in Cash and Stablecoin Instruments and Approximately $6.1 Million in Digital Assets; No Long-Term",
+      "url": "https://biztoc.com/x/5f0fdcf39b2c5451",
+      "source": "Biztoc.com",
+      "source_type": "news",
+      "author": null,
+      "published_at": "2026-12-11T14:09:59Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Biztoc.com"
+        },
+        "author": null,
+        "title": "Greenlane Announces Review of Strategic Alternatives",
+        "description": "Strongly Positioned with Approximately $7.5 Million in Cash and Stablecoin Instruments and Approximately $6.1 Million in Digital Assets; No Long-Term",
+        "url": "https://biztoc.com/x/5f0fdcf39b2c5451",
+        "urlToImage": "https://biztoc.com/cdn/996/og.png",
+        "publishedAt": "2026-12-11T14:09:59Z",
+        "content": "Strongly Positioned with Approximately $7.5 Million in Cash and Stablecoin Instruments and Approximately $6.1 Million in Digital Assets; No Long-Term\r\nThis story appeared on financialpost.com, 2026-1… [+13 chars]",
+        "priority_weight": 1.0,
+        "search_keyword": "stablecoin",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.7,
+      "mentioned_companies": [],
+      "importance_score": 5,
+      "ai_summary": "Greenlane 正在审查战略选择。",
+      "business_relevance": 0.5,
+      "relevance_reason": "一般加密货币新闻",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "市场趋势"
+      ],
+      "industry_action": "关注市场动态以调整战略。",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_ba81a47c057b",
+      "title": "FDIC Stablecoin Regulation Drops a Yield Test but Keeps the Interest Ban",
+      "content": "The FDIC approved its final GENIUS Act rule on Dec. 10, removing a proposed yield presumption, confirming no pass-through insurance and setting 2-day redemptions.",
+      "url": "https://www.dcforecasts.com/bitcoin-news/fdic-stablecoin-regulation-final-rule-yield/",
+      "source": "Dcforecasts.com",
+      "source_type": "news",
+      "author": "Andrew",
+      "published_at": "2026-12-11T02:45:07Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Dcforecasts.com"
+        },
+        "author": "Andrew",
+        "title": "FDIC Stablecoin Regulation Drops a Yield Test but Keeps the Interest Ban",
+        "description": "The FDIC approved its final GENIUS Act rule on Dec. 10, removing a proposed yield presumption, confirming no pass-through insurance and setting 2-day redemptions.",
+        "url": "https://www.dcforecasts.com/bitcoin-news/fdic-stablecoin-regulation-final-rule-yield/",
+        "urlToImage": "https://www.dcforecasts.com/wp-content/uploads/2026/12/fdic-stablecoin-regulation-final-rule-yield.webp",
+        "publishedAt": "2026-12-11T02:45:07Z",
+        "content": "Stablecoin regulation for US banks is now written down. The FDIC board approved its final GENIUS Act rule on Wednesday, Dec. 10, and dropped one piece of its own proposal along the way.\r\nThe rule let… [+6140 chars]",
+        "priority_weight": 1.0,
+        "search_keyword": "stablecoin",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.9,
+      "mentioned_companies": [],
+      "importance_score": 7,
+      "ai_summary": "FDIC稳定币监管政策更新，影响行业发展。",
+      "business_relevance": 0.7,
+      "relevance_reason": "涉及稳定币监管",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "high",
+      "impact_type": [
+        "监管影响",
+        "市场趋势"
+      ],
+      "industry_action": "关注监管动态，调整合规策略。",
+      "industry_subcategory": "regulation_licensing",
+      "industry_subcategory_name": "监管牌照"
+    },
+    {
+      "id": "news_ba8b57ad9f0d",
+      "title": "The GENIUS Act has opened an unexpected opportunity for banks issuing stablecoins",
+      "content": "The rule keeps some subsidiary exposures out of asset measures and gives supervisors room to intervene if banks try to inflate their ratios.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst i…",
+      "url": "https://cryptoslate.com/the-genius-act-has-opened-an-unexpected-opportunity-for-banks-issuing-stablecoins/",
+      "source": "CryptoSlate",
+      "source_type": "news",
+      "author": "Gino Matos",
+      "published_at": "2026-12-11T11:50:20Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "CryptoSlate"
+        },
+        "author": "Gino Matos",
+        "title": "The GENIUS Act has opened an unexpected opportunity for banks issuing stablecoins",
+        "description": "The rule keeps some subsidiary exposures out of asset measures and gives supervisors room to intervene if banks try to inflate their ratios.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst i…",
+        "url": "https://cryptoslate.com/the-genius-act-has-opened-an-unexpected-opportunity-for-banks-issuing-stablecoins/",
+        "urlToImage": "https://cryptoslate.com/wp-content/uploads/2026/12/bank-capital-asset-measurement-960x720.webp",
+        "publishedAt": "2026-12-11T11:50:20Z",
+        "content": "The Federal Deposit Insurance Corporation (FDIC) approved a stablecoin rule on Dec. 10 that allows some banks to exclude their investments in stablecoin subsidiaries from measures of their assets.\r\nA… [+5984 chars]",
+        "priority_weight": 1.0,
+        "search_keyword": "stablecoin",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.9,
+      "mentioned_companies": [],
+      "importance_score": 7,
+      "ai_summary": "GENIUS法案为银行发行稳定币提供了机会。",
+      "business_relevance": 0.7,
+      "relevance_reason": "涉及稳定币监管政策",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "high",
+      "impact_type": [
+        "监管影响",
+        "市场趋势"
+      ],
+      "industry_action": "关注稳定币监管动态，适时调整策略。",
+      "industry_subcategory": "stablecoin_payments",
+      "industry_subcategory_name": "稳定币支付"
+    },
+    {
+      "id": "news_7d61050a7691",
+      "title": "SBI Holdings faces $110.8M loss on XRP treasury investment as XRP risks falling to $0.65",
+      "content": "Key takeaways SBI Holdings and its affiliates face an estimated unrealized loss of $110.8 million on their $195 million investment in XRP treasury company Evernorth. XRP remains below its major moving averages as macroeconomic uncertainty and weak investor se…",
+      "url": "https://coinjournal.net/news/sbi-holdings-faces-110-8m-loss-on-xrp-treasury-investment-as-xrp-risks-falling-to-0-65/",
+      "source": "Coinjournal.net",
+      "source_type": "news",
+      "author": "Hassan Maishera",
+      "published_at": "2026-12-11T09:38:59Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Coinjournal.net"
+        },
+        "author": "Hassan Maishera",
+        "title": "SBI Holdings faces $110.8M loss on XRP treasury investment as XRP risks falling to $0.65",
+        "description": "Key takeaways SBI Holdings and its affiliates face an estimated unrealized loss of $110.8 million on their $195 million investment in XRP treasury company Evernorth. XRP remains below its major moving averages as macroeconomic uncertainty and weak investor se…",
+        "url": "https://coinjournal.net/news/sbi-holdings-faces-110-8m-loss-on-xrp-treasury-investment-as-xrp-risks-falling-to-0-65/",
+        "urlToImage": "https://coinjournal.net/wp-content/uploads/2023/03/06_SBI-Holdings-icon-on-a-tablet-4.jpg",
+        "publishedAt": "2026-12-11T09:38:59Z",
+        "content": "Key takeaways\r\n<ul><li>SBI Holdings and its affiliates face an estimated unrealized loss of $110.8 million on their $195 million investment in XRP treasury company Evernorth.</li><li>XRP remains belo… [+4976 chars]",
+        "priority_weight": 1.0,
+        "search_keyword": "stablecoin",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.7,
+      "mentioned_companies": [
+        "SBI Holdings"
+      ],
+      "importance_score": 5,
+      "ai_summary": "SBI Holdings因XRP投资面临损失，影响市场情绪。",
+      "business_relevance": 0.5,
+      "relevance_reason": "提到XRP价格波动",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "市场趋势",
+        "竞争格局"
+      ],
+      "industry_action": "关注XRP价格波动对市场的影响。",
+      "industry_subcategory": "stablecoin_payments",
+      "industry_subcategory_name": "稳定币支付"
+    },
+    {
+      "id": "news_52e65439fd56",
+      "title": "FSOC Report Finds Crypto Transactions Rose While Bitcoin Retreated",
+      "content": "The Financial Stability Oversight Council's 2026 annual report says daily crypto transactions increased in the first half of 2026 even as Bitcoin, total crypto market value and DeFi deposits retreated.",
+      "url": "https://www.dcforecasts.com/bitcoin-news/fsoc-report-crypto-transactions-bitcoin-2026/",
+      "source": "Dcforecasts.com",
+      "source_type": "news",
+      "author": "Andrew",
+      "published_at": "2026-12-11T04:42:31Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Dcforecasts.com"
+        },
+        "author": "Andrew",
+        "title": "FSOC Report Finds Crypto Transactions Rose While Bitcoin Retreated",
+        "description": "The Financial Stability Oversight Council's 2026 annual report says daily crypto transactions increased in the first half of 2026 even as Bitcoin, total crypto market value and DeFi deposits retreated.",
+        "url": "https://www.dcforecasts.com/bitcoin-news/fsoc-report-crypto-transactions-bitcoin-2026/",
+        "urlToImage": "https://www.dcforecasts.com/wp-content/uploads/2026/12/fsoc-report-crypto-transactions-bitcoin-2026.webp",
+        "publishedAt": "2026-12-11T04:42:31Z",
+        "content": "The FSOC has put a finding on the record that long-term Bitcoin holders will recognize: crypto activity kept growing while prices fell.\r\nThe Financial Stability Oversight Council, the group of top US… [+6231 chars]",
+        "priority_weight": 1.0,
+        "search_keyword": "stablecoin",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [],
+      "importance_score": 6,
+      "ai_summary": "加密交易量上升，市场趋势变化显著。",
+      "business_relevance": 0.5,
+      "relevance_reason": "提到加密货币交易动态",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "市场趋势"
+      ],
+      "industry_action": "关注市场动态，调整业务策略。",
+      "industry_subcategory": "regulation_licensing",
+      "industry_subcategory_name": "监管牌照"
+    },
+    {
+      "id": "news_8b0b862ba238",
+      "title": "Binance’s European withdrawal exposes an unintended consequence of MiCA",
+      "content": "French lawmakers propose prison terms for certain anonymized transactions as Binance’s wind-down puts investigators’ access to alerts and exchange records in focus.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch …",
+      "url": "https://cryptoslate.com/binances-european-withdrawal-exposes-an-unintended-consequence-of-mica/",
+      "source": "CryptoSlate",
+      "source_type": "news",
+      "author": "Gino Matos",
+      "published_at": "2026-12-11T10:30:36Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "CryptoSlate"
+        },
+        "author": "Gino Matos",
+        "title": "Binance’s European withdrawal exposes an unintended consequence of MiCA",
+        "description": "French lawmakers propose prison terms for certain anonymized transactions as Binance’s wind-down puts investigators’ access to alerts and exchange records in focus.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch …",
+        "url": "https://cryptoslate.com/binances-european-withdrawal-exposes-an-unintended-consequence-of-mica/",
+        "urlToImage": "https://cryptoslate.com/wp-content/uploads/2026/12/binance-europe-information-gap-960x720.webp",
+        "publishedAt": "2026-12-11T10:30:36Z",
+        "content": "A French crypto bill filed Dec. 8 would impose prison terms for certain anonymized transactions and reflects concern about where French investigators will get their information as Binance winds down … [+6715 chars]",
+        "priority_weight": 1.0,
+        "search_keyword": "stablecoin",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [],
+      "importance_score": 7,
+      "ai_summary": "Binance退出欧洲暴露了MiCA的意外后果。",
+      "business_relevance": 0.7,
+      "relevance_reason": "涉及加密货币监管",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "high",
+      "impact_type": [
+        "监管影响",
+        "市场趋势"
+      ],
+      "industry_action": "关注MiCA对市场的长期影响",
+      "industry_subcategory": "regulation_licensing",
+      "industry_subcategory_name": "监管牌照"
+    },
+    {
+      "id": "news_db65b0ec5ec2",
+      "title": "Uniswap votes on a 150% fee hike with uncertain benefits for UNI burns",
+      "content": "Proposal 104 would raise charges on some older aggregator routes and cut them on others, with traders bearing the direct change.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+      "url": "https://cryptoslate.com/uniswap-votes-on-a-150-fee-hike-with-uncertain-benefits-for-uni-burns/",
+      "source": "CryptoSlate",
+      "source_type": "news",
+      "author": "Liam Akiba Wright",
+      "published_at": "2026-12-11T09:10:48Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "CryptoSlate"
+        },
+        "author": "Liam Akiba Wright",
+        "title": "Uniswap votes on a 150% fee hike with uncertain benefits for UNI burns",
+        "description": "Proposal 104 would raise charges on some older aggregator routes and cut them on others, with traders bearing the direct change.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+        "url": "https://cryptoslate.com/uniswap-votes-on-a-150-fee-hike-with-uncertain-benefits-for-uni-burns/",
+        "urlToImage": "https://cryptoslate.com/wp-content/uploads/2026/12/uniswap-selective-swap-toll-960x720.webp",
+        "publishedAt": "2026-12-11T09:10:48Z",
+        "content": "Uniswap voters are deciding whether to raise the protocol fee to 2.5 times its current rate on some v4 swaps that use older software to reach liquidity on other venues.\r\nProposal 104 would raise the … [+3936 chars]",
+        "priority_weight": 1.0,
+        "search_keyword": "USDC",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.7,
+      "mentioned_companies": [],
+      "importance_score": 6,
+      "ai_summary": "Uniswap提议提高费用，影响DeFi生态系统。",
+      "business_relevance": 0.5,
+      "relevance_reason": "提到DeFi相关动态",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "市场趋势",
+        "竞争格局"
+      ],
+      "industry_action": "关注DeFi市场变化，调整策略。",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_3e1567ff7c27",
+      "title": "py-momo-dallopay added to PyPI",
+      "content": "DalloPay provider plugin for py-momo-sdk: non-custodial USDC payment links and signed webhooks",
+      "url": "https://pypi.org/project/py-momo-dallopay/",
+      "source": "Pypi.org",
+      "source_type": "news",
+      "author": null,
+      "published_at": "2026-12-11T11:15:42Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Pypi.org"
+        },
+        "author": null,
+        "title": "py-momo-dallopay added to PyPI",
+        "description": "DalloPay provider plugin for py-momo-sdk: non-custodial USDC payment links and signed webhooks",
+        "url": "https://pypi.org/project/py-momo-dallopay/",
+        "urlToImage": null,
+        "publishedAt": "2026-12-11T11:15:42Z",
+        "content": "A required part of this site couldnt load. This may be due to a browser\r\n extension, network issues, or browser settings. Please check your\r\n connection, disable any ad blockers, or try using a diffe… [+12 chars]",
+        "priority_weight": 1.0,
+        "search_keyword": "USDC",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.7,
+      "mentioned_companies": [],
+      "importance_score": 5,
+      "ai_summary": "py-momo-dallopay 被添加到 PyPI，涉及区块链基础设施.",
+      "business_relevance": 0.5,
+      "relevance_reason": "提到区块链基础设施",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "技术发展"
+      ],
+      "industry_action": "关注区块链基础设施的技术进展",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_d975c63e39d2",
+      "title": "Coinbase’s Bitcoin quantum security plan could trigger large on-chain transfers over the coming weeks",
+      "content": "Single-use keys reduce the time funds remain tied to exposed keys, and Coinbase is targeting wider protections by the end of February.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your…",
+      "url": "https://cryptoslate.com/coinbases-bitcoin-quantum-security-plan-could-trigger-large-on-chain-transfers-over-the-coming-weeks/",
+      "source": "CryptoSlate",
+      "source_type": "news",
+      "author": "Liam Akiba Wright",
+      "published_at": "2026-12-11T03:10:15Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "CryptoSlate"
+        },
+        "author": "Liam Akiba Wright",
+        "title": "Coinbase’s Bitcoin quantum security plan could trigger large on-chain transfers over the coming weeks",
+        "description": "Single-use keys reduce the time funds remain tied to exposed keys, and Coinbase is targeting wider protections by the end of February.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your…",
+        "url": "https://cryptoslate.com/coinbases-bitcoin-quantum-security-plan-could-trigger-large-on-chain-transfers-over-the-coming-weeks/",
+        "urlToImage": "https://cryptoslate.com/wp-content/uploads/2026/12/coinbase-single-use-seal-960x720.webp",
+        "publishedAt": "2026-12-11T03:10:15Z",
+        "content": "Coinbase is aiming to finish moving all Bitcoin in its cold storage to single-use keys around Jan. 19, 2027.\r\nThe change is designed to reduce how long funds remain tied to public keys that have alre… [+3641 chars]",
+        "priority_weight": 1.0,
+        "search_keyword": "USDC",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [],
+      "importance_score": 7,
+      "ai_summary": "Coinbase计划提高比特币安全性，可能影响市场动态。",
+      "business_relevance": 0.7,
+      "relevance_reason": "提到区块链基础设施",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "市场趋势",
+        "技术发展"
+      ],
+      "industry_action": "关注Coinbase的技术动态，评估市场影响",
+      "industry_subcategory": "custody_mpc_risk",
+      "industry_subcategory_name": "托管与风险"
+    },
+    {
+      "id": "news_1f849efb74f1",
+      "title": "Stealing Cryptocurrency Using Look-Alike Addresses",
+      "content": "One of the worst aspects of cryptocurrency is the inability to undo transaction mistakes. This means that if a scammer convinces you to transfer money to them, you have no recourse. You’ve lost the money.\nThis scam is new to me. Imagine that your cryptocurren…",
+      "url": "https://www.schneier.com/blog/archives/2026/12/stealing-cryptocurrency-using-look-alike-addresses.html",
+      "source": "Schneier.com",
+      "source_type": "news",
+      "author": "Bruce Schneier",
+      "published_at": "2026-12-11T12:04:04Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Schneier.com"
+        },
+        "author": "Bruce Schneier",
+        "title": "Stealing Cryptocurrency Using Look-Alike Addresses",
+        "description": "One of the worst aspects of cryptocurrency is the inability to undo transaction mistakes. This means that if a scammer convinces you to transfer money to them, you have no recourse. You’ve lost the money.\nThis scam is new to me. Imagine that your cryptocurren…",
+        "url": "https://www.schneier.com/blog/archives/2026/12/stealing-cryptocurrency-using-look-alike-addresses.html",
+        "urlToImage": null,
+        "publishedAt": "2026-12-11T12:04:04Z",
+        "content": "One of the worst aspects of cryptocurrency is the inability to undo transaction mistakes. This means that if a scammer convinces you to transfer money to them, you have no recourse. You’ve lost the m… [+2719 chars]",
+        "priority_weight": 1.0,
+        "search_keyword": "USDT",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [],
+      "importance_score": 7,
+      "ai_summary": "新闻讨论了使用类似地址盗取加密货币的安全问题，影响行业信任。",
+      "business_relevance": 0.7,
+      "relevance_reason": "提到加密货币安全问题",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "high",
+      "impact_type": [
+        "市场趋势",
+        "技术发展",
+        "竞争格局"
+      ],
+      "industry_action": "关注加密货币安全技术的进展",
+      "industry_subcategory": "regulation_licensing",
+      "industry_subcategory_name": "监管牌照"
+    },
+    {
+      "id": "news_be9fd186c02c",
+      "title": "¿Vale la pena arriesgar capital en Glorion?",
+      "content": "Entrar en el mundo del juego con apuestas altas no es cuestión de suerte, sino de estrategia y, sobre todo, de elegir bien la mesa donde te sientas. Como alguien que mueve fichas pesadas y valora cada euro como una …",
+      "url": "https://www.sinhalanet.net/vale-la-pena-arriesgar-capital-en-glorion-b18f6b94",
+      "source": "Sinhalanet.net",
+      "source_type": "news",
+      "author": "සංජීව ජයවීර",
+      "published_at": "2026-12-11T10:18:16Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Sinhalanet.net"
+        },
+        "author": "සංජීව ජයවීර",
+        "title": "¿Vale la pena arriesgar capital en Glorion?",
+        "description": "Entrar en el mundo del juego con apuestas altas no es cuestión de suerte, sino de estrategia y, sobre todo, de elegir bien la mesa donde te sientas. Como alguien que mueve fichas pesadas y valora cada euro como una …",
+        "url": "https://www.sinhalanet.net/vale-la-pena-arriesgar-capital-en-glorion-b18f6b94",
+        "urlToImage": "https://www.sinhalanet.net/wp-content/uploads/2015/07/logo.jpg",
+        "publishedAt": "2026-12-11T10:18:16Z",
+        "content": "Entrar en el mundo del juego con apuestas altas no es cuestión de suerte, sino de estrategia y, sobre todo, de elegir bien la mesa donde te sientas. Como alguien que mueve fichas pesadas y valora cad… [+10871 chars]",
+        "priority_weight": 1.0,
+        "search_keyword": "USDT",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.7,
+      "mentioned_companies": [],
+      "importance_score": 5,
+      "ai_summary": "探讨在Glorion投资的风险与收益。",
+      "business_relevance": 0.5,
+      "relevance_reason": "提到加密货币投资风险",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "市场趋势",
+        "投资机会"
+      ],
+      "industry_action": "关注市场动态，评估投资风险。",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_4932881b4c9b",
+      "title": "Blockchain.com among first crypto exchanges registered by Nigerian SEC",
+      "content": "Blockchain.com secured full registration in Nigeria more than two years after the country’s securities regulator introduced its crypto incubation program.",
+      "url": "https://cointelegraph.com/news/blockchaincom-secures-nigerian-sec-registration",
+      "source": "Cointelegraph",
+      "source_type": "news",
+      "author": "Cointelegraph by Zoltan Vardai",
+      "published_at": "2026-12-11T10:02:35Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by Zoltan Vardai",
+        "title": "Blockchain.com among first crypto exchanges registered by Nigerian SEC",
+        "description": "Blockchain.com secured full registration in Nigeria more than two years after the country’s securities regulator introduced its crypto incubation program.",
+        "url": "https://cointelegraph.com/news/blockchaincom-secures-nigerian-sec-registration",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6RFZC8EDJXT26642DWHC0EV/hi-the-crypto-act-explained-nigeria-1-1280x853.webp",
+        "publishedAt": "2026-12-11T10:02:35Z",
+        "content": "Crypto services company Blockchain.com received full registration as a digital asset exchange from Nigerias Securities and Exchange Commission (SEC), the company announced Friday.\r\nThe registration w… [+1125 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "crypto",
+        "source_quality": "high"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [
+        "Blockchain.com"
+      ],
+      "importance_score": 7,
+      "ai_summary": "尼日利亚证券委员会注册了Blockchain.com等交易所。",
+      "business_relevance": 0.7,
+      "relevance_reason": "加密货币监管动态",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "high",
+      "impact_type": [
+        "监管影响",
+        "市场趋势"
+      ],
+      "industry_action": "关注尼日利亚的加密监管政策变化。",
+      "industry_subcategory": "regulation_licensing",
+      "industry_subcategory_name": "监管牌照"
+    },
+    {
+      "id": "news_22d9ba22ccaf",
+      "title": "Robinhood event contracts increase 117% as crypto trading volume nearly halves",
+      "content": "Robinhood’s prediction markets are gaining traction as crypto trading slows, less than two years after the launch of its dedicated prediction market hub in March 2025.",
+      "url": "https://cointelegraph.com/news/robinhood-event-contracts-rise-117-crypto-trading-halves",
+      "source": "Cointelegraph",
+      "source_type": "news",
+      "author": "Cointelegraph by Zoltan Vardai",
+      "published_at": "2026-12-11T13:15:00Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by Zoltan Vardai",
+        "title": "Robinhood event contracts increase 117% as crypto trading volume nearly halves",
+        "description": "Robinhood’s prediction markets are gaining traction as crypto trading slows, less than two years after the launch of its dedicated prediction market hub in March 2025.",
+        "url": "https://cointelegraph.com/news/robinhood-event-contracts-rise-117-crypto-trading-halves",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9JK18APY356SYTBKM7A8VYG/robinhood-2-1280x854.webp",
+        "publishedAt": "2026-12-11T13:15:00Z",
+        "content": "Robinhoods users traded 6.5 billion event contracts in November, marking a 117% year-on-year increase, while cryptocurrency notional trading volume fell 48% to $14.9 billion.\r\nEvent contracts traded … [+968 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "crypto",
+        "source_quality": "high"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [
+        "Robinhood"
+      ],
+      "importance_score": 6,
+      "ai_summary": "Robinhood的加密交易量大幅下降。",
+      "business_relevance": 0.7,
+      "relevance_reason": "提到加密交易量变化",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "市场趋势",
+        "竞争格局"
+      ],
+      "industry_action": "关注市场动态，调整策略。",
+      "industry_subcategory": "regulation_licensing",
+      "industry_subcategory_name": "监管牌照"
+    },
+    {
+      "id": "news_5fcb672bd840",
+      "title": "Ledger says Bitcoin Taproot flaw was patched in November",
+      "content": "Ledger faces questions over its November security update after publicly acknowledging a Bitcoin Taproot vulnerability following reports of stolen funds.",
+      "url": "https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november",
+      "source": "Cointelegraph",
+      "source_type": "news",
+      "author": "Cointelegraph by Helen Partz",
+      "published_at": "2026-12-11T11:52:08Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by Helen Partz",
+        "title": "Ledger says Bitcoin Taproot flaw was patched in November",
+        "description": "Ledger faces questions over its November security update after publicly acknowledging a Bitcoin Taproot vulnerability following reports of stolen funds.",
+        "url": "https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9JCA88VYZTZ85JNTGX9747A/2-1280x853.webp",
+        "publishedAt": "2026-12-11T11:52:08Z",
+        "content": "Ledger fixed a security flaw affecting Bitcoin Taproot addresses in November, weeks before publicly confirming the vulnerability on Friday, the hardware wallet maker told Cointelegraph.\r\nLedger ackno… [+3600 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "wallet",
+        "source_quality": "high"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [],
+      "importance_score": 5,
+      "ai_summary": "Ledger 修复了比特币 Taproot 漏洞。",
+      "business_relevance": 0.5,
+      "relevance_reason": "提到比特币技术动态",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "技术发展"
+      ],
+      "industry_action": "",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_4a7788db2b39",
+      "title": "Ledger users warned of potential Bitcoin Taproot security flaw",
+      "content": "Satflow co-founder Robert Clarke claims older versions of Ledger’s firmware could expose private keys associated with Taproot Bitcoin addresses under certain conditions.",
+      "url": "https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw",
+      "source": "Cointelegraph",
+      "source_type": "news",
+      "author": "Cointelegraph by Felix Ng",
+      "published_at": "2026-12-11T00:11:47Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by Felix Ng",
+        "title": "Ledger users warned of potential Bitcoin Taproot security flaw",
+        "description": "Satflow co-founder Robert Clarke claims older versions of Ledger’s firmware could expose private keys associated with Taproot Bitcoin addresses under certain conditions.",
+        "url": "https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9H60SEGP3AST1KRE2AGQ78M/hi-ledger-nano-s-plus-review-unlocking-features-security-and-performance-1280x853.webp",
+        "publishedAt": "2026-12-11T00:11:47Z",
+        "content": "Satflow co-founder Robert Clarke has urged Ledger users storing Bitcoin in a Taproot address to immediately update their devices, after several users reported that funds had been drained from their w… [+1617 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "wallet",
+        "source_quality": "high"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.7,
+      "mentioned_companies": [],
+      "importance_score": 6,
+      "ai_summary": "Ledger用户被警告存在比特币Taproot安全漏洞。",
+      "business_relevance": 0.5,
+      "relevance_reason": "提到比特币安全问题",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "技术发展",
+        "竞争格局"
+      ],
+      "industry_action": "关注安全漏洞对行业的影响。",
+      "industry_subcategory": "custody_mpc_risk",
+      "industry_subcategory_name": "托管与风险"
+    },
+    {
+      "id": "news_3737a5961fa8",
+      "title": "Lummis HOLD Act would force crypto ETF issuers to hold forked assets 180 days",
+      "content": "The 14-page HOLD Act would require digital asset ETF issuers to file Form 8-K disclosures for material forks and hold forked assets for 180 days instead of selling them.\nThe post Lummis HOLD Act would force crypto ETF issuers to hold forked assets 180 days ap…",
+      "url": "https://www.valuewalk.com/lummis-hold-act-crypto-etf-fork-protections/",
+      "source": "ValueWalk",
+      "source_type": "news",
+      "author": "ValueWalk Team",
+      "published_at": "2026-12-11T12:30:04Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "ValueWalk"
+        },
+        "author": "ValueWalk Team",
+        "title": "Lummis HOLD Act would force crypto ETF issuers to hold forked assets 180 days",
+        "description": "The 14-page HOLD Act would require digital asset ETF issuers to file Form 8-K disclosures for material forks and hold forked assets for 180 days instead of selling them.\nThe post Lummis HOLD Act would force crypto ETF issuers to hold forked assets 180 days ap…",
+        "url": "https://www.valuewalk.com/lummis-hold-act-crypto-etf-fork-protections/",
+        "urlToImage": "https://www.valuewalk.com/wp-content/uploads/2026/12/2c12f56c9c3a-1.webp",
+        "publishedAt": "2026-12-11T12:30:04Z",
+        "content": "The 14-page HOLD Act would require digital asset ETF issuers to file Form 8-K disclosures for material forks and hold forked assets for 180 days instead of selling them.Outgoing Sen. Cynthia Lummis (… [+2537 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "crypto",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [],
+      "importance_score": 6,
+      "ai_summary": "Lummis HOLD法案将影响加密ETF的监管政策。",
+      "business_relevance": 0.7,
+      "relevance_reason": "涉及加密货币监管",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "high",
+      "impact_type": [
+        "监管影响",
+        "市场趋势"
+      ],
+      "industry_action": "关注监管动态，调整合规策略。",
+      "industry_subcategory": "regulation_licensing",
+      "industry_subcategory_name": "监管牌照"
+    },
+    {
+      "id": "news_22b3e23c95f0",
+      "title": "arkecosystem-crypto 3.0.0",
+      "content": "A simple Cryptography Implementation in Python for the Ark Blockchain.",
+      "url": "https://pypi.org/project/arkecosystem-crypto/3.0.0/",
+      "source": "Pypi.org",
+      "source_type": "news",
+      "author": null,
+      "published_at": "2026-12-11T13:58:09Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Pypi.org"
+        },
+        "author": null,
+        "title": "arkecosystem-crypto 3.0.0",
+        "description": "A simple Cryptography Implementation in Python for the Ark Blockchain.",
+        "url": "https://pypi.org/project/arkecosystem-crypto/3.0.0/",
+        "urlToImage": null,
+        "publishedAt": "2026-12-11T13:58:09Z",
+        "content": "A required part of this site couldnt load. This may be due to a browser\r\n extension, network issues, or browser settings. Please check your\r\n connection, disable any ad blockers, or try using a diffe… [+12 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "crypto",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.7,
+      "mentioned_companies": [],
+      "importance_score": 5,
+      "ai_summary": "涉及加密货币行业的动态",
+      "business_relevance": 0.5,
+      "relevance_reason": "一般加密货币新闻",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "市场趋势",
+        "技术发展"
+      ],
+      "industry_action": "",
+      "industry_subcategory": "regulation_licensing",
+      "industry_subcategory_name": "监管牌照"
+    },
+    {
+      "id": "news_1b7c513524dd",
+      "title": "Why Has Stellar Held Up Better Than Cardano During the Latest Bear Market?",
+      "content": "Why Has Stellar Held Up Better Than Cardano During the Latest Bear Market?\nStellar (CRYPTO: XLM) is trading at about $0.119, while Cardano (CRYPTO: ADA) is around $0.129. Both cryptocurrencies dropped sharply during the recent market crash, hitting their lowe…",
+      "url": "https://biztoc.com/x/eebe0ff33db3d597",
+      "source": "Biztoc.com",
+      "source_type": "news",
+      "author": null,
+      "published_at": "2026-12-11T00:03:55Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Biztoc.com"
+        },
+        "author": null,
+        "title": "Why Has Stellar Held Up Better Than Cardano During the Latest Bear Market?",
+        "description": "Why Has Stellar Held Up Better Than Cardano During the Latest Bear Market?\nStellar (CRYPTO: XLM) is trading at about $0.119, while Cardano (CRYPTO: ADA) is around $0.129. Both cryptocurrencies dropped sharply during the recent market crash, hitting their lowe…",
+        "url": "https://biztoc.com/x/eebe0ff33db3d597",
+        "urlToImage": "https://cdn.biztoc.com/eebe0ff33db3d597_s.webp",
+        "publishedAt": "2026-12-11T00:03:55Z",
+        "content": "Why Has Stellar Held Up Better Than Cardano During the Latest Bear Market?Stellar (CRYPTO: XLM) is trading at about $0.119, while Cardano (CRYPTO: ADA) is around $0.129. Both cryptocurrencies dropped… [+147 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "crypto",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.7,
+      "mentioned_companies": [],
+      "importance_score": 5,
+      "ai_summary": "Stellar在熊市中表现优于Cardano。",
+      "business_relevance": 0.5,
+      "relevance_reason": "提到加密货币市场动态",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "市场趋势",
+        "竞争格局"
+      ],
+      "industry_action": "关注市场变化以调整策略",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_ac2ae0373f8c",
+      "title": "2026: The year everything became a bet",
+      "content": "From Love Island couplings to US airstrikes on Iran, prediction market platforms like Kalshi and Polymarket have been given free reign to ‘experiment and capitalise’ on young people’s financial anxiety",
+      "url": "https://www.dazeddigital.com/life-culture/article/71497/1/2026-the-year-everything-became-a-bet-kalshi-polymarket-prediction-markets",
+      "source": "Dazed",
+      "source_type": "news",
+      "author": "Maya Abuali",
+      "published_at": "2026-12-11T11:40:00Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Dazed"
+        },
+        "author": "Maya Abuali",
+        "title": "2026: The year everything became a bet",
+        "description": "From Love Island couplings to US airstrikes on Iran, prediction market platforms like Kalshi and Polymarket have been given free reign to ‘experiment and capitalise’ on young people’s financial anxiety",
+        "url": "https://www.dazeddigital.com/life-culture/article/71497/1/2026-the-year-everything-became-a-bet-kalshi-polymarket-prediction-markets",
+        "urlToImage": "https://images-prod.dazeddigital.com/1200/135-0-1620-1080/azure/dazed-prod/1460/1/1461437.png",
+        "publishedAt": "2026-12-11T11:40:00Z",
+        "content": "Theo* was 16 when a friend told him to stop reading the polls. Ahead of the US elections, traditional forecasting felt sluggish and unreliable, so he and his friends at school turned to Polymarket in… [+8861 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "crypto regulation",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.7,
+      "mentioned_companies": [],
+      "importance_score": 6,
+      "ai_summary": "2026年加密市场将发生重大变化。",
+      "business_relevance": 0.5,
+      "relevance_reason": "提及加密货币市场趋势",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "市场趋势",
+        "竞争格局"
+      ],
+      "industry_action": "关注市场变化，调整策略。",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_27f800bf6570",
+      "title": "Coinbase Staking Ruled Not a Security, Proposed $4M Fine Set Aside",
+      "content": "A Washington judge ruled Coinbase staking is not a securities offering and set aside a proposed $4 million fine, with the order still subject to review.\nThe post Coinbase Staking Ruled Not a Security, Proposed $4M Fine Set Aside appeared first on Bitcoin Foun…",
+      "url": "https://bitcoinfoundation.org/news/companies/coinbase-staking-ruled-not-a-security-proposed-4m-fine-set-aside/",
+      "source": "Bitcoinfoundation.org",
+      "source_type": "news",
+      "author": "Alexander Nauman",
+      "published_at": "2026-12-11T09:48:42Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Bitcoinfoundation.org"
+        },
+        "author": "Alexander Nauman",
+        "title": "Coinbase Staking Ruled Not a Security, Proposed $4M Fine Set Aside",
+        "description": "A Washington judge ruled Coinbase staking is not a securities offering and set aside a proposed $4 million fine, with the order still subject to review.\nThe post Coinbase Staking Ruled Not a Security, Proposed $4M Fine Set Aside appeared first on Bitcoin Foun…",
+        "url": "https://bitcoinfoundation.org/news/companies/coinbase-staking-ruled-not-a-security-proposed-4m-fine-set-aside/",
+        "urlToImage": "https://bitcoinfoundation.org/wp-content/uploads/2026/12/coinbase-staking-ruled-not-a-security-proposed-4m-fine-set-aside.webp",
+        "publishedAt": "2026-12-11T09:48:42Z",
+        "content": "Washington Administrative Law Judge Terry A. Schuh ruled on Dec. 10, 2026, that Coinbase staking does not constitute a securities offering under state law, setting aside a proposed $4 million fine. T… [+4446 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "crypto regulation",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [],
+      "importance_score": 7,
+      "ai_summary": "Coinbase的质押业务被认定为非证券，影响监管环境。",
+      "business_relevance": 0.7,
+      "relevance_reason": "涉及加密货币监管",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "high",
+      "impact_type": [
+        "监管影响",
+        "市场趋势"
+      ],
+      "industry_action": "关注监管政策变化对业务的影响",
+      "industry_subcategory": "regulation_licensing",
+      "industry_subcategory_name": "监管牌照"
+    },
+    {
+      "id": "news_23130cdf867a",
+      "title": "The EU’s year of chaos arrives a month early - POLITICO.eu",
+      "content": "<ol><li>The EU’s year of chaos arrives a month early  POLITICO.eu\r\n</li><li>Italy's Meloni pours cold water on chances of December deal on EU budget  Reuters\r\n</li><li>E.U. abruptly delays decision on budget and Ukraine funding  The Washington Post\r\n</li><li>…",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbzJqQXdHbmhvWnkyQnJURTVJSUVMcDZleFZYU0JyMTYyN19ZZHY0Rm1VMkJHa2lTYXowTlc1T2dkNWYtaE5qRGM4MVhqTXhXdlp1RFdZc0YtME5WNjRfZy1TYl91WUc3VFN0YkpHakJWc1p2Rk5adDJjbUZ1cEtXb2xfT0Y0dlNhdUJvN0ZPc04zclAtWXBaU0ZIMzBjZDdqQ1JHSlBkVTdSeHJLNXNXdlY1TEJiVVFrTXRJ?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jDNt8-6EyzBy0GmocF8HM0WkNrqnGeHmQNhIObGqJIOT4sxBi6szalQvLcoYYaR4DLpAUo4cC4jZviizdo8vYIwMYwYb-MD",
+      "source": "Google News",
+      "source_type": "news",
+      "author": null,
+      "published_at": "2026-12-11T02:37:00Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": "google-news",
+          "name": "Google News"
+        },
+        "author": null,
+        "title": "The EU’s year of chaos arrives a month early - POLITICO.eu",
+        "description": "<ol><li>The EU’s year of chaos arrives a month early  POLITICO.eu\r\n</li><li>Italy's Meloni pours cold water on chances of December deal on EU budget  Reuters\r\n</li><li>E.U. abruptly delays decision on budget and Ukraine funding  The Washington Post\r\n</li><li>…",
+        "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbzJqQXdHbmhvWnkyQnJURTVJSUVMcDZleFZYU0JyMTYyN19ZZHY0Rm1VMkJHa2lTYXowTlc1T2dkNWYtaE5qRGM4MVhqTXhXdlp1RFdZc0YtME5WNjRfZy1TYl91WUc3VFN0YkpHakJWc1p2Rk5adDJjbUZ1cEtXb2xfT0Y0dlNhdUJvN0ZPc04zclAtWXBaU0ZIMzBjZDdqQ1JHSlBkVTdSeHJLNXNXdlY1TEJiVVFrTXRJ?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jDNt8-6EyzBy0GmocF8HM0WkNrqnGeHmQNhIObGqJIOT4sxBi6szalQvLcoYYaR4DLpAUo4cC4jZviizdo8vYIwMYwYb-MD",
+        "urlToImage": null,
+        "publishedAt": "2026-12-11T02:37:00Z",
+        "content": "We use cookies\r\nand data, including IP addresses, to\r\n<ul><li>Deliver and maintain Google services</li><li>Track outages and protect against spam, fraud, and abuse</li><li>Measure audience engagement… [+1202 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "funding",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.7,
+      "mentioned_companies": [],
+      "importance_score": 6,
+      "ai_summary": "欧盟面临加密监管混乱局面。",
+      "business_relevance": 0.5,
+      "relevance_reason": "提到加密货币监管",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "high",
+      "impact_type": [
+        "监管影响",
+        "市场趋势"
+      ],
+      "industry_action": "关注监管政策变化，调整策略。",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_822d0ce866bc",
+      "title": "Quarkus Releases Version 4.0 with Vert.x 5, Hibernate ORM 8, Quarkus Data, and More",
+      "content": "The Quarkus team has released Quarkus 4.0, the first major version since 2023. It raises the minimum Java version to 21, moves to Vert.x 5, Netty 4.2, Jackson 3, and Hibernate ORM 8, and introduces Quarkus Data, experimental HTTP/3 support, and an Observabili…",
+      "url": "https://www.infoq.com/news/2026/12/quarkus-4-0/",
+      "source": "InfoQ.com",
+      "source_type": "news",
+      "author": "Diogo Carleto",
+      "published_at": "2026-12-11T16:09:00Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "InfoQ.com"
+        },
+        "author": "Diogo Carleto",
+        "title": "Quarkus Releases Version 4.0 with Vert.x 5, Hibernate ORM 8, Quarkus Data, and More",
+        "description": "The Quarkus team has released Quarkus 4.0, the first major version since 2023. It raises the minimum Java version to 21, moves to Vert.x 5, Netty 4.2, Jackson 3, and Hibernate ORM 8, and introduces Quarkus Data, experimental HTTP/3 support, and an Observabili…",
+        "url": "https://www.infoq.com/news/2026/12/quarkus-4-0/",
+        "urlToImage": "http://assets.infoq.com/resources/en/infoQ-logo-big.jpg",
+        "publishedAt": "2026-12-11T16:09:00Z",
+        "content": "The Quarkus team has released Quarkus 4.0, which raises the minimum Java version to 21, moves the networking layer to Eclipse Vert.x 5 and Netty 4.2, and upgrades to Jackson 3, CDI 5.0, and Hibernate… [+5074 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "raises",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.7,
+      "mentioned_companies": [],
+      "importance_score": 5,
+      "ai_summary": "Quarkus发布新版本，涉及技术进展。",
+      "business_relevance": 0.5,
+      "relevance_reason": "提到技术发展",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "技术发展"
+      ],
+      "industry_action": "关注新技术对行业的潜在影响。",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_a4aec879b0cd",
+      "title": "RBI tightens oversight for NBFC merger, acquisitions",
+      "content": "MUMBAI: Reserve Bank of India has proposed a shift in its regulatory framework for acquisitions of strategic stakes in non-banking financial companies",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/rbi-tightens-oversight-for-nbfc-merger-acquisitions/articleshow/136640139.cms",
+      "source": "The Times of India",
+      "source_type": "news",
+      "author": "TNN",
+      "published_at": "2026-12-11T01:36:36Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": "the-times-of-india",
+          "name": "The Times of India"
+        },
+        "author": "TNN",
+        "title": "RBI tightens oversight for NBFC merger, acquisitions",
+        "description": "MUMBAI: Reserve Bank of India has proposed a shift in its regulatory framework for acquisitions of strategic stakes in non-banking financial companies",
+        "url": "https://timesofindia.indiatimes.com/business/india-business/rbi-tightens-oversight-for-nbfc-merger-acquisitions/articleshow/136640139.cms",
+        "urlToImage": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136640154/136640154.jpg",
+        "publishedAt": "2026-12-11T01:36:36Z",
+        "content": "MUMBAI: Reserve Bank of India has proposed a shift in its regulatory framework for acquisitions of strategic stakes in non-banking financial companies (NBFCs), moving from a system centred on prior a… [+1266 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "merger",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [],
+      "importance_score": 7,
+      "ai_summary": "印度央行加强对非银行金融公司并购的监管。",
+      "business_relevance": 0.7,
+      "relevance_reason": "涉及加密货币监管",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "high",
+      "impact_type": [
+        "监管影响",
+        "市场趋势"
+      ],
+      "industry_action": "关注印度的监管动态，评估对业务的潜在影响。",
+      "industry_subcategory": "funding_mna",
+      "industry_subcategory_name": "融资并购"
+    },
+    {
+      "id": "news_5bba813b5d6f",
+      "title": "Hires Perella Weinberg as It Explores a Sale or Merger",
+      "content": "Bridger Aerospace Group Holdings, Inc. (NASDAQ:BAER) ranks seventh on our list of The Wall Street Trick for Spotting 10 Stocks Quietly Putting Themselves Up for Sale.\nA company's route to a possible buyout can become visible well before a buyer announces an o…",
+      "url": "https://biztoc.com/x/da46316654615755",
+      "source": "Biztoc.com",
+      "source_type": "news",
+      "author": null,
+      "published_at": "2026-12-11T02:53:00Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Biztoc.com"
+        },
+        "author": null,
+        "title": "Hires Perella Weinberg as It Explores a Sale or Merger",
+        "description": "Bridger Aerospace Group Holdings, Inc. (NASDAQ:BAER) ranks seventh on our list of The Wall Street Trick for Spotting 10 Stocks Quietly Putting Themselves Up for Sale.\nA company's route to a possible buyout can become visible well before a buyer announces an o…",
+        "url": "https://biztoc.com/x/da46316654615755",
+        "urlToImage": "https://cdn.biztoc.com/da46316654615755_s.webp",
+        "publishedAt": "2026-12-11T02:53:00Z",
+        "content": "Bridger Aerospace Group Holdings, Inc. (NASDAQ:BAER) ranks seventh on our list of The Wall Street Trick for Spotting 10 Stocks Quietly Putting Themselves Up for Sale.A company's route to a possible b… [+147 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "merger",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.7,
+      "mentioned_companies": [],
+      "importance_score": 6,
+      "ai_summary": "公司正在探索出售或合并的可能性。",
+      "business_relevance": 0.5,
+      "relevance_reason": "涉及并购动态",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "市场趋势",
+        "竞争格局"
+      ],
+      "industry_action": "关注行业并购动态，评估潜在影响。",
+      "industry_subcategory": "funding_mna",
+      "industry_subcategory_name": "融资并购"
+    },
+    {
+      "id": "news_aede9673deb0",
+      "title": "20VC x SaaStr: Jensen Under Oath, AI Labs vs. Encryption, and Cognition at $78B in Our Growth IC",
+      "content": "Plus why OpenAI’s revenue number got harder to read, why Salesforce dropped Agentforce ARR, and why a company tripling at $30M ARR can’t get a term sheet This week Harry Stebbings, Rory O’Driscoll and Jason Lemkin covered one of the busiest news weeks of the …",
+      "url": "https://www.saastr.com/20vc-x-saastr-jensen-under-oath-ai-labs-vs-encryption-and-cognition-at-78b-in-our-growth-ic/",
+      "source": "Saastr.com",
+      "source_type": "news",
+      "author": "Jason Lemkin",
+      "published_at": "2026-12-11T13:00:05Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Saastr.com"
+        },
+        "author": "Jason Lemkin",
+        "title": "20VC x SaaStr: Jensen Under Oath, AI Labs vs. Encryption, and Cognition at $78B in Our Growth IC",
+        "description": "Plus why OpenAI’s revenue number got harder to read, why Salesforce dropped Agentforce ARR, and why a company tripling at $30M ARR can’t get a term sheet This week Harry Stebbings, Rory O’Driscoll and Jason Lemkin covered one of the busiest news weeks of the …",
+        "url": "https://www.saastr.com/20vc-x-saastr-jensen-under-oath-ai-labs-vs-encryption-and-cognition-at-78b-in-our-growth-ic/",
+        "urlToImage": "https://i0.wp.com/www.saastr.com/wp-content/uploads/2026/12/featured-thumbnail-scaled.jpg?fit=1000%2C563&quality=70&ssl=1",
+        "publishedAt": "2026-12-11T13:00:05Z",
+        "content": "Plus why OpenAI’s revenue number got harder to read, why Salesforce dropped Agentforce ARR, and why a company tripling at $30M ARR can’t get a term sheet\r\nThis week Harry Stebbings, Rory O’Driscoll a… [+19436 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "merger",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.7,
+      "mentioned_companies": [],
+      "importance_score": 6,
+      "ai_summary": "讨论了加密技术与AI的关系",
+      "business_relevance": 0.5,
+      "relevance_reason": "提到加密和技术",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "技术发展",
+        "竞争格局"
+      ],
+      "industry_action": "关注加密与AI结合的趋势",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_19fcf7fe197f",
+      "title": "The 13 Best Trailers of The Game Awards 2026: New Bioshock, Witcher 4, Injustice 3 and More",
+      "content": "Video games’ biggest night held plenty of wins for GTA 6, as well as first looks at future titles.",
+      "url": "https://www.cnet.com/tech/gaming/the-game-awards-2026-trailers/",
+      "source": "CNET",
+      "source_type": "news",
+      "author": "Oscar Gonzalez",
+      "published_at": "2026-12-11T05:04:14Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "CNET"
+        },
+        "author": "Oscar Gonzalez",
+        "title": "The 13 Best Trailers of The Game Awards 2026: New Bioshock, Witcher 4, Injustice 3 and More",
+        "description": "Video games’ biggest night held plenty of wins for GTA 6, as well as first looks at future titles.",
+        "url": "https://www.cnet.com/tech/gaming/the-game-awards-2026-trailers/",
+        "urlToImage": "https://www.cnet.com/wp-content/uploads/sites/2/Screenshot-2026-12-10-at-10.32.53-PM.png?resize=1200,675",
+        "publishedAt": "2026-12-11T05:04:14Z",
+        "content": "At The Game Awards 2026, the year’s biggest titles took the stage to accept awards in their respective categories. The bigger news, though, came from new trailers and game announcements, as the award… [+5006 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "Series A",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.5,
+      "mentioned_companies": [],
+      "importance_score": 5,
+      "ai_summary": "",
+      "business_relevance": 1.0,
+      "relevance_reason": "",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "",
+      "impact_type": [],
+      "industry_action": "",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_5897a22812d4",
+      "title": "itel unveils the A300x with a 6.6-inch display and a 5,000mAh battery",
+      "content": "Following the launch of the A300c in September and the A300+ earlier this week, itel has announced another addition to its A300 series for the global market. The itel A300x is an entry-level smartphone featuring a 6.6-inch display and an 8MP rear camera.\n\nPri…",
+      "url": "https://www.gsmarena.com/itel_unveils_the_new_a300x_with_a_66inch_display_and_a_5000mah_battery-news-75860.php",
+      "source": "GSMArena.com",
+      "source_type": "news",
+      "author": "Siddharth",
+      "published_at": "2026-12-11T04:31:02Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "GSMArena.com"
+        },
+        "author": "Siddharth",
+        "title": "itel unveils the A300x with a 6.6-inch display and a 5,000mAh battery",
+        "description": "Following the launch of the A300c in September and the A300+ earlier this week, itel has announced another addition to its A300 series for the global market. The itel A300x is an entry-level smartphone featuring a 6.6-inch display and an 8MP rear camera.\n\nPri…",
+        "url": "https://www.gsmarena.com/itel_unveils_the_new_a300x_with_a_66inch_display_and_a_5000mah_battery-news-75860.php",
+        "urlToImage": "https://fdn.gsmarena.com/imgroot/news/26/12/itel-a300x-ofic/-1220x526/gsmarena_00.jpg",
+        "publishedAt": "2026-12-11T04:31:02Z",
+        "content": "Following the launch of the A300c in September and the A300+ earlier this week, itel has announced another addition to its A300 series for the global market. The itel A300x is an entry-level smartpho… [+672 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "Series C",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.5,
+      "mentioned_companies": [],
+      "importance_score": 5,
+      "ai_summary": "",
+      "business_relevance": 1.0,
+      "relevance_reason": "",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "",
+      "impact_type": [],
+      "industry_action": "",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_7c099d7e92d1",
+      "title": "Agentic security startup Runlayer gets $90M in funding from Iconiq, Khosla and Microsoft bigwigs",
+      "content": "Artificial intelligence security startup Runlayer said today it has raised $90 million in funding in a round that saw the participation of some of the biggest names in the technology industry. The round was led by Iconiq and it was joined by Khosla Ventures, …",
+      "url": "https://siliconangle.com/2026/12/10/agentic-security-startup-runlayer-gets-90m-in-funding-from-iconiq-khosla-and-microsoft-bigwigs/",
+      "source": "SiliconANGLE News",
+      "source_type": "news",
+      "author": "Mike Wheatley",
+      "published_at": "2026-12-11T01:25:36Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "SiliconANGLE News"
+        },
+        "author": "Mike Wheatley",
+        "title": "Agentic security startup Runlayer gets $90M in funding from Iconiq, Khosla and Microsoft bigwigs",
+        "description": "Artificial intelligence security startup Runlayer said today it has raised $90 million in funding in a round that saw the participation of some of the biggest names in the technology industry. The round was led by Iconiq and it was joined by Khosla Ventures, …",
+        "url": "https://siliconangle.com/2026/12/10/agentic-security-startup-runlayer-gets-90m-in-funding-from-iconiq-khosla-and-microsoft-bigwigs/",
+        "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Screenshot-from-2026-12-11-08-09-00.png",
+        "publishedAt": "2026-12-11T01:25:36Z",
+        "content": "Artificial intelligence security startup Runlayer said today it has raised $90 million in funding in a round that saw the participation of some of the biggest names in the technology industry.\r\nThe r… [+4172 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "funding funding round",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.7,
+      "mentioned_companies": [
+        "Runlayer",
+        "Iconiq",
+        "Khosla",
+        "Microsoft"
+      ],
+      "importance_score": 6,
+      "ai_summary": "Runlayer获得9000万美元融资，关注安全技术发展。",
+      "business_relevance": 0.5,
+      "relevance_reason": "涉及安全技术投资",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "技术发展",
+        "投资机会"
+      ],
+      "industry_action": "关注安全技术对托管业务的影响",
+      "industry_subcategory": "funding_mna",
+      "industry_subcategory_name": "融资并购"
+    },
+    {
+      "id": "news_6d4c1b9833f9",
+      "title": "DeepSeek reportedly targets $250 billion valuation in IPO planned for mid-2027",
+      "content": "DeepSeek is seeking a valuation of around $250 billion for a planned Shanghai IPO and aims to submit its application by February 6, Reuters reported Thursday, citing people familiar with the matter. The Hangzhou-based AI developer could debut on Shanghai’s te…",
+      "url": "https://technode.com/2026/12/11/deepseek-reportedly-targets-250-billion-valuation-in-ipo-planned-for-mid-2027/",
+      "source": "TechNode",
+      "source_type": "news",
+      "author": "TechNode Feed",
+      "published_at": "2026-12-11T02:55:26Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "TechNode"
+        },
+        "author": "TechNode Feed",
+        "title": "DeepSeek reportedly targets $250 billion valuation in IPO planned for mid-2027",
+        "description": "DeepSeek is seeking a valuation of around $250 billion for a planned Shanghai IPO and aims to submit its application by February 6, Reuters reported Thursday, citing people familiar with the matter. The Hangzhou-based AI developer could debut on Shanghai’s te…",
+        "url": "https://technode.com/2026/12/11/deepseek-reportedly-targets-250-billion-valuation-in-ipo-planned-for-mid-2027/",
+        "urlToImage": "https://i0.wp.com/technode.com/wp-content/uploads/2021/08/technode-news-feed-1-1.png?fit=540%2C540&ssl=1",
+        "publishedAt": "2026-12-11T02:55:26Z",
+        "content": "DeepSeek is seeking a valuation of around $250 billion for a planned Shanghai IPO and aims to submit its application by February 6, Reuters reported Thursday, citing people familiar with the matter. … [+853 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "funding funding round",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.7,
+      "mentioned_companies": [],
+      "importance_score": 6,
+      "ai_summary": "DeepSeek计划在2027年中进行IPO，目标估值2500亿美元。",
+      "business_relevance": 0.5,
+      "relevance_reason": "涉及IPO融资动态",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "市场趋势",
+        "投资机会"
+      ],
+      "industry_action": "关注市场动态，评估潜在影响",
+      "industry_subcategory": "funding_mna",
+      "industry_subcategory_name": "融资并购"
+    },
+    {
+      "id": "news_2d24fa317b01",
+      "title": "DeepSeek weighs US$250 billion IPO valuation, filing by early February: Sources",
+      "content": "Chinese AI startup DeepSeek is seeking a valuation of around US$250 billion in an initial public offering and aims to file documents for the planned Shanghai listing by early February, two people with knowledge of the matter said.If achieved, the valuation wo…",
+      "url": "https://www.channelnewsasia.com/business/deepseek-ipo-filing-250-billion-valuation-february-2027-6688846",
+      "source": "CNA",
+      "source_type": "news",
+      "author": null,
+      "published_at": "2026-12-11T02:03:57Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "CNA"
+        },
+        "author": null,
+        "title": "DeepSeek weighs US$250 billion IPO valuation, filing by early February: Sources",
+        "description": "Chinese AI startup DeepSeek is seeking a valuation of around US$250 billion in an initial public offering and aims to file documents for the planned Shanghai listing by early February, two people with knowledge of the matter said.If achieved, the valuation wo…",
+        "url": "https://www.channelnewsasia.com/business/deepseek-ipo-filing-250-billion-valuation-february-2027-6688846",
+        "urlToImage": "https://dam.mediacorp.sg/image/upload/s--IdP7DNMo--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-10T091236Z_2_LYNXMPEMB90TY_RTROPTP_3_CHINA-DEEPSEEK-IPO.JPG?itok=HS60FOVj",
+        "publishedAt": "2026-12-11T02:03:57Z",
+        "content": "DeepSeek develops large language models that are used to power chatbots, coding agents and third-party apps. It has made some of its models openly available, widening their use among developers.\r\nIts… [+1481 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "funding funding round",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.7,
+      "mentioned_companies": [],
+      "importance_score": 7,
+      "ai_summary": "DeepSeek计划IPO，可能影响市场动态。",
+      "business_relevance": 0.5,
+      "relevance_reason": "涉及IPO和市场动态",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "市场趋势",
+        "投资机会"
+      ],
+      "industry_action": "关注市场反应和投资机会",
+      "industry_subcategory": "funding_mna",
+      "industry_subcategory_name": "融资并购"
+    },
+    {
+      "id": "news_47796ae2f9f1",
+      "title": "Mythical’s Jacob Moncrief: ‘We’re Getting the Same RFPs as Major Digital Publishers’",
+      "content": "A version of this story was originally published in On Background with Mark Stenberg, a free weekly newsletter that explores the key themes shaping the media industry. You can sign […]",
+      "url": "https://www.adweek.com/media/mythicals-jacob-moncrief-were-getting-the-same-rfps-as-major-digital-publishers/",
+      "source": "Adweek",
+      "source_type": "news",
+      "author": "Lucinda Southern",
+      "published_at": "2026-12-11T11:25:18Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Adweek"
+        },
+        "author": "Lucinda Southern",
+        "title": "Mythical’s Jacob Moncrief: ‘We’re Getting the Same RFPs as Major Digital Publishers’",
+        "description": "A version of this story was originally published in On Background with Mark Stenberg, a free weekly newsletter that explores the key themes shaping the media industry. You can sign […]",
+        "url": "https://www.adweek.com/media/mythicals-jacob-moncrief-were-getting-the-same-rfps-as-major-digital-publishers/",
+        "urlToImage": "https://static-www.adweek.com/wp-content/uploads/2026/12/GettyImages-2230544922.jpg?w=1600&h=680&crop=1",
+        "publishedAt": "2026-12-11T11:25:18Z",
+        "content": "A version of this story was originally published in On Background with Mark Stenberg, a free weekly newsletter that explores the key themes shaping the media industry. You can sign up for it here.\n\n\n… [+8228 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "funding funding round",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.7,
+      "mentioned_companies": [],
+      "importance_score": 6,
+      "ai_summary": "数字出版商的RFP动态引发关注。",
+      "business_relevance": 0.5,
+      "relevance_reason": "提到数字出版商动态",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "市场趋势",
+        "竞争格局"
+      ],
+      "industry_action": "关注数字出版行业的变化对加密市场的影响。",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_f7525762faca",
+      "title": "Carborundum Universal surges 13%; what's driving Murugappa Group stock?",
+      "content": "Carborundum Universal has partnered with Germany-based Infineon Technologies to establish a silicon carbide substrate wafer manufacturing facility in India, entailing an investment of ₹1,200 crore.",
+      "url": "https://www.business-standard.com/markets/news/carborundum-universal-surges-13-what-s-driving-murugappa-group-stock-126121100181_1.html",
+      "source": "Business Standard",
+      "source_type": "news",
+      "author": "Deepak Korgaonkar",
+      "published_at": "2026-12-11T04:25:08Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Business Standard"
+        },
+        "author": "Deepak Korgaonkar",
+        "title": "Carborundum Universal surges 13%; what's driving Murugappa Group stock?",
+        "description": "Carborundum Universal has partnered with Germany-based Infineon Technologies to establish a silicon carbide substrate wafer manufacturing facility in India, entailing an investment of ₹1,200 crore.",
+        "url": "https://www.business-standard.com/markets/news/carborundum-universal-surges-13-what-s-driving-murugappa-group-stock-126121100181_1.html",
+        "urlToImage": "https://bsmedia.business-standard.com/_media/bs/img/article/2024-05/13/full/1715586998-6425.jpg",
+        "publishedAt": "2026-12-11T04:25:08Z",
+        "content": "Carborundum Universal has partnered with Germany-based Infineon Technologies to establish a silicon carbide substrate wafer manufacturing facility in India, entailing an investment of 1,200 crore.\r\nC… [+3579 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "funding strategic investment",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.5,
+      "mentioned_companies": [],
+      "importance_score": 5,
+      "ai_summary": "",
+      "business_relevance": 1.0,
+      "relevance_reason": "",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "",
+      "impact_type": [],
+      "industry_action": "",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_60afb786a41b",
+      "title": "Highlights from Fortune Brainstorm AI San Francisco",
+      "content": "Cyber concerns were a major theme of the conference, but so too was AI's impact on knowledge work.",
+      "url": "https://fortune.com/2026/12/10/highlights-from-fortune-brainstorm-ai-san-francisco-2/",
+      "source": "Fortune",
+      "source_type": "news",
+      "author": "Jeremy Kahn",
+      "published_at": "2026-12-11T02:39:00Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": "fortune",
+          "name": "Fortune"
+        },
+        "author": "Jeremy Kahn",
+        "title": "Highlights from Fortune Brainstorm AI San Francisco",
+        "description": "Cyber concerns were a major theme of the conference, but so too was AI's impact on knowledge work.",
+        "url": "https://fortune.com/2026/12/10/highlights-from-fortune-brainstorm-ai-san-francisco-2/",
+        "urlToImage": "https://fortune.com/img-assets/wp-content/uploads/2026/12/55695832033_da10195653_o-e1796956400329.jpg",
+        "publishedAt": "2026-12-11T02:39:00Z",
+        "content": "Welcome to Eye on AI. Its Jeremy Kahn here, filling in for Beatrice today. In todays issue:<ul><li>Highlights from Fortune Brainstorm AI San Francisco.</li><li>Nscale axes Anyscale deal and delays An… [+13092 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "acquisition funding round",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.7,
+      "mentioned_companies": [],
+      "importance_score": 6,
+      "ai_summary": "讨论了加密货币行业的趋势和动态。",
+      "business_relevance": 0.5,
+      "relevance_reason": "提到加密货币行业动态",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "市场趋势",
+        "技术发展"
+      ],
+      "industry_action": "关注行业动态以调整策略",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_a0afe13ce5f5",
+      "title": "mpc-orb 0.2.7",
+      "content": "MPC package for orbit dissemination",
+      "url": "https://pypi.org/project/mpc-orb/0.2.7/",
+      "source": "Pypi.org",
+      "source_type": "news",
+      "author": null,
+      "published_at": "2026-12-11T01:01:19Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Pypi.org"
+        },
+        "author": null,
+        "title": "mpc-orb 0.2.7",
+        "description": "MPC package for orbit dissemination",
+        "url": "https://pypi.org/project/mpc-orb/0.2.7/",
+        "urlToImage": null,
+        "publishedAt": "2026-12-11T01:01:19Z",
+        "content": "A required part of this site couldnt load. This may be due to a browser\r\n extension, network issues, or browser settings. Please check your\r\n connection, disable any ad blockers, or try using a diffe… [+12 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "MPC",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.7,
+      "mentioned_companies": [],
+      "importance_score": 6,
+      "ai_summary": "MPC技术的发展可能影响稳定币托管行业。",
+      "business_relevance": 0.5,
+      "relevance_reason": "提到MPC技术",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "技术发展",
+        "竞争格局"
+      ],
+      "industry_action": "关注MPC技术的应用与发展动态",
+      "industry_subcategory": "custody_mpc_risk",
+      "industry_subcategory_name": "托管与风险"
+    },
+    {
+      "id": "news_c93b3a2089c3",
+      "title": "Millennium's Institutional Era Is in Full Swing - Business Insider",
+      "content": "Millennium's Institutional Era Is in Full Swing  Business Insider",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiowFBVV95cUxQS2pOWFU1eXU3VDZoNVJfa3JBcl80MEE2SUdYXzRUMFhfS3ZaSUVqaktVemVtNkJUd3EtTG9uX1NGVXdtYkxaUWttUnNhZlFCTHBDSWdDRnBtUU5XU3E1cHIzWmNRVGprTm03dWZPRXg1MW40cHBHQWRkRzdRbnJDaDFNWkQtZ1RtT3RhTDF5WURmcW9RekpidU1nX0p1ZlVHLU4w?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jBjuwEu04Vjexhl4ALI_Ar8ZxVANfSqglwQG98XaVLaK18t9l03Zgx46S3pdS-KxOeIclZYx_RPWUeensotNwhA57ogKfvm",
+      "source": "Google News",
+      "source_type": "news",
+      "author": null,
+      "published_at": "2026-12-11T14:57:00Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": "google-news",
+          "name": "Google News"
+        },
+        "author": null,
+        "title": "Millennium's Institutional Era Is in Full Swing - Business Insider",
+        "description": "Millennium's Institutional Era Is in Full Swing  Business Insider",
+        "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiowFBVV95cUxQS2pOWFU1eXU3VDZoNVJfa3JBcl80MEE2SUdYXzRUMFhfS3ZaSUVqaktVemVtNkJUd3EtTG9uX1NGVXdtYkxaUWttUnNhZlFCTHBDSWdDRnBtUU5XU3E1cHIzWmNRVGprTm03dWZPRXg1MW40cHBHQWRkRzdRbnJDaDFNWkQtZ1RtT3RhTDF5WURmcW9RekpidU1nX0p1ZlVHLU4w?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jBjuwEu04Vjexhl4ALI_Ar8ZxVANfSqglwQG98XaVLaK18t9l03Zgx46S3pdS-KxOeIclZYx_RPWUeensotNwhA57ogKfvm",
+        "urlToImage": null,
+        "publishedAt": "2026-12-11T14:57:00Z",
+        "content": "We use cookies\r\nand data, including IP addresses, to\r\n<ul><li>Deliver and maintain Google services</li><li>Track outages and protect against spam, fraud, and abuse</li><li>Measure audience engagement… [+1202 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "institutional",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [],
+      "importance_score": 6,
+      "ai_summary": "Millennium在加密行业的机构化进程加速。",
+      "business_relevance": 0.7,
+      "relevance_reason": "提到加密货币监管",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "监管影响",
+        "市场趋势"
+      ],
+      "industry_action": "关注监管政策变化对业务的影响。",
+      "industry_subcategory": "custody_mpc_risk",
+      "industry_subcategory_name": "托管与风险"
+    },
+    {
+      "id": "news_846ed6bcd2d7",
+      "title": "7 Useful Tech Stocking Stuffers That Get Used Past January",
+      "content": "Seven tech stocking stuffers under $50, from a $9.99 two-pack of Anker USB-C cables to a $43.99 MagSafe wallet with full Find My, each one useful the week after Christmas.",
+      "url": "https://the-gadgeteer.com/2026/12/11/7-tech-stocking-stuffers-under-50/",
+      "source": "The Gadgeteer",
+      "source_type": "news",
+      "author": "Rei Padla",
+      "published_at": "2026-12-11T10:30:00Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "The Gadgeteer"
+        },
+        "author": "Rei Padla",
+        "title": "7 Useful Tech Stocking Stuffers That Get Used Past January",
+        "description": "Seven tech stocking stuffers under $50, from a $9.99 two-pack of Anker USB-C cables to a $43.99 MagSafe wallet with full Find My, each one useful the week after Christmas.",
+        "url": "https://the-gadgeteer.com/2026/12/11/7-tech-stocking-stuffers-under-50/",
+        "urlToImage": "https://the-gadgeteer.com/wp-content/uploads/2026/12/hero-esr.jpg",
+        "publishedAt": "2026-12-11T10:30:00Z",
+        "content": "If you buy something from a link in this article, we may earn a commission. Learn more\r\nA good stocking stuffer gets used before New Years Day. A bad one goes into a drawer with the novelty socks and… [+8362 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "wallet",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.5,
+      "mentioned_companies": [],
+      "importance_score": 5,
+      "ai_summary": "",
+      "business_relevance": 1.0,
+      "relevance_reason": "",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "",
+      "impact_type": [],
+      "industry_action": "",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_f268b23120fc",
+      "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
+      "content": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since the U.K. sanctions, …",
+      "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
+      "source": "Krebs on Security",
+      "source_type": "news",
+      "author": "BrianKrebs",
+      "published_at": "2026-12-11T13:07:34Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Krebs on Security"
+        },
+        "author": "BrianKrebs",
+        "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
+        "description": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since the U.K. sanctions, …",
+        "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
+        "urlToImage": null,
+        "publishedAt": "2026-12-11T13:07:34Z",
+        "content": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its … [+10208 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "wallet",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.7,
+      "mentioned_companies": [],
+      "importance_score": 5,
+      "ai_summary": "加密交易所Cryptomus重新品牌化并采用新模式。",
+      "business_relevance": 0.5,
+      "relevance_reason": "提到加密交易所动态",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "市场趋势",
+        "竞争格局"
+      ],
+      "industry_action": "关注市场动态，评估潜在影响。",
+      "industry_subcategory": "regulation_licensing",
+      "industry_subcategory_name": "监管牌照"
+    },
+    {
+      "id": "news_55c5e186613f",
+      "title": "Bitcoin Quantum Risk: Why 33% of Supply Has Exposed Public Keys",
+      "content": "Bitcoin quantum risk tracker puts 6.6 million BTC behind exposed public keys, highlighting wallet fixes and the challenge of protecting dormant coins.\nThe post Bitcoin Quantum Risk: Why 33% of Supply Has Exposed Public Keys appeared first on Bitcoin Foundatio…",
+      "url": "https://bitcoinfoundation.org/news/bitcoin/bitcoin-quantum-risk-why-33-of-supply-has-exposed-public-keys/",
+      "source": "Bitcoinfoundation.org",
+      "source_type": "news",
+      "author": "Alexander Nauman",
+      "published_at": "2026-12-11T08:29:36Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Bitcoinfoundation.org"
+        },
+        "author": "Alexander Nauman",
+        "title": "Bitcoin Quantum Risk: Why 33% of Supply Has Exposed Public Keys",
+        "description": "Bitcoin quantum risk tracker puts 6.6 million BTC behind exposed public keys, highlighting wallet fixes and the challenge of protecting dormant coins.\nThe post Bitcoin Quantum Risk: Why 33% of Supply Has Exposed Public Keys appeared first on Bitcoin Foundatio…",
+        "url": "https://bitcoinfoundation.org/news/bitcoin/bitcoin-quantum-risk-why-33-of-supply-has-exposed-public-keys/",
+        "urlToImage": "https://bitcoinfoundation.org/wp-content/uploads/2026/12/bitcoin-quantum-risk-why-33-of-supply-has-exposed-public-keys.webp",
+        "publishedAt": "2026-12-11T08:29:36Z",
+        "content": "The Quantum Ledger tracker put Bitcoin quantum risk exposure at roughly 6.6 million BTC$46,352.00, or 33% of circulating supply, on December 10, 2026. Its count of coins held behind publicly exposed … [+11110 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "wallet",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.7,
+      "mentioned_companies": [],
+      "importance_score": 6,
+      "ai_summary": "比特币的量子风险可能影响行业安全性。",
+      "business_relevance": 0.5,
+      "relevance_reason": "提到比特币安全风险",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "技术发展",
+        "竞争格局"
+      ],
+      "industry_action": "关注量子计算对加密安全的影响",
+      "industry_subcategory": "custody_mpc_risk",
+      "industry_subcategory_name": "托管与风险"
+    },
+    {
+      "id": "news_6dfbb35306e2",
+      "title": "Supreme Court orders banks to release frozen fraud funds within 48 hours or 8% annual interest for delays: Report",
+      "content": "The Supreme Court has ordered banks to release court-frozen cyber fraud funds within 48 hours or pay 8% annual interest for delays. Banks must explain in writing if they cannot comply. The court also reviewed proposed RBI measures to strengthen fraud preventi…",
+      "url": "https://www.livemint.com/money/supreme-court-orders-banks-to-release-frozen-fraud-funds-within-48-hours-or-8-annual-interest-for-delays-report-11796967714069.html",
+      "source": "Livemint",
+      "source_type": "news",
+      "author": "Livemint",
+      "published_at": "2026-12-11T06:58:37Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Livemint"
+        },
+        "author": "Livemint",
+        "title": "Supreme Court orders banks to release frozen fraud funds within 48 hours or 8% annual interest for delays: Report",
+        "description": "The Supreme Court has ordered banks to release court-frozen cyber fraud funds within 48 hours or pay 8% annual interest for delays. Banks must explain in writing if they cannot comply. The court also reviewed proposed RBI measures to strengthen fraud preventi…",
+        "url": "https://www.livemint.com/money/supreme-court-orders-banks-to-release-frozen-fraud-funds-within-48-hours-or-8-annual-interest-for-delays-report-11796967714069.html",
+        "urlToImage": "https://www.livemint.com/lm-img/img/2026/12/11/1600x900/logo/e-rupee_1757342057334_1757342068964_1796972186992_Uk3i_90df79a6-26f3-44ce-874c-039c73274ccc_te40.jpeg",
+        "publishedAt": "2026-12-11T06:58:37Z",
+        "content": "The Supreme Court of India has ordered banks to release frozen cyberfraud funds within 48 hours or pay 8% interest per annum for delay, according to a report today by NDTV Profit citing court documen… [+3132 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "institutional compliance",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [],
+      "importance_score": 6,
+      "ai_summary": "最高法院要求银行释放被冻结的欺诈资金。",
+      "business_relevance": 0.5,
+      "relevance_reason": "涉及金融监管动态",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "监管影响",
+        "市场趋势"
+      ],
+      "industry_action": "关注未来金融监管政策变化",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_697288838761",
+      "title": "Nextgen’s GHAF Gives UAE Institutions an Audit Trail for AI Answers",
+      "content": "GHAF lets UAE agencies and large businesses check AI answers against the rules they cite.\nThe platform cites specific regulatory clauses and records which model and sources it used. It can also run on isolated systems for classified work.",
+      "url": "https://me.pcmag.com/en/ai/38803/nextgens-ghaf-gives-uae-institutions-an-audit-trail-for-ai-answers",
+      "source": "PCMag.com",
+      "source_type": "news",
+      "author": "Pcmag Middle East Staff",
+      "published_at": "2026-12-11T05:31:05Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "PCMag.com"
+        },
+        "author": "Pcmag Middle East Staff",
+        "title": "Nextgen’s GHAF Gives UAE Institutions an Audit Trail for AI Answers",
+        "description": "GHAF lets UAE agencies and large businesses check AI answers against the rules they cite.\nThe platform cites specific regulatory clauses and records which model and sources it used. It can also run on isolated systems for classified work.",
+        "url": "https://me.pcmag.com/en/ai/38803/nextgens-ghaf-gives-uae-institutions-an-audit-trail-for-ai-answers",
+        "urlToImage": "https://sm.pcmag.com/pcmag_me/photo/default/officials-tracing-ai-answers-to-governing-rules-6b1aad8a9963_zj4j.jpg",
+        "publishedAt": "2026-12-11T05:31:05Z",
+        "content": "Dubai-based Nextgen has launched GHAF, a sovereign AI platform that lets UAE institutions trace answers to specific regulatory clauses and review them in an audit log.\r\nNextgen is offering GHAF to go… [+1617 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "institutional compliance",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.7,
+      "mentioned_companies": [],
+      "importance_score": 5,
+      "ai_summary": "UAE机构获得AI答案的审计跟踪。",
+      "business_relevance": 0.5,
+      "relevance_reason": "提到AI审计跟踪",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "技术发展",
+        "市场趋势"
+      ],
+      "industry_action": "",
+      "industry_subcategory": "custody_mpc_risk",
+      "industry_subcategory_name": "托管与风险"
+    },
+    {
+      "id": "news_b3ddd994fd84",
+      "title": "Article: Architecture as Code for the Agentic AI Era: Lessons from FINOS CALM",
+      "content": "FINOS CALM treats software architecture as versioned JSON validated by JSON Schema and Spectral rules, instead of hand-drawn diagrams that go stale. This lets AI coding agents check changes against organizational patterns and controls. Current limitations inc…",
+      "url": "https://www.infoq.com/articles/architecture-as-code-finos-calm/",
+      "source": "InfoQ.com",
+      "source_type": "news",
+      "author": "Akshar Prabhu Desai",
+      "published_at": "2026-12-11T09:00:00Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "InfoQ.com"
+        },
+        "author": "Akshar Prabhu Desai",
+        "title": "Article: Architecture as Code for the Agentic AI Era: Lessons from FINOS CALM",
+        "description": "FINOS CALM treats software architecture as versioned JSON validated by JSON Schema and Spectral rules, instead of hand-drawn diagrams that go stale. This lets AI coding agents check changes against organizational patterns and controls. Current limitations inc…",
+        "url": "https://www.infoq.com/articles/architecture-as-code-finos-calm/",
+        "urlToImage": "https://res.infoq.com/articles/architecture-as-code-finos-calm/en/smallimage/architecture-as-code-finos-calm-thumbnail-1796308409925.jpg",
+        "publishedAt": "2026-12-11T09:00:00Z",
+        "content": "<ul><li>Hand-drawn architecture diagrams fall out of sync with production systems almost immediately, leaving both human engineers and AI coding agents without a reliable map of system boundaries.</l… [+23913 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "institutional compliance",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.7,
+      "mentioned_companies": [],
+      "importance_score": 6,
+      "ai_summary": "文章讨论了与区块链相关的架构和技术发展。",
+      "business_relevance": 0.5,
+      "relevance_reason": "涉及区块链基础设施",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "技术发展",
+        "市场趋势"
+      ],
+      "industry_action": "关注区块链技术的最新进展",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "title": "Fed’s Waller says ‘DeFi crypto bros’ can’t escape the need for trust",
+      "description": "Fed Gov. Waller said tokenized assets still depend on trust, laws and governance, and called CBDCs \"a solution searching for a problem.\"",
+      "url": "https://www.theblock.co/news/defi/2026-12-11-feds-waller-says-defi-crypto-bros-cant-escape-the-need-for-trust-454916",
+      "source": "The Block",
+      "source_category": "media",
+      "published_at": "2026-12-11T20:16:59",
+      "data_type": "rss",
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [],
+      "importance_score": 7,
+      "ai_summary": "美联储官员强调加密资产仍需信任和监管。",
+      "business_relevance": 0.7,
+      "relevance_reason": "提及加密监管与信任问题",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "high",
+      "impact_type": [
+        "监管影响",
+        "市场趋势"
+      ],
+      "industry_action": "关注监管动态，调整合规策略。",
+      "industry_subcategory": "regulation_licensing",
+      "industry_subcategory_name": "监管牌照"
+    },
+    {
+      "title": "How AI Is Hunting Bugs in Crypto Code and Cryptography",
+      "description": "AI models are finding bugs in crypto code and cryptography, a boon for auditors that could also help attackers find weaknesses first.",
+      "url": "https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and-cryptography",
+      "source": "Decrypt",
+      "source_category": "media",
+      "published_at": "2026-12-12T15:01:03",
+      "data_type": "rss",
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [],
+      "importance_score": 7,
+      "ai_summary": "AI在加密代码中发现漏洞，影响审计和安全。",
+      "business_relevance": 0.7,
+      "relevance_reason": "提到加密技术漏洞",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "high",
+      "impact_type": [
+        "技术发展",
+        "竞争格局"
+      ],
+      "industry_action": "关注AI在加密安全中的应用趋势",
+      "industry_subcategory": "regulation_licensing",
+      "industry_subcategory_name": "监管牌照"
+    },
+    {
+      "title": "FDIC Stablecoin Rule Clarifies the Scope of Deposit Insurance - PYMNTS.com",
+      "description": "FDIC Stablecoin Rule Clarifies the Scope of Deposit Insurance&nbsp;&nbsp;PYMNTS.com",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbk13WkR0Y3dJRFFqekZubnZaQXFXQ0Q3aTctcjhvNnh2NWEtYkN1VDhvb1RBekYzYUJVTmU0amh3NTlKOTZXdE1zeUJGdUl1QTdicDhCR0x0bktjc2tyZWJnUzhFc3Ntc3pINndieGw1RTQ2VlBUcUJfdkhwd3J3clJMMDF5Ty1RNTZOSGdiOTdrTDZzTURlTDdjR0Q?oc=5",
+      "source": "Google News (stablecoin payment)",
+      "source_category": "google_news",
+      "published_at": "2026-12-11T16:56:55",
+      "data_type": "rss",
+      "search_keyword": "stablecoin payment",
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.9,
+      "mentioned_companies": [],
+      "importance_score": 7,
+      "ai_summary": "FDIC稳定币规则明确存款保险范围",
+      "business_relevance": 0.7,
+      "relevance_reason": "涉及稳定币监管",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "high",
+      "impact_type": [
+        "监管影响",
+        "市场趋势"
+      ],
+      "industry_action": "关注监管动态，调整合规策略",
+      "industry_subcategory": "stablecoin_payments",
+      "industry_subcategory_name": "稳定币支付"
+    },
+    {
+      "title": "Stablecoin Payments Could Match Visa and Mastercard’s Transaction Count by 2033 - Yahoo Finance",
+      "description": "Stablecoin Payments Could Match Visa and Mastercard’s Transaction Count by 2033&nbsp;&nbsp;Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNjZIZmpOa1prdndBYm5YbDF6T2gzYzBIQ1VpaTFxUDRFZ0V1YXl6THpHb3BYeDNRSVMxY1d0R1ctZ3Nsb29oTUpBVmhpR0JqMFRaOUJQdndERHd4UmtpaDJCVnBrTnFVSUxuVGp4c0JDdFh5LTdCanVoeVNBOFRyT1VfTWZPU05aeF94ZHpYVng5WDZLUS1QZDRiUURmaTJQdFdR?oc=5",
+      "source": "Google News (stablecoin settlement)",
+      "source_category": "google_news",
+      "published_at": "2026-12-12T13:02:17",
+      "data_type": "rss",
+      "search_keyword": "stablecoin settlement",
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.9,
+      "mentioned_companies": [],
+      "importance_score": 7,
+      "ai_summary": "稳定币支付预计到2033年将与Visa和Mastercard的交易量相匹配。",
+      "business_relevance": 0.8,
+      "relevance_reason": "提到稳定币支付",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "high",
+      "impact_type": [
+        "市场趋势",
+        "竞争格局"
+      ],
+      "industry_action": "关注稳定币支付的发展动态",
+      "industry_subcategory": "stablecoin_payments",
+      "industry_subcategory_name": "稳定币支付"
+    }
+  ],
+  "company": [
+    {
+      "id": "news_5cd59fd91bd5",
+      "title": "Tether backs Ethena's digital dollar expansion",
+      "content": "Tether plans to invest in Ethena Labs. Ethena targets institutional USDT lending in early 2027. So, Tether is the issuer of USDT. Ethena actually is the issuer of their own\n00:13 Speaker A\nIt's a stablecoin of sorts. They used to call them algorithmic stablec…",
+      "url": "https://biztoc.com/x/7bb81bfb252506ae",
+      "source": "Biztoc.com",
+      "source_type": "news",
+      "author": null,
+      "published_at": "2026-12-11T13:43:29Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Biztoc.com"
+        },
+        "author": null,
+        "title": "Tether backs Ethena's digital dollar expansion",
+        "description": "Tether plans to invest in Ethena Labs. Ethena targets institutional USDT lending in early 2027. So, Tether is the issuer of USDT. Ethena actually is the issuer of their own\n00:13 Speaker A\nIt's a stablecoin of sorts. They used to call them algorithmic stablec…",
+        "url": "https://biztoc.com/x/7bb81bfb252506ae",
+        "urlToImage": "https://cdn.biztoc.com/7bb81bfb252506ae_s.webp",
+        "publishedAt": "2026-12-11T13:43:29Z",
+        "content": "Tether plans to invest in Ethena Labs. Ethena targets institutional USDT lending in early 2027. So, Tether is the issuer of USDT. Ethena actually is the issuer of their own00:13 Speaker AIt's a stabl… [+139 chars]",
+        "priority_weight": 1.0,
+        "search_keyword": "stablecoin",
+        "source_quality": "medium"
+      },
+      "business_category": "competitors",
+      "business_category_cn": "竞争对手",
+      "ai_confidence": 0.9,
+      "mentioned_companies": [
+        "Tether",
+        "Ethena"
+      ],
+      "importance_score": 8,
+      "ai_summary": "Tether支持Ethena的数字美元扩展，影响市场竞争。",
+      "business_relevance": 0.9,
+      "relevance_reason": "提到稳定币扩展",
+      "threat_level": "high",
+      "impact_areas": [
+        "产品竞争",
+        "市场定价"
+      ],
+      "suggested_action": "关注Tether的市场动态，调整策略。",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "",
+      "impact_type": [],
+      "industry_action": ""
+    }
+  ],
+  "funding": [
+    {
+      "id": "news_7d61050a7691",
+      "title": "SBI Holdings faces $110.8M loss on XRP treasury investment as XRP risks falling to $0.65",
+      "content": "Key takeaways SBI Holdings and its affiliates face an estimated unrealized loss of $110.8 million on their $195 million investment in XRP treasury company Evernorth. XRP remains below its major moving averages as macroeconomic uncertainty and weak investor se…",
+      "url": "https://coinjournal.net/news/sbi-holdings-faces-110-8m-loss-on-xrp-treasury-investment-as-xrp-risks-falling-to-0-65/",
+      "source": "Coinjournal.net",
+      "source_type": "news",
+      "author": "Hassan Maishera",
+      "published_at": "2026-12-11T09:38:59Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Coinjournal.net"
+        },
+        "author": "Hassan Maishera",
+        "title": "SBI Holdings faces $110.8M loss on XRP treasury investment as XRP risks falling to $0.65",
+        "description": "Key takeaways SBI Holdings and its affiliates face an estimated unrealized loss of $110.8 million on their $195 million investment in XRP treasury company Evernorth. XRP remains below its major moving averages as macroeconomic uncertainty and weak investor se…",
+        "url": "https://coinjournal.net/news/sbi-holdings-faces-110-8m-loss-on-xrp-treasury-investment-as-xrp-risks-falling-to-0-65/",
+        "urlToImage": "https://coinjournal.net/wp-content/uploads/2023/03/06_SBI-Holdings-icon-on-a-tablet-4.jpg",
+        "publishedAt": "2026-12-11T09:38:59Z",
+        "content": "Key takeaways\r\n<ul><li>SBI Holdings and its affiliates face an estimated unrealized loss of $110.8 million on their $195 million investment in XRP treasury company Evernorth.</li><li>XRP remains belo… [+4976 chars]",
+        "priority_weight": 1.0,
+        "search_keyword": "stablecoin",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.7,
+      "mentioned_companies": [
+        "SBI Holdings"
+      ],
+      "importance_score": 5,
+      "ai_summary": "SBI Holdings因XRP投资面临损失，影响市场情绪。",
+      "business_relevance": 0.5,
+      "relevance_reason": "提到XRP价格波动",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "市场趋势",
+        "竞争格局"
+      ],
+      "industry_action": "关注XRP价格波动对市场的影响。",
+      "industry_subcategory": "stablecoin_payments",
+      "industry_subcategory_name": "稳定币支付"
+    }
+  ]
+}
