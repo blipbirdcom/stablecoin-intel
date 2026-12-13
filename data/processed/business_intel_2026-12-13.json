@@ -1,0 +1,1782 @@
+{
+  "competitors": [],
+  "clients": [],
+  "industry": [
+    {
+      "id": "news_f3ffb604a134",
+      "title": "Ledger confirms Bitcoin app flaw, BitGo CEO on a Satoshi coin dump, and more",
+      "content": "In today's newsletter, Ledger confirms Bitcoin app flaw; BitGo CEO says bitcoin would recover 'pretty fast' from a Satoshi coin dump; and more.",
+      "url": "https://biztoc.com/x/06b62d3255041a0f",
+      "source": "Biztoc.com",
+      "source_type": "news",
+      "author": null,
+      "published_at": "2026-12-12T05:42:28Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Biztoc.com"
+        },
+        "author": null,
+        "title": "Ledger confirms Bitcoin app flaw, BitGo CEO on a Satoshi coin dump, and more",
+        "description": "In today's newsletter, Ledger confirms Bitcoin app flaw; BitGo CEO says bitcoin would recover 'pretty fast' from a Satoshi coin dump; and more.",
+        "url": "https://biztoc.com/x/06b62d3255041a0f",
+        "urlToImage": "https://cdn.biztoc.com/06b62d3255041a0f_s.webp",
+        "publishedAt": "2026-12-12T05:42:28Z",
+        "content": "In today's newsletter, Ledger confirms Bitcoin app flaw; BitGo CEO says bitcoin would recover 'pretty fast' from a Satoshi coin dump; and more.\r\nThis story appeared on theblock.co, 2026-12-12 05:40:0… [+1 chars]",
+        "priority_weight": 1.5,
+        "search_keyword": "BitGo",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.7,
+      "mentioned_companies": [
+        "Ledger",
+        "BitGo"
+      ],
+      "importance_score": 6,
+      "ai_summary": "Ledger确认比特币应用存在漏洞，影响行业安全性。",
+      "business_relevance": 0.5,
+      "relevance_reason": "提到比特币应用漏洞",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "技术发展",
+        "竞争格局"
+      ],
+      "industry_action": "关注安全漏洞对市场的潜在影响",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_842bdc79fcd2",
+      "title": "Crypto’s next reckoning: artificial intelligence, quantum computing, and Washington",
+      "content": "AI, quantum and a new Congress all test crypto’s trust",
+      "url": "https://fortune.com/2026/12/12/crypto-reckoning-ai-quantum-computing-washington-bitcoin/",
+      "source": "Fortune",
+      "source_type": "news",
+      "author": "Fotis Konstantinidis, Joel Cohen",
+      "published_at": "2026-12-12T13:00:00Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": "fortune",
+          "name": "Fortune"
+        },
+        "author": "Fotis Konstantinidis, Joel Cohen",
+        "title": "Crypto’s next reckoning: artificial intelligence, quantum computing, and Washington",
+        "description": "AI, quantum and a new Congress all test crypto’s trust",
+        "url": "https://fortune.com/2026/12/12/crypto-reckoning-ai-quantum-computing-washington-bitcoin/",
+        "urlToImage": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2308120207-e1796822484859.jpg",
+        "publishedAt": "2026-12-12T13:00:00Z",
+        "content": "For much of its existence, cryptocurrency has been valued on the premise that mathematics could provide a more dependable foundation for financial transactions than governments or traditional financi… [+7320 chars]",
+        "priority_weight": 1.0,
+        "search_keyword": "stablecoin",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [],
+      "importance_score": 6,
+      "ai_summary": "文章讨论了加密货币的监管和技术发展趋势。",
+      "business_relevance": 0.5,
+      "relevance_reason": "涉及加密货币监管",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "监管影响",
+        "市场趋势",
+        "技术发展"
+      ],
+      "industry_action": "关注监管动态，调整合规策略",
+      "industry_subcategory": "regulation_licensing",
+      "industry_subcategory_name": "监管牌照"
+    },
+    {
+      "id": "news_8176fd62a13b",
+      "title": "XRP borrowing costs could rise even if demand for new loans stops growing",
+      "content": "The public Ethereum market offers a benchmark for how quickly fresh borrowing can raise rates for loans backed by wrapped XRP.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+      "url": "https://cryptoslate.com/xrp-borrowing-costs-could-rise-even-if-demand-for-new-loans-stops-growing/",
+      "source": "CryptoSlate",
+      "source_type": "news",
+      "author": "Liam Akiba Wright",
+      "published_at": "2026-12-12T00:40:40Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "CryptoSlate"
+        },
+        "author": "Liam Akiba Wright",
+        "title": "XRP borrowing costs could rise even if demand for new loans stops growing",
+        "description": "The public Ethereum market offers a benchmark for how quickly fresh borrowing can raise rates for loans backed by wrapped XRP.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+        "url": "https://cryptoslate.com/xrp-borrowing-costs-could-rise-even-if-demand-for-new-loans-stops-growing/",
+        "urlToImage": "https://cryptoslate.com/wp-content/uploads/2026/12/morpho-xrp-liquidity-reservoir-960x720.webp",
+        "publishedAt": "2026-12-12T00:40:40Z",
+        "content": "Uphold opened XRP-backed loans in its mobile app on Dec. 10, letting customers in eligible US states borrow Ripples dollar stablecoin (RLUSD) against XRP they already own.\r\nAn existing Ethereum marke… [+4213 chars]",
+        "priority_weight": 1.0,
+        "search_keyword": "stablecoin",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.7,
+      "mentioned_companies": [],
+      "importance_score": 5,
+      "ai_summary": "XRP借贷成本可能上升，影响市场动态。",
+      "business_relevance": 0.5,
+      "relevance_reason": "提到借贷成本与需求",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "市场趋势",
+        "竞争格局"
+      ],
+      "industry_action": "关注借贷市场变化，评估影响",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_f1ce5ad84952",
+      "title": "Putting The Digital Euro On The Fast Track",
+      "content": "Photo Credit:\n \n IMFBy Thomas KolbeWhoever watches over transactions controls economic life -- from households to corporations.",
+      "url": "https://www.americanthinker.com/articles/2026/12/putting-the-digital-euro-on-the-fast-track/",
+      "source": "Americanthinker.com",
+      "source_type": "news",
+      "author": null,
+      "published_at": "2026-12-12T05:00:00Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Americanthinker.com"
+        },
+        "author": null,
+        "title": "Putting The Digital Euro On The Fast Track",
+        "description": "Photo Credit:\n \n IMFBy Thomas KolbeWhoever watches over transactions controls economic life -- from households to corporations.",
+        "url": "https://www.americanthinker.com/articles/2026/12/putting-the-digital-euro-on-the-fast-track/",
+        "urlToImage": "https://images.americanthinker.com/6c/6czhlltptuvlrizbn0yk_1200.jpg",
+        "publishedAt": "2026-12-12T05:00:00Z",
+        "content": "On Thursday morning, negotiators from the EU Council and the European Parliament agreed on a legal framework for introducing the digital euro. Users will be able to hold up to 3,000 euros in a digita… [+7097 chars]",
+        "priority_weight": 1.0,
+        "search_keyword": "USDC",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [],
+      "importance_score": 7,
+      "ai_summary": "数字欧元的快速推进将影响支付行业的发展。",
+      "business_relevance": 0.7,
+      "relevance_reason": "提到数字欧元与支付",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "high",
+      "impact_type": [
+        "市场趋势",
+        "监管影响"
+      ],
+      "industry_action": "关注数字欧元对支付市场的潜在影响。",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_651f2335d852",
+      "title": "satsgate-sdk 0.11.2",
+      "content": "Charge AI agents in Lightning and USDC on the same 402. Payments go straight to your wallet. 500 free unlocks a month.",
+      "url": "https://pypi.org/project/satsgate-sdk/0.11.2/",
+      "source": "Pypi.org",
+      "source_type": "news",
+      "author": null,
+      "published_at": "2026-12-12T01:27:12Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Pypi.org"
+        },
+        "author": null,
+        "title": "satsgate-sdk 0.11.2",
+        "description": "Charge AI agents in Lightning and USDC on the same 402. Payments go straight to your wallet. 500 free unlocks a month.",
+        "url": "https://pypi.org/project/satsgate-sdk/0.11.2/",
+        "urlToImage": null,
+        "publishedAt": "2026-12-12T01:27:12Z",
+        "content": "A required part of this site couldnt load. This may be due to a browser\r\n extension, network issues, or browser settings. Please check your\r\n connection, disable any ad blockers, or try using a diffe… [+12 chars]",
+        "priority_weight": 1.0,
+        "search_keyword": "USDC",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.7,
+      "mentioned_companies": [],
+      "importance_score": 5,
+      "ai_summary": "satsgate-sdk 更新涉及区块链技术进展。",
+      "business_relevance": 0.5,
+      "relevance_reason": "涉及区块链基础设施",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "技术发展"
+      ],
+      "industry_action": "",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_12f633bcf229",
+      "title": "stilebase-sdk 0.3.1",
+      "content": "Charge AI agents per request with x402 (USDC on Base), settled through Stilebase. People pass straight through. FastAPI, Starlette, Django, Flask, any ASGI or WSGI app.",
+      "url": "https://pypi.org/project/stilebase-sdk/0.3.1/",
+      "source": "Pypi.org",
+      "source_type": "news",
+      "author": null,
+      "published_at": "2026-12-12T11:27:59Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Pypi.org"
+        },
+        "author": null,
+        "title": "stilebase-sdk 0.3.1",
+        "description": "Charge AI agents per request with x402 (USDC on Base), settled through Stilebase. People pass straight through. FastAPI, Starlette, Django, Flask, any ASGI or WSGI app.",
+        "url": "https://pypi.org/project/stilebase-sdk/0.3.1/",
+        "urlToImage": null,
+        "publishedAt": "2026-12-12T11:27:59Z",
+        "content": "A required part of this site couldnt load. This may be due to a browser\r\n extension, network issues, or browser settings. Please check your\r\n connection, disable any ad blockers, or try using a diffe… [+12 chars]",
+        "priority_weight": 1.0,
+        "search_keyword": "USDC",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.7,
+      "mentioned_companies": [],
+      "importance_score": 5,
+      "ai_summary": "发布了区块链基础设施的更新版本。",
+      "business_relevance": 0.5,
+      "relevance_reason": "提到区块链基础设施",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "技术发展"
+      ],
+      "industry_action": "关注技术更新对市场的影响。",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_67c3e967a2e0",
+      "title": "agentpay-markets-mcp added to PyPI",
+      "content": "MCP server for AgentPay Markets: live crypto, stock and memecoin prices paid per query in USDC via x402 (0.002 USDC/query, paid by the calling agent).",
+      "url": "https://pypi.org/project/agentpay-markets-mcp/",
+      "source": "Pypi.org",
+      "source_type": "news",
+      "author": null,
+      "published_at": "2026-12-12T13:31:01Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Pypi.org"
+        },
+        "author": null,
+        "title": "agentpay-markets-mcp added to PyPI",
+        "description": "MCP server for AgentPay Markets: live crypto, stock and memecoin prices paid per query in USDC via x402 (0.002 USDC/query, paid by the calling agent).",
+        "url": "https://pypi.org/project/agentpay-markets-mcp/",
+        "urlToImage": null,
+        "publishedAt": "2026-12-12T13:31:01Z",
+        "content": "A required part of this site couldnt load. This may be due to a browser\r\n extension, network issues, or browser settings. Please check your\r\n connection, disable any ad blockers, or try using a diffe… [+12 chars]",
+        "priority_weight": 1.0,
+        "search_keyword": "USDC",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.7,
+      "mentioned_companies": [],
+      "importance_score": 5,
+      "ai_summary": "agentpay-markets-mcp被添加到PyPI，涉及加密技术。",
+      "business_relevance": 0.5,
+      "relevance_reason": "提到加密货币相关技术",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "技术发展"
+      ],
+      "industry_action": "",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_1b9ef052717a",
+      "title": "quantgap-sdk added to PyPI",
+      "content": "Zero-dependency Python SDK for QuantGap deterministic EIA energy, 18-ticker SEC Form 4, and Hyperliquid perp funding telemetry (x402 Base USDC & pm_pass_* micro-USDC keys).",
+      "url": "https://pypi.org/project/quantgap-sdk/",
+      "source": "Pypi.org",
+      "source_type": "news",
+      "author": null,
+      "published_at": "2026-12-12T01:58:29Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Pypi.org"
+        },
+        "author": null,
+        "title": "quantgap-sdk added to PyPI",
+        "description": "Zero-dependency Python SDK for QuantGap deterministic EIA energy, 18-ticker SEC Form 4, and Hyperliquid perp funding telemetry (x402 Base USDC & pm_pass_* micro-USDC keys).",
+        "url": "https://pypi.org/project/quantgap-sdk/",
+        "urlToImage": null,
+        "publishedAt": "2026-12-12T01:58:29Z",
+        "content": "A required part of this site couldnt load. This may be due to a browser\r\n extension, network issues, or browser settings. Please check your\r\n connection, disable any ad blockers, or try using a diffe… [+12 chars]",
+        "priority_weight": 1.0,
+        "search_keyword": "USDC",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.7,
+      "mentioned_companies": [],
+      "importance_score": 5,
+      "ai_summary": "quantgap-sdk 被添加到 PyPI，涉及区块链技术发展。",
+      "business_relevance": 0.5,
+      "relevance_reason": "提到区块链基础设施",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "技术发展"
+      ],
+      "industry_action": "",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_75794cb94b84",
+      "title": "What Is NBR Crypto? $880M Market Cap Meets $290 in Daily Volume",
+      "content": "NBR crypto launched on Base with an $881 million market cap and just $290 in daily volume, highlighting thin trading and confusion over its reserve name.\nThe post What Is NBR Crypto? $880M Market Cap Meets $290 in Daily Volume appeared first on Bitcoin Founda…",
+      "url": "https://bitcoinfoundation.org/news/altcoins/what-is-nbr-crypto-880m-market-cap-meets-290-in-daily-volume/",
+      "source": "Bitcoinfoundation.org",
+      "source_type": "news",
+      "author": "Lindy Martens",
+      "published_at": "2026-12-12T09:27:44Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Bitcoinfoundation.org"
+        },
+        "author": "Lindy Martens",
+        "title": "What Is NBR Crypto? $880M Market Cap Meets $290 in Daily Volume",
+        "description": "NBR crypto launched on Base with an $881 million market cap and just $290 in daily volume, highlighting thin trading and confusion over its reserve name.\nThe post What Is NBR Crypto? $880M Market Cap Meets $290 in Daily Volume appeared first on Bitcoin Founda…",
+        "url": "https://bitcoinfoundation.org/news/altcoins/what-is-nbr-crypto-880m-market-cap-meets-290-in-daily-volume/",
+        "urlToImage": "https://bitcoinfoundation.org/wp-content/uploads/2026/12/what-is-nbr-crypto-880m-market-cap-meets-290-in-daily-volume.webp",
+        "publishedAt": "2026-12-12T09:27:44Z",
+        "content": "National Bitcoin Reserve (NBR) hit $0.0881 on December 12, 2026, the morning after its Uniswap pool on Base went live. DEX Screener showed a market cap of roughly $881 million against just $289.69 in… [+9458 chars]",
+        "priority_weight": 1.0,
+        "search_keyword": "custody MPC",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.7,
+      "mentioned_companies": [],
+      "importance_score": 5,
+      "ai_summary": "NBR加密货币市场表现分析。",
+      "business_relevance": 0.5,
+      "relevance_reason": "提到加密货币市场动态",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "市场趋势"
+      ],
+      "industry_action": "关注市场动态以调整策略。",
+      "industry_subcategory": "regulation_licensing",
+      "industry_subcategory_name": "监管牌照"
+    },
+    {
+      "id": "news_b5829f3e9f76",
+      "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
+      "content": "Crypto comes with mathematical proofs and guarantees that fiat currencies can’t provide, he said.",
+      "url": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai",
+      "source": "Cointelegraph",
+      "source_type": "news",
+      "author": "Cointelegraph by Michael Millard",
+      "published_at": "2026-12-12T12:02:00Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by Michael Millard",
+        "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
+        "description": "Crypto comes with mathematical proofs and guarantees that fiat currencies can’t provide, he said.",
+        "url": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9N1P9HWG79J7HM9Q5ETR8WY/hi-who-is-brian-armstrong-1280x853.webp",
+        "publishedAt": "2026-12-12T12:02:00Z",
+        "content": "Coinbase CEO Brian Armstrong predicted that crypto will eventually become the preferred currency for artificial intelligence because it provides a clearer mathematical foundation than fiat.\r\nThe valu… [+2449 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "crypto",
+        "source_quality": "high"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [
+        "Coinbase"
+      ],
+      "importance_score": 7,
+      "ai_summary": "Coinbase首席执行官认为加密货币将成为AI的首选货币。",
+      "business_relevance": 0.7,
+      "relevance_reason": "提到加密货币未来趋势",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "high",
+      "impact_type": [
+        "市场趋势",
+        "技术发展"
+      ],
+      "industry_action": "关注加密货币在AI领域的应用潜力",
+      "industry_subcategory": "regulation_licensing",
+      "industry_subcategory_name": "监管牌照"
+    },
+    {
+      "id": "news_731658605757",
+      "title": "How AI Is Hunting Bugs in Crypto Code and Cryptography",
+      "content": "AI models are finding bugs in crypto code and cryptography, a boon for auditors that could also help attackers find weaknesses first.",
+      "url": "https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and-cryptography",
+      "source": "Decrypt",
+      "source_type": "news",
+      "author": "Jose Antonio Lanz",
+      "published_at": "2026-12-12T15:01:03Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Decrypt"
+        },
+        "author": "Jose Antonio Lanz",
+        "title": "How AI Is Hunting Bugs in Crypto Code and Cryptography",
+        "description": "AI models are finding bugs in crypto code and cryptography, a boon for auditors that could also help attackers find weaknesses first.",
+        "url": "https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and-cryptography",
+        "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2026/05/ai-prompt-injection-learn-gID_5-pID_4.png",
+        "publishedAt": "2026-12-12T15:01:03Z",
+        "content": "In brief\r\n<ul><li>Anthropic's Claude helped a security researcher discover a four-year-old vulnerability that could have allowed unlimited counterfeiting inside Zcash's Orchard privacy pool.</li><li>… [+7714 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "crypto",
+        "source_quality": "high"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [],
+      "importance_score": 6,
+      "ai_summary": "AI技术在加密代码和密码学中的应用分析。",
+      "business_relevance": 0.5,
+      "relevance_reason": "涉及加密技术发展",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "技术发展"
+      ],
+      "industry_action": "关注AI在加密领域的应用趋势",
+      "industry_subcategory": "regulation_licensing",
+      "industry_subcategory_name": "监管牌照"
+    },
+    {
+      "id": "news_6dae31da7999",
+      "title": "Matana Labs – Backtest trading ideas on second-by-second data before risking money",
+      "content": "Backtest trading ideas on second-by-second data before risking money",
+      "url": "https://betalist.com/startups/matana-labs",
+      "source": "Betalist.com",
+      "source_type": "news",
+      "author": "BetaList",
+      "published_at": "2026-12-12T12:25:00Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Betalist.com"
+        },
+        "author": "BetaList",
+        "title": "Matana Labs – Backtest trading ideas on second-by-second data before risking money",
+        "description": "Backtest trading ideas on second-by-second data before risking money",
+        "url": "https://betalist.com/startups/matana-labs",
+        "urlToImage": "https://resize.imagekit.co/SSBiwFrRVjtzrmMXZbmtw_-crJEx3ztCsvzXOrDXtLc/plain/s3://betalist-production/xjaxgro29jqk1tt7fxz8ujhz35j6",
+        "publishedAt": "2026-12-12T12:25:00Z",
+        "content": "Matana Labs is a trading lab in your browser. Most backtests guess what happened inside a bar. Matana Labs fills every stop, target, and exit using second-by-second data, with up to 23 years of histo… [+390 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "crypto",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.7,
+      "mentioned_companies": [],
+      "importance_score": 5,
+      "ai_summary": "Matana Labs 提供交易策略回测服务。",
+      "business_relevance": 0.5,
+      "relevance_reason": "涉及交易和数据分析",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "市场趋势",
+        "技术发展"
+      ],
+      "industry_action": "关注交易技术的发展动态",
+      "industry_subcategory": "custody_mpc_risk",
+      "industry_subcategory_name": "托管与风险"
+    },
+    {
+      "id": "news_76b3462fbf5c",
+      "title": "Quidax, Luno and Blockchain.com Clear Nigeria’s Crypto Sandbox First",
+      "content": "Nigeria's SEC fully registered Quidax, Luno and Blockchain.com's BC Access as digital asset exchanges on Dec. 7-8. Nine other named ARIP firms had no register entry on Dec. 12.",
+      "url": "https://www.dcforecasts.com/regulation/quidax-luno-blockchain-com-nigeria-sec-full-registration/",
+      "source": "Dcforecasts.com",
+      "source_type": "news",
+      "author": "Andrew",
+      "published_at": "2026-12-12T04:43:15Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Dcforecasts.com"
+        },
+        "author": "Andrew",
+        "title": "Quidax, Luno and Blockchain.com Clear Nigeria’s Crypto Sandbox First",
+        "description": "Nigeria's SEC fully registered Quidax, Luno and Blockchain.com's BC Access as digital asset exchanges on Dec. 7-8. Nine other named ARIP firms had no register entry on Dec. 12.",
+        "url": "https://www.dcforecasts.com/regulation/quidax-luno-blockchain-com-nigeria-sec-full-registration/",
+        "urlToImage": "https://www.dcforecasts.com/wp-content/uploads/2026/12/quidax-luno-blockchain-com-nigeria-sec-full-registration.webp",
+        "publishedAt": "2026-12-12T04:43:15Z",
+        "content": "Quidax, Luno and Blockchain.com’s local arm have become the first crypto exchanges to win full registration from Nigeria’s Securities and Exchange Commission, after years of operating under provision… [+6074 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "crypto",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [
+        "Quidax",
+        "Luno",
+        "Blockchain.com"
+      ],
+      "importance_score": 7,
+      "ai_summary": "尼日利亚的加密沙盒首次清算进展。",
+      "business_relevance": 0.7,
+      "relevance_reason": "涉及加密货币监管",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "high",
+      "impact_type": [
+        "监管影响",
+        "市场趋势"
+      ],
+      "industry_action": "关注尼日利亚的加密监管动态",
+      "industry_subcategory": "regulation_licensing",
+      "industry_subcategory_name": "监管牌照"
+    },
+    {
+      "id": "news_fe464a29ad45",
+      "title": "Crypto Leverage Trading Plan Ties CFTC Reach to Who Holds the Keys",
+      "content": "The CFTC's notice on crypto leverage trading closes for comments on Dec. 14, and its test for when a sale escapes federal futures rules leans on private-key control.",
+      "url": "https://www.dcforecasts.com/bitcoin-news/crypto-leverage-trading-cftc-plan-private-keys/",
+      "source": "Dcforecasts.com",
+      "source_type": "news",
+      "author": "Andrew",
+      "published_at": "2026-12-12T14:47:50Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Dcforecasts.com"
+        },
+        "author": "Andrew",
+        "title": "Crypto Leverage Trading Plan Ties CFTC Reach to Who Holds the Keys",
+        "description": "The CFTC's notice on crypto leverage trading closes for comments on Dec. 14, and its test for when a sale escapes federal futures rules leans on private-key control.",
+        "url": "https://www.dcforecasts.com/bitcoin-news/crypto-leverage-trading-cftc-plan-private-keys/",
+        "urlToImage": "https://www.dcforecasts.com/wp-content/uploads/2026/12/crypto-leverage-trading-cftc-plan-private-keys.webp",
+        "publishedAt": "2026-12-12T14:47:50Z",
+        "content": "Crypto leverage trading in the United States could soon have its own federal rulebook, and the line between who is covered and who is not may come down to a private key.\r\nThe Commodity Futures Tradin… [+5976 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "crypto",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [],
+      "importance_score": 7,
+      "ai_summary": "加密货币杠杆交易计划与监管相关。",
+      "business_relevance": 0.7,
+      "relevance_reason": "提到加密货币监管",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "high",
+      "impact_type": [
+        "监管影响",
+        "市场趋势"
+      ],
+      "industry_action": "关注监管动态，调整合规策略。",
+      "industry_subcategory": "regulation_licensing",
+      "industry_subcategory_name": "监管牌照"
+    },
+    {
+      "id": "news_ef2a2b826c6a",
+      "title": "Bitcoin and Crypto ‘Belong’ to Their Users: Cynthia Lummis Introduces New Bill to Protect ETF Investors in Case of Blockchain Forks",
+      "content": "Bitcoin and Crypto ‘Belong’ to Their Users: Cynthia Lummis Introduces New Bill to Protect ETF Investors in Case of Blockchain Forks\nBenzinga and Yahoo Finance LLC may earn commission or revenue on some items through the links below.\nQuick Read\n- Sen. Cynthia …",
+      "url": "https://biztoc.com/x/199ffd23d597f213",
+      "source": "Biztoc.com",
+      "source_type": "news",
+      "author": null,
+      "published_at": "2026-12-12T03:13:05Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Biztoc.com"
+        },
+        "author": null,
+        "title": "Bitcoin and Crypto ‘Belong’ to Their Users: Cynthia Lummis Introduces New Bill to Protect ETF Investors in Case of Blockchain Forks",
+        "description": "Bitcoin and Crypto ‘Belong’ to Their Users: Cynthia Lummis Introduces New Bill to Protect ETF Investors in Case of Blockchain Forks\nBenzinga and Yahoo Finance LLC may earn commission or revenue on some items through the links below.\nQuick Read\n- Sen. Cynthia …",
+        "url": "https://biztoc.com/x/199ffd23d597f213",
+        "urlToImage": "https://cdn.biztoc.com/199ffd23d597f213_s.webp",
+        "publishedAt": "2026-12-12T03:13:05Z",
+        "content": "Bitcoin and Crypto Belong to Their Users: Cynthia Lummis Introduces New Bill to Protect ETF Investors in Case of Blockchain ForksBenzinga and Yahoo Finance LLC may earn commission or revenue on some … [+144 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "crypto",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [],
+      "importance_score": 7,
+      "ai_summary": "新法案旨在保护ETF投资者的权益。",
+      "business_relevance": 0.7,
+      "relevance_reason": "涉及加密货币监管",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "high",
+      "impact_type": [
+        "监管影响",
+        "市场趋势"
+      ],
+      "industry_action": "关注监管变化对业务的影响",
+      "industry_subcategory": "regulation_licensing",
+      "industry_subcategory_name": "监管牌照"
+    },
+    {
+      "id": "news_b7a0c254536b",
+      "title": "argus-fim added to PyPI",
+      "content": "A hundred-eyed file integrity monitor with tamper-sealed baselines.",
+      "url": "https://pypi.org/project/argus-fim/",
+      "source": "Pypi.org",
+      "source_type": "news",
+      "author": null,
+      "published_at": "2026-12-12T03:54:42Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Pypi.org"
+        },
+        "author": null,
+        "title": "argus-fim added to PyPI",
+        "description": "A hundred-eyed file integrity monitor with tamper-sealed baselines.",
+        "url": "https://pypi.org/project/argus-fim/",
+        "urlToImage": null,
+        "publishedAt": "2026-12-12T03:54:42Z",
+        "content": "A hundred-eyed file integrity monitor that tells you which changes are an attack.\r\nargus fingerprints every file in a directory, seals that baseline with an\r\nHMAC key, and on every scan it triages wh… [+28576 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "crypto license",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.7,
+      "mentioned_companies": [],
+      "importance_score": 5,
+      "ai_summary": "Argus-fim 被添加到 PyPI，涉及区块链基础设施的更新。",
+      "business_relevance": 0.5,
+      "relevance_reason": "提到区块链基础设施",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "技术发展"
+      ],
+      "industry_action": "关注区块链基础设施的技术进展。",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_1ca6bfc95a7f",
+      "title": "Ro raises $2b, Nordic's $800m carveout - Axios",
+      "content": "Ro raises $2b, Nordic's $800m carveout  Axios",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMikAFBVV95cUxPdnpTWmQ0RnhXSUhibFRxSGFwRFBXaU1sV0xBOVVobFc2U1lYVU5KWVVDTmNhd1BLMzVfRWlfcmh5bUVjMzE3dFlhalhUZlFxaHMyZnQ3RDBHYWc3YUFYMmN2clRPUjZEWWRhMXJkaGVIUHJocElIeEVTd0VjMWpsYnpkZXhIbEVnMEE0YlNxSWQ?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jByBRhszN5rRSNLkgEHM3ssZH1YgPeGBEnbMjmfXyMDY3NSz5AG70ytlpSyMJIJYaVCapygD6GLptZIclAKeeQbHr0rZio1",
+      "source": "Google News",
+      "source_type": "news",
+      "author": null,
+      "published_at": "2026-12-12T12:52:04Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": "google-news",
+          "name": "Google News"
+        },
+        "author": null,
+        "title": "Ro raises $2b, Nordic's $800m carveout - Axios",
+        "description": "Ro raises $2b, Nordic's $800m carveout  Axios",
+        "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMikAFBVV95cUxPdnpTWmQ0RnhXSUhibFRxSGFwRFBXaU1sV0xBOVVobFc2U1lYVU5KWVVDTmNhd1BLMzVfRWlfcmh5bUVjMzE3dFlhalhUZlFxaHMyZnQ3RDBHYWc3YUFYMmN2clRPUjZEWWRhMXJkaGVIUHJocElIeEVTd0VjMWpsYnpkZXhIbEVnMEE0YlNxSWQ?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jByBRhszN5rRSNLkgEHM3ssZH1YgPeGBEnbMjmfXyMDY3NSz5AG70ytlpSyMJIJYaVCapygD6GLptZIclAKeeQbHr0rZio1",
+        "urlToImage": null,
+        "publishedAt": "2026-12-12T12:52:04Z",
+        "content": "We use cookies\r\nand data, including IP addresses, to\r\n<ul><li>Deliver and maintain Google services</li><li>Track outages and protect against spam, fraud, and abuse</li><li>Measure audience engagement… [+1202 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "raises",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [],
+      "importance_score": 6,
+      "ai_summary": "Ro公司融资20亿美元，显示市场活跃。",
+      "business_relevance": 0.5,
+      "relevance_reason": "涉及融资事件",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "市场趋势",
+        "投资机会"
+      ],
+      "industry_action": "关注市场融资动态，评估潜在影响。",
+      "industry_subcategory": "funding_mna",
+      "industry_subcategory_name": "融资并购"
+    },
+    {
+      "id": "news_ef5b6a5d7e32",
+      "title": "US Fed's hawkish stance raises global risks; SBI Research sees rupee at 90-92, RBI rate pause through... - Moneycontrol.com",
+      "content": "<ol><li>US Fed's hawkish stance raises global risks; SBI Research sees rupee at 90-92, RBI rate pause through...  Moneycontrol.com\r\n</li><li>Rupee rises by 28 paise to 92.45 against US dollar on softer crude oil prices  The Hindu\r\n</li><li>Rupee rises 22 pais…",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMi8wFBVV95cUxQS2hvb1IwMWJYNTJyNW55Wk1sNGwyY201T3JMemwyZVBmU2JHUmwycVdqTnVBN0ZqeXlCZVdWa2IwX1c2Y0o2eDNFUFg0b3NndDJKdWRsM1Q0bE05Y1ZReFVJUzlucEdFLWZWdnY1WVAwSUc0ajJuNjl1VVFWSmRscEVoUkJBNjJfNlBHaFNqb281b0JnZlpQMUVtajdUdXpvNVNJX0RHZGpfcVZoS3ZLdmh5VTJEQXdRUDNZc0g0dFhVZy16UGZvZWwzVjFFS05LeUhsTW1XbkxJbGdVTEhPY2lIRkRNZWM5dXFvVUpBMlR5RlHSAfgBQVVfeXFMTU9LSXRMRld4ZWwzRVBielNQTmpHNVZ0TkEzX09qcmdJMU05MHk0YXVUaFZ6QVhGUHhNUktmRVAzX1hMUzY2dUVyTU9aUFhldkNsV0liam1pVmgtWDUtM256OHFmSjlBeHMtRjNpQnR1eEE3TFgtVlQ2eEwyU3luMVlDYXdXbEp1eTdBYWl6cHc3UU1Ed0RDT0RTNkRycWRZXzVpTEpZZ2I5cWpjWW4ycG00enU5cmVJelBoYl9yNURTNFFIcDNkc2NtVDd3T1NPeHhtYTBFa1ZVNk83UDFDWnRKV2owcnpPaTBnLXN0QWNRRl8tN20wT2U?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jCfvhfmd",
+      "source": "Google News",
+      "source_type": "news",
+      "author": null,
+      "published_at": "2026-12-12T12:35:10Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": "google-news",
+          "name": "Google News"
+        },
+        "author": null,
+        "title": "US Fed's hawkish stance raises global risks; SBI Research sees rupee at 90-92, RBI rate pause through... - Moneycontrol.com",
+        "description": "<ol><li>US Fed's hawkish stance raises global risks; SBI Research sees rupee at 90-92, RBI rate pause through...  Moneycontrol.com\r\n</li><li>Rupee rises by 28 paise to 92.45 against US dollar on softer crude oil prices  The Hindu\r\n</li><li>Rupee rises 22 pais…",
+        "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMi8wFBVV95cUxQS2hvb1IwMWJYNTJyNW55Wk1sNGwyY201T3JMemwyZVBmU2JHUmwycVdqTnVBN0ZqeXlCZVdWa2IwX1c2Y0o2eDNFUFg0b3NndDJKdWRsM1Q0bE05Y1ZReFVJUzlucEdFLWZWdnY1WVAwSUc0ajJuNjl1VVFWSmRscEVoUkJBNjJfNlBHaFNqb281b0JnZlpQMUVtajdUdXpvNVNJX0RHZGpfcVZoS3ZLdmh5VTJEQXdRUDNZc0g0dFhVZy16UGZvZWwzVjFFS05LeUhsTW1XbkxJbGdVTEhPY2lIRkRNZWM5dXFvVUpBMlR5RlHSAfgBQVVfeXFMTU9LSXRMRld4ZWwzRVBielNQTmpHNVZ0TkEzX09qcmdJMU05MHk0YXVUaFZ6QVhGUHhNUktmRVAzX1hMUzY2dUVyTU9aUFhldkNsV0liam1pVmgtWDUtM256OHFmSjlBeHMtRjNpQnR1eEE3TFgtVlQ2eEwyU3luMVlDYXdXbEp1eTdBYWl6cHc3UU1Ed0RDT0RTNkRycWRZXzVpTEpZZ2I5cWpjWW4ycG00enU5cmVJelBoYl9yNURTNFFIcDNkc2NtVDd3T1NPeHhtYTBFa1ZVNk83UDFDWnRKV2owcnpPaTBnLXN0QWNRRl8tN20wT2U?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jCfvhfmd",
+        "urlToImage": null,
+        "publishedAt": "2026-12-12T12:35:10Z",
+        "content": "We use cookies\r\nand data, including IP addresses, to\r\n<ul><li>Deliver and maintain Google services</li><li>Track outages and protect against spam, fraud, and abuse</li><li>Measure audience engagement… [+1202 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "raises",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [],
+      "importance_score": 7,
+      "ai_summary": "美联储的鹰派立场增加了全球经济风险。",
+      "business_relevance": 0.5,
+      "relevance_reason": "提到全球风险与货币政策",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "市场趋势",
+        "监管影响"
+      ],
+      "industry_action": "关注全球货币政策变化对稳定币的影响。",
+      "industry_subcategory": "funding_mna",
+      "industry_subcategory_name": "融资并购"
+    },
+    {
+      "id": "news_7f1a7e66047e",
+      "title": "Design of an early-movement force output prediction model based on coupled surface electromyography and plantar pressure signals",
+      "content": "Scientific Reports - Design of an early-movement force output prediction model based on coupled surface electromyography and plantar pressure signals",
+      "url": "https://www.nature.com/articles/s41598-026-83687-w.pdf",
+      "source": "Nature.com",
+      "source_type": "news",
+      "author": "Hengyu Li, Canzhong Ji",
+      "published_at": "2026-12-12T00:00:00Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Nature.com"
+        },
+        "author": "Hengyu Li, Canzhong Ji",
+        "title": "Design of an early-movement force output prediction model based on coupled surface electromyography and plantar pressure signals",
+        "description": "Scientific Reports - Design of an early-movement force output prediction model based on coupled surface electromyography and plantar pressure signals",
+        "url": "https://www.nature.com/articles/s41598-026-83687-w.pdf",
+        "urlToImage": null,
+        "publishedAt": "2026-12-12T00:00:00Z",
+        "content": "Anticipating force output before it becomes mechanically visible matters for competitive training, rehabilitation assessment, and humanmachine collaborative control, yet most existing approaches rely… [+2626 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "acquisition",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.5,
+      "mentioned_companies": [],
+      "importance_score": 5,
+      "ai_summary": "",
+      "business_relevance": 1.0,
+      "relevance_reason": "",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "",
+      "impact_type": [],
+      "industry_action": "",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_f56fa4e1bb50",
+      "title": "sdns",
+      "content": "A high-performance, recursive DNS resolver server with DNSSEC support, focused on preserving privacy.",
+      "url": "https://kitploit.com/en/tools/github/semihalev/sdns",
+      "source": "Kitploit.com",
+      "source_type": "news",
+      "author": null,
+      "published_at": "2026-12-12T00:56:35Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Kitploit.com"
+        },
+        "author": null,
+        "title": "sdns",
+        "description": "A high-performance, recursive DNS resolver server with DNSSEC support, focused on preserving privacy.",
+        "url": "https://kitploit.com/en/tools/github/semihalev/sdns",
+        "urlToImage": "https://assets.kitploit.com/production/public/tools/66094/5423d13ae899c49eb86cf20ab653168ff6dc6805655ee6903aec2b790586ac35-social-v1.webp",
+        "publishedAt": "2026-12-12T00:56:35Z",
+        "content": "A recursive DNS resolver with DNSSEC validation, written in Go.\r\nDocumentation ·\r\n Install ·\r\n Configuration ·\r\n Benchmarks\r\nSDNS resolves from the root, validates answers against the DNSSEC trust\r\na… [+5691 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "Series C",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.5,
+      "mentioned_companies": [],
+      "importance_score": 5,
+      "ai_summary": "",
+      "business_relevance": 1.0,
+      "relevance_reason": "",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "",
+      "impact_type": [],
+      "industry_action": "",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_02e121ac9de8",
+      "title": "DeepSeek Reportedly Aiming for Bigger Valuation Amid Planned Shanghai IPO",
+      "content": "Chinese artificial intelligence (AI) startup DeepSeek is reportedly targeting a valuation of approximately $250 billion for a planned initial public offering (IPO) in Shanghai, aiming to file listing documents by early February 2027, according to Reuters, whi…",
+      "url": "https://www.naturalnews.com/2026-12-12-deepseek-reportedly-aiming-bigger-valuation-shanghai-ipo.html",
+      "source": "Naturalnews.com",
+      "source_type": "news",
+      "author": "Sterling Ashworth",
+      "published_at": "2026-12-12T06:00:00Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Naturalnews.com"
+        },
+        "author": "Sterling Ashworth",
+        "title": "DeepSeek Reportedly Aiming for Bigger Valuation Amid Planned Shanghai IPO",
+        "description": "Chinese artificial intelligence (AI) startup DeepSeek is reportedly targeting a valuation of approximately $250 billion for a planned initial public offering (IPO) in Shanghai, aiming to file listing documents by early February 2027, according to Reuters, whi…",
+        "url": "https://www.naturalnews.com/2026-12-12-deepseek-reportedly-aiming-bigger-valuation-shanghai-ipo.html",
+        "urlToImage": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/DeepSeek-AI-Logo-Screen.jpg",
+        "publishedAt": "2026-12-12T06:00:00Z",
+        "content": "Chinese artificial intelligence (AI) startup DeepSeek is reportedly targeting a valuation of approximately $250 billion for a planned initial public offering (IPO) in Shanghai, aiming to file listing… [+6875 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "funding funding round",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.7,
+      "mentioned_companies": [],
+      "importance_score": 6,
+      "ai_summary": "DeepSeek计划在上海IPO，可能影响市场动态。",
+      "business_relevance": 0.5,
+      "relevance_reason": "涉及加密货币市场动态",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "市场趋势",
+        "投资机会"
+      ],
+      "industry_action": "",
+      "industry_subcategory": "funding_mna",
+      "industry_subcategory_name": "融资并购"
+    },
+    {
+      "id": "news_5240c1a35a6a",
+      "title": "Infrastructure, reforms vital for market growth – Stakeholders",
+      "content": "Stakeholders at the CAMCAN workshop say stronger infrastructure, reforms and wider investor participation are key to the Nigeria capital market’s growth.\n\nRead More: https://punchng.com/infrastructure-reforms-vital-for-market-growth-stakeholders/",
+      "url": "https://punchng.com/infrastructure-reforms-vital-for-market-growth-stakeholders/",
+      "source": "The Punch",
+      "source_type": "news",
+      "author": "Jide Ajia",
+      "published_at": "2026-12-12T13:51:24Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "The Punch"
+        },
+        "author": "Jide Ajia",
+        "title": "Infrastructure, reforms vital for market growth – Stakeholders",
+        "description": "Stakeholders at the CAMCAN workshop say stronger infrastructure, reforms and wider investor participation are key to the Nigeria capital market’s growth.\n\nRead More: https://punchng.com/infrastructure-reforms-vital-for-market-growth-stakeholders/",
+        "url": "https://punchng.com/infrastructure-reforms-vital-for-market-growth-stakeholders/",
+        "urlToImage": "https://cdn.punchng.com/wp-content/uploads/2026/12/12144342/PHOTO-2026-12-12-12-45-26_1797083022-1200x630.webp",
+        "publishedAt": "2026-12-12T13:51:24Z",
+        "content": "Stronger market infrastructure, institutional reforms and broader investor participation are vital to positioning Nigerias capital market for global competitiveness and regional integration, stakehol… [+2462 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "institutional",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [],
+      "importance_score": 7,
+      "ai_summary": "基础设施和改革对市场增长至关重要。",
+      "business_relevance": 0.7,
+      "relevance_reason": "提到加密货币监管",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "high",
+      "impact_type": [
+        "监管影响",
+        "市场趋势"
+      ],
+      "industry_action": "关注监管政策变化，调整策略。",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_1450e976ed49",
+      "title": "Why AI agents need economic autonomy and dedicated wallets",
+      "content": "Apify CEO, Jan Čurn joins discusses creator payouts, software distribution bottlenecks, and the emerging realities of agentic commerce.\nThe post Why AI agents need economic autonomy and dedicated wallets appeared first on NextBigWhat.",
+      "url": "https://nextbigwhat.com/the-state-of-agentic-commerce-jan-curn-ceo-of-apify-big-ideas/",
+      "source": "Nextbigwhat.com",
+      "source_type": "news",
+      "author": "Editorial Team",
+      "published_at": "2026-12-12T13:11:53Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Nextbigwhat.com"
+        },
+        "author": "Editorial Team",
+        "title": "Why AI agents need economic autonomy and dedicated wallets",
+        "description": "Apify CEO, Jan Čurn joins discusses creator payouts, software distribution bottlenecks, and the emerging realities of agentic commerce.\nThe post Why AI agents need economic autonomy and dedicated wallets appeared first on NextBigWhat.",
+        "url": "https://nextbigwhat.com/the-state-of-agentic-commerce-jan-curn-ceo-of-apify-big-ideas/",
+        "urlToImage": "https://i0.wp.com/nextbigwhat.com/wp-content/uploads/2026/12/youtube-RgKcyG61-3Y.jpg?fit=480%2C360&ssl=1",
+        "publishedAt": "2026-12-12T13:11:53Z",
+        "content": "Apify cofounder and CEO Jan urn paid developers over two million dollars in October, driven by demand for single-purpose software tools like event scrapers. As autonomous systems take on more complex… [+1587 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "wallet",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.7,
+      "mentioned_companies": [],
+      "importance_score": 5,
+      "ai_summary": "AI代理需要经济自主性和专用钱包。",
+      "business_relevance": 0.5,
+      "relevance_reason": "提到经济自主性与钱包",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "技术发展",
+        "市场趋势"
+      ],
+      "industry_action": "关注AI与加密钱包的结合趋势。",
+      "industry_subcategory": "custody_mpc_risk",
+      "industry_subcategory_name": "托管与风险"
+    },
+    {
+      "id": "news_667d58050ef2",
+      "title": "Arthur Hayes Doubles Altcoin Risk After Fed Unveils $10B Purchase Plan",
+      "content": "Arthur Hayes altcoin bets now carry double the directional risk across UNI, HYPE, ENA and ZEC as he wagers on liquidity from a $10B Fed purchase plan.\nThe post Arthur Hayes Doubles Altcoin Risk After Fed Unveils $10B Purchase Plan appeared first on Bitcoin Fo…",
+      "url": "https://bitcoinfoundation.org/news/altcoins/arthur-hayes-doubles-altcoin-risk-after-fed-unveils-10b-purchase-plan/",
+      "source": "Bitcoinfoundation.org",
+      "source_type": "news",
+      "author": "Lindy Martens",
+      "published_at": "2026-12-12T11:17:13Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Bitcoinfoundation.org"
+        },
+        "author": "Lindy Martens",
+        "title": "Arthur Hayes Doubles Altcoin Risk After Fed Unveils $10B Purchase Plan",
+        "description": "Arthur Hayes altcoin bets now carry double the directional risk across UNI, HYPE, ENA and ZEC as he wagers on liquidity from a $10B Fed purchase plan.\nThe post Arthur Hayes Doubles Altcoin Risk After Fed Unveils $10B Purchase Plan appeared first on Bitcoin Fo…",
+        "url": "https://bitcoinfoundation.org/news/altcoins/arthur-hayes-doubles-altcoin-risk-after-fed-unveils-10b-purchase-plan/",
+        "urlToImage": "https://bitcoinfoundation.org/wp-content/uploads/2026/12/arthur-hayes-doubles-altcoin-risk-after-fed-unveils-10b-purchase-plan.webp",
+        "publishedAt": "2026-12-12T11:17:13Z",
+        "content": "BitMEX co-founder Arthur Hayes said on December 11, 2026, that he had doubled his directional risk across Uniswap (UNI$3.80), Hyperliquid (HYPE$60.22), Ethena (ENA$0.0984) and Zcash (ZEC$745.52). The… [+11791 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "wallet",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [],
+      "importance_score": 6,
+      "ai_summary": "Arthur Hayes 加大对山寨币的风险投资。",
+      "business_relevance": 0.5,
+      "relevance_reason": "提及加密市场动态",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "市场趋势",
+        "竞争格局"
+      ],
+      "industry_action": "关注市场变化，调整投资策略。",
+      "industry_subcategory": "custody_mpc_risk",
+      "industry_subcategory_name": "托管与风险"
+    },
+    {
+      "id": "news_b0a8776a509d",
+      "title": "tba-provider-wallet-attestation-verifier 0.4.0.dev3",
+      "content": "Profile-aware wallet attestation verifier.",
+      "url": "https://pypi.org/project/tba-provider-wallet-attestation-verifier/0.4.0.dev3/",
+      "source": "Pypi.org",
+      "source_type": "news",
+      "author": null,
+      "published_at": "2026-12-12T06:26:29Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Pypi.org"
+        },
+        "author": null,
+        "title": "tba-provider-wallet-attestation-verifier 0.4.0.dev3",
+        "description": "Profile-aware wallet attestation verifier.",
+        "url": "https://pypi.org/project/tba-provider-wallet-attestation-verifier/0.4.0.dev3/",
+        "urlToImage": null,
+        "publishedAt": "2026-12-12T06:26:29Z",
+        "content": "A required part of this site couldnt load. This may be due to a browser\r\n extension, network issues, or browser settings. Please check your\r\n connection, disable any ad blockers, or try using a diffe… [+12 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "wallet",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.7,
+      "mentioned_companies": [],
+      "importance_score": 5,
+      "ai_summary": "涉及区块链基础设施的技术更新",
+      "business_relevance": 0.5,
+      "relevance_reason": "提及区块链基础设施",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "技术发展"
+      ],
+      "industry_action": "",
+      "industry_subcategory": "custody_mpc_risk",
+      "industry_subcategory_name": "托管与风险"
+    },
+    {
+      "id": "news_52886ee54056",
+      "title": "hdwallet 3.7.1",
+      "content": "Python-based library implementing a Hierarchical Deterministic (HD) Wallet generator for 200+ cryptocurrencies.",
+      "url": "https://pypi.org/project/hdwallet/3.7.1/",
+      "source": "Pypi.org",
+      "source_type": "news",
+      "author": null,
+      "published_at": "2026-12-12T07:21:48Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Pypi.org"
+        },
+        "author": null,
+        "title": "hdwallet 3.7.1",
+        "description": "Python-based library implementing a Hierarchical Deterministic (HD) Wallet generator for 200+ cryptocurrencies.",
+        "url": "https://pypi.org/project/hdwallet/3.7.1/",
+        "urlToImage": null,
+        "publishedAt": "2026-12-12T07:21:48Z",
+        "content": "A required part of this site couldnt load. This may be due to a browser\r\n extension, network issues, or browser settings. Please check your\r\n connection, disable any ad blockers, or try using a diffe… [+12 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "wallet",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.7,
+      "mentioned_companies": [],
+      "importance_score": 5,
+      "ai_summary": "hdwallet 3.7.1版本更新信息。",
+      "business_relevance": 0.5,
+      "relevance_reason": "提到加密货币技术更新",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "技术发展"
+      ],
+      "industry_action": "关注技术更新对市场的影响",
+      "industry_subcategory": "custody_mpc_risk",
+      "industry_subcategory_name": "托管与风险"
+    },
+    {
+      "id": "news_80af8d4a86ea",
+      "title": "Max Verstappen's \"simply lovely\" catchphrase gets its own Topps trading card",
+      "content": "The four-time champion has signed a card carrying his famous team radio line, which will feature in Topps' new Composite Formula 1 set",
+      "url": "https://www.motorsport.com/f1/news/max-verstappens-simply-lovely-catchphrase-gets-its-own-topps-trading-card/10882445/",
+      "source": "Motorsport.com",
+      "source_type": "news",
+      "author": "Alex Harrington",
+      "published_at": "2026-12-12T15:05:01Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Motorsport.com"
+        },
+        "author": "Alex Harrington",
+        "title": "Max Verstappen's \"simply lovely\" catchphrase gets its own Topps trading card",
+        "description": "The four-time champion has signed a card carrying his famous team radio line, which will feature in Topps' new Composite Formula 1 set",
+        "url": "https://www.motorsport.com/f1/news/max-verstappens-simply-lovely-catchphrase-gets-its-own-topps-trading-card/10882445/",
+        "urlToImage": "https://s.yimg.com/lo/mysterio/api/01e7f610e57e4ea0471cf1639292925c2b3833434b233a7b29613ee868d42b04/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotorsport_articles_445%2F87d2c61dbcab199b2a2daa8c8dc82d31.jpg_up.jpg",
+        "publishedAt": "2026-12-12T15:05:01Z",
+        "content": "Max Verstappen's fan-favourite team radio phrase has been turned into a collector's item.\r\nTrading card company Topps has revealed a signed Verstappen card inscribed with the words \"Simply Lovely\", w… [+1653 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "wallet",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.5,
+      "mentioned_companies": [],
+      "importance_score": 5,
+      "ai_summary": "",
+      "business_relevance": 1.0,
+      "relevance_reason": "",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "",
+      "impact_type": [],
+      "industry_action": "",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "id": "news_c1e78a5786b9",
+      "title": "Zenarate Launches Evolve Orchestrate, a Command Center for the Automated Customer Service Workflows",
+      "content": "Designed to meet the demanding operational and regulatory requirements of banks, credit unions and insurers",
+      "url": "https://customerthink.com/zenarate-launches-evolve-orchestrate-a-command-center-for-the-automated-customer-service-workflows/",
+      "source": "Customer Think",
+      "source_type": "news",
+      "author": "View All Posts",
+      "published_at": "2026-12-12T06:02:12Z",
+      "categories": [
+        "general"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "mentioned_coins": [],
+      "quality_score": 50,
+      "engagement": 0,
+      "raw_data": {
+        "source": {
+          "id": null,
+          "name": "Customer Think"
+        },
+        "author": "View All Posts",
+        "title": "Zenarate Launches Evolve Orchestrate, a Command Center for the Automated Customer Service Workflows",
+        "description": "Designed to meet the demanding operational and regulatory requirements of banks, credit unions and insurers",
+        "url": "https://customerthink.com/zenarate-launches-evolve-orchestrate-a-command-center-for-the-automated-customer-service-workflows/",
+        "urlToImage": null,
+        "publishedAt": "2026-12-12T06:02:12Z",
+        "content": "PALO ALTO, Calif., December 9, 2026 Zenarate, the frontline performance platform for humans and AI, today announced the general availability of Evolve Orchestrate, which automates complex business pr… [+5782 chars]",
+        "priority_weight": 0.5,
+        "search_keyword": "institutional compliance",
+        "source_quality": "medium"
+      },
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.7,
+      "mentioned_companies": [],
+      "importance_score": 5,
+      "ai_summary": "Zenarate推出自动化客户服务指挥中心。",
+      "business_relevance": 0.5,
+      "relevance_reason": "提到自动化客户服务",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "技术发展",
+        "市场趋势"
+      ],
+      "industry_action": "关注自动化技术对客户服务的影响。",
+      "industry_subcategory": "other",
+      "industry_subcategory_name": "其他"
+    },
+    {
+      "title": "Bitcoin cryptographer says moving to new signature cryptography ‘has to be Bitcoin’s top priority’",
+      "description": "Tim Ruffing said the new attack OpenAI and Anthropic found could potentially carry a big one-time cost, after which breaking each key could be cheap.",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046",
+      "source": "The Block",
+      "source_category": "media",
+      "published_at": "2026-12-12T21:12:07",
+      "data_type": "rss",
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.7,
+      "mentioned_companies": [],
+      "importance_score": 6,
+      "ai_summary": "比特币安全性的新技术发展引发关注。",
+      "business_relevance": 0.5,
+      "relevance_reason": "提到比特币安全性",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "技术发展"
+      ],
+      "industry_action": "关注新技术对市场的潜在影响",
+      "industry_subcategory": "regulation_licensing",
+      "industry_subcategory_name": "监管牌照"
+    },
+    {
+      "title": "Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses",
+      "description": "Bitcoin and Hyperliquid funds were the only two of 15 categories to post weekly inflows, and U.S. spot crypto ETFs took in about $493.3 million combined.",
+      "url": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
+      "source": "The Block",
+      "source_category": "media",
+      "published_at": "2026-12-12T19:01:02",
+      "data_type": "rss",
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.5,
+      "mentioned_companies": [],
+      "importance_score": 5,
+      "ai_summary": "",
+      "business_relevance": 1.0,
+      "relevance_reason": "",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "",
+      "impact_type": [],
+      "industry_action": "",
+      "industry_subcategory": "regulation_licensing",
+      "industry_subcategory_name": "监管牌照"
+    },
+    {
+      "title": "What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
+      "description": "Hash-based signatures rely only on hash functions to resist quantum attacks. Zcash, Ethereum and Bitcoin developers all want to use them.",
+      "url": "https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix",
+      "source": "Decrypt",
+      "source_category": "media",
+      "published_at": "2026-12-13T15:01:03",
+      "data_type": "rss",
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [],
+      "importance_score": 7,
+      "ai_summary": "文章讨论了抗量子攻击的哈希签名技术的发展。",
+      "business_relevance": 0.5,
+      "relevance_reason": "提到加密技术发展",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "medium",
+      "impact_type": [
+        "技术发展"
+      ],
+      "industry_action": "关注哈希签名技术的应用潜力。",
+      "industry_subcategory": "regulation_licensing",
+      "industry_subcategory_name": "监管牌照"
+    },
+    {
+      "title": "Pollak Revisits Citi’s Stablecoin Payments on Base - The Defiant",
+      "description": "Pollak Revisits Citi’s Stablecoin Payments on Base&nbsp;&nbsp;The Defiant",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdk1KSnFEdE1BcDUtSDBGZEFEX3pzQ28yNW1yc2NpVG1xRDF6OGJ4bjAyYVJjdjRLWk15Unl2eTlhS1dIV1RzYjNnaS1sZmlaRlhwOVF0b2hRcGNIdFdfbzhvRVlnRmlTTGFnNXpZaVpaN1M4cUhNcXBobWdrS1VILV9vaEJhSFYzV3lCRDRFQlNUQXEzbEdmTmliMDdoWlpUQkE?oc=5",
+      "source": "Google News (stablecoin payment)",
+      "source_category": "google_news",
+      "published_at": "2026-12-12T18:31:35",
+      "data_type": "rss",
+      "search_keyword": "stablecoin payment",
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.8,
+      "mentioned_companies": [
+        "Citi"
+      ],
+      "importance_score": 7,
+      "ai_summary": "Citi在稳定币支付领域的动态被提及。",
+      "business_relevance": 0.7,
+      "relevance_reason": "提到稳定币支付",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "high",
+      "impact_type": [
+        "市场趋势",
+        "技术发展"
+      ],
+      "industry_action": "关注稳定币支付的最新动态。",
+      "industry_subcategory": "stablecoin_payments",
+      "industry_subcategory_name": "稳定币支付"
+    },
+    {
+      "title": "3 Stocks Riding The Shift To Regulated Stablecoin Payments - Yahoo Finance",
+      "description": "3 Stocks Riding The Shift To Regulated Stablecoin Payments&nbsp;&nbsp;Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQemsxOUppWlNaUWR2NERwU09rSlFHR0l5YXg5c1M5UXhSMXJGTXhDRVZNTkk4d1EzUHd4ZkhaR0ExOG93Vk9sZjB2bEdQUHNFX2xxVXFsWVppeG0xRlhCS1ZHUF9CcXd5REVPenlKa0IzMXAtRThjNkgxVE4tb3JtR3JyeFN2LUFaZGhIRzRidU9hOV9zNzlaeGtpNFY?oc=5",
+      "source": "Google News (stablecoin payment)",
+      "source_category": "google_news",
+      "published_at": "2026-12-12T17:15:47",
+      "data_type": "rss",
+      "search_keyword": "stablecoin payment",
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.9,
+      "mentioned_companies": [],
+      "importance_score": 8,
+      "ai_summary": "报道稳定币支付的监管转变趋势。",
+      "business_relevance": 0.9,
+      "relevance_reason": "提到稳定币支付转变",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "high",
+      "impact_type": [
+        "监管影响",
+        "市场趋势"
+      ],
+      "industry_action": "关注稳定币监管政策变化。",
+      "industry_subcategory": "stablecoin_payments",
+      "industry_subcategory_name": "稳定币支付"
+    },
+    {
+      "title": "CodeCoin Receives In-Principle Approval from the Central Bank of Bahrain for a Stablecoin Issuer License - The Manila Times",
+      "description": "CodeCoin Receives In-Principle Approval from the Central Bank of Bahrain for a Stablecoin Issuer License&nbsp;&nbsp;The Manila Times",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNSVkza0J1UHFLM2J4WE03T2JWdUFVSE93STQycUdaUjdFb3MyTktrR1Nmak5lUThEaWIxVEJ4MlNhR3ZuWE5jNUZuT0o3QTUzdkxuZndGWG9fNUMxU01JamZTMXI2R21hdUdYTkZfOWpvclBkOUZsWFlkOHdjQllaMXMtUUNKQjRJRnJFTFRUN2lPQWxhdVo1d1NtWHh0bVdVbXQxYk5MMVVZU2duMGN5emZHUklfX3BPTGpBWl9xcUFEMlFZWUtRWmtVOXVDeERndHF3bXFKODZwOVVFckFhS0pkeG5aQzFBQUVMU0huSHhVZmpzcFFKUVU2S2FqUGRNNVFkV0ln0gGLAkFVX3lxTFB4VkhZcmtxbUhpM2tHeFpxODBqeUQtV0Q4dk1zUzZoblUySmU4VElKV2taQ2UzRmt5dWZNZ2dYOWZDSkxYZW9fT0JwLXpCZHAxTi1ucDdIY3FFSHVDdUlXcUJiMlIyekQwcHpmdVpKeU9UWkgtLXN3WmpsRTlkdHdycnFDVHYyVDBOYkE5dHNjTmZ1ZmFEQkcyQW5XLS1uY3ZVOG1tNGpKVkZYZTZWbklUbUNadHlva2ZDaGdvSFhoX2VHUDdmNGZiUG9VYnY3U2RSdXFNZFR4TlBZLUhPN3NWQkdnRnRWT041dmFfNmhqTTdETVN5azhOS2hqSjcxU0hZZDY0dHcxUUowbw?oc=5",
+      "source": "Google News (stablecoin license)",
+      "source_category": "google_news",
+      "published_at": "2026-12-12T19:56:09",
+      "data_type": "rss",
+      "search_keyword": "stablecoin license",
+      "business_category": "industry",
+      "business_category_cn": "行业进展",
+      "ai_confidence": 0.9,
+      "mentioned_companies": [
+        "CodeCoin"
+      ],
+      "importance_score": 8,
+      "ai_summary": "CodeCoin获得巴林中央银行稳定币发行许可。",
+      "business_relevance": 0.9,
+      "relevance_reason": "涉及稳定币发行许可",
+      "threat_level": "",
+      "impact_areas": [],
+      "suggested_action": "",
+      "opportunity_level": "",
+      "opportunity_type": [],
+      "client_action": "",
+      "relevance_level": "high",
+      "impact_type": [
+        "监管影响",
+        "市场趋势"
+      ],
+      "industry_action": "关注巴林稳定币市场动态",
+      "industry_subcategory": "regulation_licensing",
+      "industry_subcategory_name": "监管牌照"
+    }
+  ]
+}
