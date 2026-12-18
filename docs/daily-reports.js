@@ -4,6 +4,1041 @@
 
 const dailyReports = [
     {
+        "date": "2026-12-18",
+        "title": "稳定币行业日报",
+        "file": "reports/daily/daily_brief_2026-12-18.md",
+        "newsItems": [
+            {
+                "id": "2026-12-18-competitor-0",
+                "title": "Robinhood Pursues Crypto Custody With National Trust Bank Application",
+                "source": "Biztoc.com",
+                "date": "2026-12-18",
+                "url": "https://biztoc.com/x/a45d60d3f660c769",
+                "category": "competitor",
+                "summary": "Robinhood申请国家信托银行以拓展加密托管业务。",
+                "threatLevel": "high",
+                "impact": [
+                    "产品竞争",
+                    "客户争夺",
+                    "市场定价"
+                ],
+                "action": "关注Robinhood的市场动态，制定应对策略。",
+                "tickers": [
+                    "Robinhood"
+                ]
+            },
+            {
+                "id": "2026-12-18-industry-0",
+                "title": "Centre to appoint legal, market advisers for longer terms for PSU stake sales, IPOs",
+                "source": "Livemint",
+                "date": "2026-12-18",
+                "url": "https://www.livemint.com/companies/news/centre-appoint-legal-market-advisers-longer-terms-psu-stake-sales-ipo-11797404579118.html",
+                "category": "industry",
+                "summary": "Centre 将任命法律和市场顾问，影响市场动态。",
+                "threatLevel": "medium",
+                "impact": [
+                    "市场趋势",
+                    "竞争格局"
+                ],
+                "action": "关注监管政策变化对市场的影响",
+                "subcategory": "other",
+                "subcategoryName": "其他"
+            },
+            {
+                "id": "2026-12-18-industry-1",
+                "title": "Trump Family Crypto Holdings Shed Nearly $4 Billion in 2026 as Token Values, Stablecoin Circulation ",
+                "source": "Naturalnews.com",
+                "date": "2026-12-18",
+                "url": "https://www.naturalnews.com/2026-12-17-trump-family-wealth-crypto-linked-holdings-evaporate.html",
+                "category": "industry",
+                "summary": "特朗普家族的加密资产大幅缩水，影响市场趋势。",
+                "threatLevel": "high",
+                "impact": [
+                    "市场趋势",
+                    "竞争格局"
+                ],
+                "action": "关注稳定币市场变化，调整策略。",
+                "subcategory": "regulation_licensing",
+                "subcategoryName": "监管牌照"
+            },
+            {
+                "id": "2026-12-18-industry-2",
+                "title": "CEO Interview: Owlting",
+                "source": "Cbinsights.com",
+                "date": "2026-12-18",
+                "url": "https://www.cbinsights.com/research/ceo-interview-owlting/",
+                "category": "industry",
+                "summary": "",
+                "threatLevel": "neutral",
+                "impact": [],
+                "action": "",
+                "subcategory": "other",
+                "subcategoryName": "其他"
+            },
+            {
+                "id": "2026-12-18-industry-3",
+                "title": "SEC staff says certain DeFi lending activities don’t require registration",
+                "source": "Cointelegraph",
+                "date": "2026-12-18",
+                "url": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration",
+                "category": "industry",
+                "summary": "SEC认为某些DeFi借贷活动无需注册。",
+                "threatLevel": "high",
+                "impact": [
+                    "监管影响",
+                    "市场趋势"
+                ],
+                "action": "关注DeFi监管变化，评估影响。",
+                "subcategory": "other",
+                "subcategoryName": "其他"
+            },
+            {
+                "id": "2026-12-18-industry-4",
+                "title": "Justin Drake urges Tornado Cash users to exit ‘over the coming days’",
+                "source": "Cointelegraph",
+                "date": "2026-12-18",
+                "url": "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days",
+                "category": "industry",
+                "summary": "Justin Drake呼吁Tornado Cash用户退出。",
+                "threatLevel": "medium",
+                "impact": [
+                    "监管影响",
+                    "市场趋势"
+                ],
+                "action": "关注监管动态，评估影响。",
+                "subcategory": "other",
+                "subcategoryName": "其他"
+            },
+            {
+                "id": "2026-12-18-industry-5",
+                "title": "Solana’s Quantum Resistance Has a Hole: Fees Still Need Classic Crypto",
+                "source": "Techreport.com",
+                "date": "2026-12-18",
+                "url": "https://techreport.com/news/software/solanas-quantum-resistance-has-a-hole-fees-still-need-classic-crypto/",
+                "category": "industry",
+                "summary": "Solana的量子抵抗存在问题，影响加密技术发展。",
+                "threatLevel": "medium",
+                "impact": [
+                    "技术发展",
+                    "竞争格局"
+                ],
+                "action": "关注量子技术对加密市场的影响",
+                "subcategory": "regulation_licensing",
+                "subcategoryName": "监管牌照"
+            },
+            {
+                "id": "2026-12-18-industry-6",
+                "title": "Crypto Falls as Dollar Strength and Fed Rate-Hike Bets Weigh on Digital Assets",
+                "source": "Naturalnews.com",
+                "date": "2026-12-18",
+                "url": "https://www.naturalnews.com/2026-12-17-crypto-falls-rate-hike-bets-digital-assets.html",
+                "category": "industry",
+                "summary": "加密市场因美元强势和美联储加息预期下跌。",
+                "threatLevel": "high",
+                "impact": [
+                    "市场趋势",
+                    "竞争格局"
+                ],
+                "action": "关注市场动态以调整策略。",
+                "subcategory": "regulation_licensing",
+                "subcategoryName": "监管牌照"
+            },
+            {
+                "id": "2026-12-18-industry-7",
+                "title": "Go, 256-bit ECC, and Post-Quantum Cryptography",
+                "source": "Go.dev",
+                "date": "2026-12-18",
+                "url": "https://go.dev/blog/go-256ecc-pqc",
+                "category": "industry",
+                "summary": "讨论了后量子密码学的技术发展。",
+                "threatLevel": "medium",
+                "impact": [
+                    "技术发展"
+                ],
+                "action": "关注后量子密码学的应用潜力。",
+                "subcategory": "regulation_licensing",
+                "subcategoryName": "监管牌照"
+            },
+            {
+                "id": "2026-12-18-industry-8",
+                "title": "How crypto markets evolved between 2025 and 2026",
+                "source": "Economictimes.com",
+                "date": "2026-12-18",
+                "url": "https://m.economictimes.com/markets/cryptocurrency/crypto-news/how-crypto-markets-evolved-between-2025-and-2026/articleshow/136809231.cms",
+                "category": "industry",
+                "summary": "分析了2025至2026年加密市场的演变",
+                "threatLevel": "medium",
+                "impact": [
+                    "市场趋势",
+                    "竞争格局"
+                ],
+                "action": "关注市场变化以调整策略",
+                "subcategory": "regulation_licensing",
+                "subcategoryName": "监管牌照"
+            },
+            {
+                "id": "2026-12-18-industry-9",
+                "title": "Elizabeth Warren slams Trump's crypto riches",
+                "source": "Biztoc.com",
+                "date": "2026-12-18",
+                "url": "https://biztoc.com/x/ff8a84bfc2b42cc5",
+                "category": "industry",
+                "summary": "沃伦批评特朗普的加密财富，涉及监管问题。",
+                "threatLevel": "high",
+                "impact": [
+                    "监管影响",
+                    "市场趋势"
+                ],
+                "action": "关注监管动态，调整合规策略。",
+                "subcategory": "regulation_licensing",
+                "subcategoryName": "监管牌照"
+            },
+            {
+                "id": "2026-12-18-industry-10",
+                "title": "Dogecoin Creates New Coins While XRP Releases Existing Ones. How Much More Demand Would XRP and Doge",
+                "source": "Biztoc.com",
+                "date": "2026-12-18",
+                "url": "https://biztoc.com/x/5950bd2845b9b7d7",
+                "category": "industry",
+                "summary": "讨论了Dogecoin和XRP的供需关系",
+                "threatLevel": "medium",
+                "impact": [
+                    "市场趋势",
+                    "竞争格局"
+                ],
+                "action": "关注市场供需变化",
+                "subcategory": "other",
+                "subcategoryName": "其他"
+            },
+            {
+                "id": "2026-12-18-industry-11",
+                "title": "A $300M Crypto Ponzi Scheme Ends With Its 17 Recruiters Owing $10.8M",
+                "source": "Dcforecasts.com",
+                "date": "2026-12-18",
+                "url": "https://www.dcforecasts.com/bitcoin-news/crypto-ponzi-scheme-cryptofx-sec-final-judgments/",
+                "category": "industry",
+                "summary": "一项3亿美元的加密骗局结束，17名招募者欠款1080万美元。",
+                "threatLevel": "medium",
+                "impact": [
+                    "市场趋势",
+                    "竞争格局"
+                ],
+                "action": "关注加密市场监管动态",
+                "subcategory": "regulation_licensing",
+                "subcategoryName": "监管牌照"
+            },
+            {
+                "id": "2026-12-18-industry-12",
+                "title": "‘Talk Is Cheap’: Kevin O’Leary Doubts Ethereum Will Become the ‘Standard’ as ‘Shark Tank’ Star Break",
+                "source": "Biztoc.com",
+                "date": "2026-12-18",
+                "url": "https://biztoc.com/x/83b1f70ea1efb620",
+                "category": "industry",
+                "summary": "Kevin O'Leary 对以太坊未来表示怀疑，分析其投资逻辑。",
+                "threatLevel": "medium",
+                "impact": [
+                    "市场趋势",
+                    "竞争格局"
+                ],
+                "action": "关注以太坊的市场动态和投资者信心变化。",
+                "subcategory": "other",
+                "subcategoryName": "其他"
+            },
+            {
+                "id": "2026-12-18-industry-13",
+                "title": "EU’s summit-lite leaves all the tough stuff for next year",
+                "source": "POLITICO.eu",
+                "date": "2026-12-18",
+                "url": "https://www.politico.eu/article/eu-summit-tough-stuff-next-year/",
+                "category": "industry",
+                "summary": "欧盟峰会未能解决加密监管问题。",
+                "threatLevel": "high",
+                "impact": [
+                    "监管影响",
+                    "市场趋势"
+                ],
+                "action": "关注后续监管政策动向",
+                "subcategory": "other",
+                "subcategoryName": "其他"
+            },
+            {
+                "id": "2026-12-18-industry-14",
+                "title": "SP Group’s arm raises Rs 3,565 crore through NCDs",
+                "source": "Economictimes.com",
+                "date": "2026-12-18",
+                "url": "https://m.economictimes.com/markets/bonds/sp-groups-arm-raises-rs-3565-crore-through-ncds/articleshow/136805844.cms",
+                "category": "industry",
+                "summary": "SP Group通过NCD融资，反映市场动态。",
+                "threatLevel": "medium",
+                "impact": [
+                    "市场趋势",
+                    "投资机会"
+                ],
+                "action": "关注融资动态对市场的潜在影响",
+                "subcategory": "funding_mna",
+                "subcategoryName": "融资并购"
+            },
+            {
+                "id": "2026-12-18-industry-15",
+                "title": "Week 14 Observations: Keeping Pace in the NFC Race",
+                "source": "Daily Norseman",
+                "date": "2026-12-18",
+                "url": "https://www.dailynorseman.com/minnesota-vikings-news/102930/week-14-observations-keeping-pace-nfc-race-minnesota-vikings",
+                "category": "industry",
+                "summary": "观察加密行业动态和市场趋势。",
+                "threatLevel": "medium",
+                "impact": [
+                    "市场趋势",
+                    "竞争格局"
+                ],
+                "action": "关注市场变化，调整策略。",
+                "subcategory": "other",
+                "subcategoryName": "其他"
+            },
+            {
+                "id": "2026-12-18-industry-16",
+                "title": "6 K-Dramas That Will Make You Fall In Love With Seol In Ah",
+                "source": "soompi",
+                "date": "2026-12-18",
+                "url": "https://www.soompi.com/article/1897043wpp/6-k-dramas-that-will-make-you-fall-in-love-with-seol-in-ah",
+                "category": "industry",
+                "summary": "",
+                "threatLevel": "neutral",
+                "impact": [],
+                "action": "",
+                "subcategory": "other",
+                "subcategoryName": "其他"
+            },
+            {
+                "id": "2026-12-18-industry-17",
+                "title": "Cyera closes $1B investment to enhance its AI cybersecurity capabilities",
+                "source": "SiliconANGLE News",
+                "date": "2026-12-18",
+                "url": "https://siliconangle.com/2026/12/16/cyera-closes-1b-investment-to-enhance-its-ai-cybersecurity-capabilities/",
+                "category": "industry",
+                "summary": "Cyera获得10亿美元投资以提升AI安全能力。",
+                "threatLevel": "medium",
+                "impact": [
+                    "技术发展",
+                    "市场趋势"
+                ],
+                "action": "",
+                "subcategory": "custody_mpc_risk",
+                "subcategoryName": "托管与风险"
+            },
+            {
+                "id": "2026-12-18-industry-18",
+                "title": "Burnham's BBC poll tax catastrophe: Millions of benefit claimants are set to get subsidised TV licen",
+                "source": "Dailymail.com",
+                "date": "2026-12-18",
+                "url": "https://www.dailymail.com/news/article-16375753/Burnhams-BBC-poll-tax-catastrophe-Millions-benefit-claimants-subsidised-TV-licences-Labours-two-tier.html",
+                "category": "industry",
+                "summary": "",
+                "threatLevel": "neutral",
+                "impact": [],
+                "action": "",
+                "subcategory": "other",
+                "subcategoryName": "其他"
+            },
+            {
+                "id": "2026-12-18-industry-19",
+                "title": "Physical Intelligence launches new model after raising $1.5 billion in new round",
+                "source": "Economictimes.com",
+                "date": "2026-12-18",
+                "url": "https://m.economictimes.com/tech/artificial-intelligence/physical-intelligence-launches-new-model-after-raising-1-5-billion-in-new-round/articleshow/136809369.cms",
+                "category": "industry",
+                "summary": "Physical Intelligence融资1.5亿美元，推动行业发展。",
+                "threatLevel": "medium",
+                "impact": [
+                    "市场趋势",
+                    "投资机会"
+                ],
+                "action": "",
+                "subcategory": "other",
+                "subcategoryName": "其他"
+            },
+            {
+                "id": "2026-12-18-industry-20",
+                "title": "Congress Can Take The Next Step Into The Silicon Age",
+                "source": "Thefreedomfrequency.org",
+                "date": "2026-12-18",
+                "url": "https://www.thefreedomfrequency.org/p/congress-can-take-the-next-step-into",
+                "category": "industry",
+                "summary": "文章讨论了加密货币的监管政策和行业发展。",
+                "threatLevel": "medium",
+                "impact": [
+                    "监管影响",
+                    "市场趋势"
+                ],
+                "action": "关注监管政策变化，调整业务策略。",
+                "subcategory": "other",
+                "subcategoryName": "其他"
+            },
+            {
+                "id": "2026-12-18-industry-21",
+                "title": "Credit enhancement could unlock billions for infrastructure – Deloitte",
+                "source": "The Punch",
+                "date": "2026-12-18",
+                "url": "https://punchng.com/credit-enhancement-could-unlock-billions-for-infrastructure-deloitte/",
+                "category": "industry",
+                "summary": "基础设施融资可能影响加密行业发展。",
+                "threatLevel": "medium",
+                "impact": [
+                    "市场趋势",
+                    "投资机会"
+                ],
+                "action": "关注基础设施投资对加密市场的影响",
+                "subcategory": "other",
+                "subcategoryName": "其他"
+            },
+            {
+                "id": "2026-12-18-industry-22",
+                "title": "BlackRock Bitcoin ETF Can Now Trade on a Sunday, as a Coinbase Token on Base",
+                "source": "Dcforecasts.com",
+                "date": "2026-12-18",
+                "url": "https://www.dcforecasts.com/bitcoin-news/blackrock-bitcoin-etf-ibit-token-coinbase-base/",
+                "category": "industry",
+                "summary": "BlackRock 比特币 ETF 现可在周日交易。",
+                "threatLevel": "medium",
+                "impact": [
+                    "市场趋势",
+                    "竞争格局"
+                ],
+                "action": "关注市场动态，评估潜在影响。",
+                "subcategory": "other",
+                "subcategoryName": "其他",
+                "tickers": [
+                    "BlackRock",
+                    "Coinbase"
+                ]
+            },
+            {
+                "id": "2026-12-18-industry-23",
+                "title": "Bankers risk irrelevance without digital skills — CIBN",
+                "source": "The Punch",
+                "date": "2026-12-18",
+                "url": "https://punchng.com/bankers-risk-irrelevance-without-digital-skills-cibn/",
+                "category": "industry",
+                "summary": "银行业需提升数字技能以避免被淘汰。",
+                "threatLevel": "medium",
+                "impact": [
+                    "市场趋势",
+                    "技术发展"
+                ],
+                "action": "关注数字技能培训与发展趋势",
+                "subcategory": "custody_mpc_risk",
+                "subcategoryName": "托管与风险"
+            },
+            {
+                "id": "2026-12-18-industry-24",
+                "title": "‘No longer just a crypto company’: Coinbase CEO Brian Armstrong declares agentic finance as new stra",
+                "source": "The Block",
+                "date": "2026-12-18",
+                "url": "https://www.theblock.co/news/business/2026-12-17-coinbase-ceo-brian-armstrong-declares-agentic-finance-456043",
+                "category": "industry",
+                "summary": "Coinbase CEO 宣布新战略聚焦代理金融。",
+                "threatLevel": "medium",
+                "impact": [
+                    "市场趋势",
+                    "技术发展",
+                    "竞争格局"
+                ],
+                "action": "关注市场动态，评估竞争策略。",
+                "subcategory": "regulation_licensing",
+                "subcategoryName": "监管牌照",
+                "tickers": [
+                    "Coinbase"
+                ]
+            },
+            {
+                "id": "2026-12-18-industry-25",
+                "title": "Bitcoin Fell 32%. Tokenized Assets Grew 65%",
+                "source": "The Block",
+                "date": "2026-12-18",
+                "url": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-17-bitcoin-fell-32-tokenized-assets-grew-65-455688",
+                "category": "industry",
+                "summary": "SEC提出了针对代币化市场的监管计划。",
+                "threatLevel": "high",
+                "impact": [
+                    "监管影响",
+                    "市场趋势"
+                ],
+                "action": "关注代币化市场的监管动态。",
+                "subcategory": "other",
+                "subcategoryName": "其他"
+            },
+            {
+                "id": "2026-12-18-industry-26",
+                "title": "Eigen Labs proposes ending token inflation and scaling back crypto operations to focus on AI",
+                "source": "The Block",
+                "date": "2026-12-18",
+                "url": "https://www.theblock.co/news/markets/2026-12-17-eigen-labs-proposes-ending-token-inflation-scaling-back-crypto-operations-focus-on-ai-455974",
+                "category": "industry",
+                "summary": "Eigen Labs计划结束代币通胀并专注于AI。",
+                "threatLevel": "medium",
+                "impact": [
+                    "市场趋势"
+                ],
+                "action": "关注AI领域的投资动向。",
+                "subcategory": "regulation_licensing",
+                "subcategoryName": "监管牌照"
+            },
+            {
+                "id": "2026-12-18-industry-27",
+                "title": "Ethereum earns top score in S&P Global blockchain risk report, Base ranks last",
+                "source": "The Block",
+                "date": "2026-12-18",
+                "url": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-earns-top-score-sp-global-blockchain-risk-report-base-ranks-last-455943",
+                "category": "industry",
+                "summary": "以太坊在区块链风险评级中表现优异。",
+                "threatLevel": "medium",
+                "impact": [
+                    "市场趋势",
+                    "竞争格局"
+                ],
+                "action": "关注以太坊的市场表现与风险管理策略。",
+                "subcategory": "custody_mpc_risk",
+                "subcategoryName": "托管与风险",
+                "tickers": [
+                    "Ethereum",
+                    "Solana",
+                    "Arbitrum",
+                    "Base"
+                ]
+            },
+            {
+                "id": "2026-12-18-industry-28",
+                "title": "Ethereum Foundation researchers found a ‘much more devastating’ attack on elliptic curve cryptograph",
+                "source": "The Block",
+                "date": "2026-12-18",
+                "url": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926",
+                "category": "industry",
+                "summary": "以太坊研究人员发现椭圆曲线密码学的新攻击方式。",
+                "threatLevel": "high",
+                "impact": [
+                    "技术发展"
+                ],
+                "action": "关注技术进展，评估影响",
+                "subcategory": "regulation_licensing",
+                "subcategoryName": "监管牌照"
+            },
+            {
+                "id": "2026-12-18-industry-29",
+                "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
+                "source": "Decrypt",
+                "date": "2026-12-18",
+                "url": "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack",
+                "category": "industry",
+                "summary": "巴西交易所恢复加密货币提现功能。",
+                "threatLevel": "medium",
+                "impact": [
+                    "市场趋势",
+                    "竞争格局"
+                ],
+                "action": "关注市场动态，评估竞争影响。",
+                "subcategory": "stablecoin_payments",
+                "subcategoryName": "稳定币支付",
+                "tickers": [
+                    "Mercado Bitcoin"
+                ]
+            },
+            {
+                "id": "2026-12-18-industry-30",
+                "title": "The SEC Just Blessed DeFi Lending—Without Writing a Rule",
+                "source": "Decrypt",
+                "date": "2026-12-18",
+                "url": "https://decrypt.co/385310/sec-just-blessed-defi-lending-without-writing-rule",
+                "category": "industry",
+                "summary": "SEC声明影响DeFi借贷监管政策。",
+                "threatLevel": "high",
+                "impact": [
+                    "监管影响",
+                    "市场趋势"
+                ],
+                "action": "关注监管动态以调整业务策略。",
+                "subcategory": "regulation_licensing",
+                "subcategoryName": "监管牌照"
+            },
+            {
+                "id": "2026-12-18-industry-31",
+                "title": "Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO",
+                "source": "Decrypt",
+                "date": "2026-12-18",
+                "url": "https://decrypt.co/385301/kraken-parent-xpo-buy-into-private-companies-before-ipo",
+                "category": "industry",
+                "summary": "Kraken母公司推出私募股权代币化新方式。",
+                "threatLevel": "medium",
+                "impact": [
+                    "市场趋势",
+                    "投资机会"
+                ],
+                "action": "关注私募市场的发展动态。",
+                "subcategory": "regulation_licensing",
+                "subcategoryName": "监管牌照",
+                "tickers": [
+                    "Kraken"
+                ]
+            },
+            {
+                "id": "2026-12-18-industry-32",
+                "title": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
+                "source": "Decrypt",
+                "date": "2026-12-18",
+                "url": "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
+                "category": "industry",
+                "summary": "以太坊基金会发现比特币密码学的重大攻击风险。",
+                "threatLevel": "high",
+                "impact": [
+                    "技术发展",
+                    "竞争格局"
+                ],
+                "action": "关注密码学安全性变化对市场的影响。",
+                "subcategory": "regulation_licensing",
+                "subcategoryName": "监管牌照",
+                "tickers": [
+                    "Binance",
+                    "Tornado Cash"
+                ]
+            },
+            {
+                "id": "2026-12-18-industry-33",
+                "title": "KG Financial joins Circle Alliance Program for stablecoin payments - The Paypers",
+                "source": "Google News (stablecoin payment)",
+                "date": "2026-12-18",
+                "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPX01qM0ZsZTAyRXpoekt6ekc3UmxQdlpqOVc4RzJKUTJCX2JOcVI0ZkFxR2owcWNGQThHWWJIRXUwYWhMVUJqRVJRei1yeG1TVHVWLVJtdEl1Vk9nTnRqVHZrN0U5ODhpVk5CMmNULTFET2RHNExSNy0yRzZwSVo3SFVVOW9TREdwR0M0cndWQTdPRGZHbVRtaE1nOFhaUnB3M1pNTXM0TDFpdjZtTi15YXY2SnpRdw?oc=5",
+                "category": "industry",
+                "summary": "KG Financial 加入 Circle 联盟计划以推动稳定币支付。",
+                "threatLevel": "high",
+                "impact": [
+                    "市场趋势",
+                    "竞争格局"
+                ],
+                "action": "关注稳定币支付市场动态",
+                "subcategory": "stablecoin_payments",
+                "subcategoryName": "稳定币支付",
+                "tickers": [
+                    "Circle"
+                ]
+            },
+            {
+                "id": "2026-12-18-industry-34",
+                "title": "Powering Remittances with Stablecoins: A Look at the Evidence - Center for Global Development",
+                "source": "Google News (stablecoin payment)",
+                "date": "2026-12-18",
+                "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1sZDVIdHZXREVCYkFSLU9RSTY1VHFkWFhkVFhxOXBqUU5LMzlJejkxeTZtMTV0WExqa1U0YUtjcWFCbURyX1ZWS25lbkl4Yl9tLVFXejJHVzUyc25veVkyNXJWYzJvT3BQeEVFX3Nob0VsT1NZZ2JCWDV4VmM2Zw?oc=5",
+                "category": "industry",
+                "summary": "稳定币在汇款中的应用证据分析。",
+                "threatLevel": "high",
+                "impact": [
+                    "市场趋势",
+                    "技术发展"
+                ],
+                "action": "关注稳定币在汇款市场的应用动态。",
+                "subcategory": "stablecoin_payments",
+                "subcategoryName": "稳定币支付"
+            },
+            {
+                "id": "2026-12-18-industry-35",
+                "title": "Questions linger about how stablecoin issuers can fail safely - American Banker",
+                "source": "Google News (stablecoin payment)",
+                "date": "2026-12-18",
+                "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbHVqcDd0QjVwV19yRXRDTjFZeS1KS0ViczNpYkItWnNWYTROdFJZNVE3TWs2dGh4LXBoQ3pHbjFzTUVoQnZMcXNvZGhnbU1RMTlHTGxEalNFOVgwQ283d1VBUTRvNFNHU0VFcG9PLVNkcGU2MnpyV192WnNYY2pXUWxTbXBBRGI2SXAwT29FNlhrTGlZaE9MdlhTWDFVQQ?oc=5",
+                "category": "industry",
+                "summary": "稳定币发行商的安全性问题引发关注。",
+                "threatLevel": "high",
+                "impact": [
+                    "监管影响",
+                    "市场趋势"
+                ],
+                "action": "关注稳定币监管政策变化。",
+                "subcategory": "regulation_licensing",
+                "subcategoryName": "监管牌照"
+            },
+            {
+                "id": "2026-12-18-industry-36",
+                "title": "Hercle and CrissCross partner on Europe–Africa stablecoin payments - Yahoo Finance",
+                "source": "Google News (stablecoin payment)",
+                "date": "2026-12-18",
+                "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUWVnanUwSjUxblF5amxJaUFTRTJ4RHBnZk9aREMxODJkQzl2bHlhNlZsNXdaeVpKUE9YNGFZTnRkdG9Rd3BCb2FOaUtCWFRla3cxWlpfQnhoTHpzd055Y2Q3MmNmOE44TURCRWUtZHNlOERQTWxYMUlOMmFNQ09peWhQOU5rdTNET3lKSWdXc2lZWENJaWJGVUFKRmFiTmZ2OU96U1BQY0U0eFNm?oc=5",
+                "category": "industry",
+                "summary": "Hercle与CrissCross合作推进欧洲与非洲的稳定币支付。",
+                "threatLevel": "high",
+                "impact": [
+                    "市场趋势",
+                    "竞争格局"
+                ],
+                "action": "关注稳定币支付市场动态",
+                "subcategory": "stablecoin_payments",
+                "subcategoryName": "稳定币支付",
+                "tickers": [
+                    "Hercle",
+                    "CrissCross"
+                ]
+            },
+            {
+                "id": "2026-12-18-industry-37",
+                "title": "Retail giant Carrefour uses USDC for its first cross-border payment - Crypto News",
+                "source": "Google News (stablecoin payment)",
+                "date": "2026-12-18",
+                "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNLUZVOEhHTVVfSldobjc0bFQ2b0hYTVQzU3ZmV0ljaE11dmdTSGNoUWVOSFFWV1NUY3QwSy0zZFlicC1yaWRpRHBOR01iU24xVDZZZkxjTTdGaWU0ZDN3UlBYdFRPNmZDelAxSjhTMVpfc2VYS0ZVTThlMTBPV2s?oc=5",
+                "category": "industry",
+                "summary": "家乐福首次使用USDC进行跨境支付。",
+                "threatLevel": "high",
+                "impact": [
+                    "市场趋势",
+                    "技术发展"
+                ],
+                "action": "关注跨境支付领域的技术进展",
+                "subcategory": "stablecoin_payments",
+                "subcategoryName": "稳定币支付",
+                "tickers": [
+                    "Carrefour"
+                ]
+            },
+            {
+                "id": "2026-12-18-industry-38",
+                "title": "Paystand Unlocks Commercial Stablecoin Adoption Across Its $25 Billion B2B Payment Network - Financi",
+                "source": "Google News (stablecoin B2B)",
+                "date": "2026-12-18",
+                "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOWkFFNVM1b1c2NEVfQy1EZ2trQXhKYmx6TmZ1OUstQ0U5VW5ITDI0SGxoR053cUMwV3dBVUZjQUV0QUVsdG03d0Y0ajVCellWZVY2dW5xS1NKMzNOS3FuXzBhYnRRRmVHQmI0YW5ZWW1neWtTLWtTOFVSVHlNWGg2Zld0RWdoT250dHYtakI5YlE4UlFURVl1bjVlR0pFaXJ3M1BMdzBheThnLVdYSlRRNnVQOWllRGVPbnlCMDFTb3BkX3J4amtlQVczRU1JWTAyLTNtZm5QOTZwTlRDTk5kOFNnN0F6Qm41VjhVbkRpcw?oc=5",
+                "category": "industry",
+                "summary": "Paystand 推动稳定币在 B2B 支付网络中的应用。",
+                "threatLevel": "high",
+                "impact": [
+                    "市场趋势",
+                    "技术发展"
+                ],
+                "action": "关注稳定币在支付领域的应用动态",
+                "subcategory": "stablecoin_payments",
+                "subcategoryName": "稳定币支付"
+            },
+            {
+                "id": "2026-12-18-industry-39",
+                "title": "Carrefour Completes First Cross-Border Affiliate Fund Transfer Using Stablecoin - bloomingbit",
+                "source": "Google News (cross-border stablecoin)",
+                "date": "2026-12-18",
+                "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1NNUpyYW1Wb3M3ZkFNckVTNk9UX3kydWdhVnM5OHdpdXF2ejNLazNEbTkzYUdUM0JLckhjS3ZRVFRkOV95WWFRTGtqM0JlVmM0c2g5SQ?oc=5",
+                "category": "industry",
+                "summary": "家乐福首次使用稳定币进行跨境资金转移。",
+                "threatLevel": "high",
+                "impact": [
+                    "市场趋势",
+                    "技术发展"
+                ],
+                "action": "关注稳定币在跨境支付中的应用趋势",
+                "subcategory": "stablecoin_payments",
+                "subcategoryName": "稳定币支付",
+                "tickers": [
+                    "Carrefour"
+                ]
+            },
+            {
+                "id": "2026-12-18-industry-40",
+                "title": "Retail Giant Carrefour Completes First Intragroup Cross-Border Transfer Using USDC - FinanceFeeds",
+                "source": "Google News (cross-border stablecoin)",
+                "date": "2026-12-18",
+                "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOLXl1aGkxS2ZsVkpzcmlYRGRUWHc2TU1zSTdlLW94SC1ZMkhvMm00LV9zUlczY3M4TlpTaV90RUFadk44OF9ZYy01eGZGZkExTUxhTl9lZml1cVNtRGxaVGh6WGRSeENEMHZxcUZZWGt2cmJoTDRjX2JSTFVYOC10cE80TTBoX2IzWklVMDNVd3hJY1RReTdySTc5b3N5aE1kU3BuZnYwekVPYVJr?oc=5",
+                "category": "industry",
+                "summary": "家乐福完成首次使用USDC的跨境转账。",
+                "threatLevel": "high",
+                "impact": [
+                    "市场趋势",
+                    "技术发展"
+                ],
+                "action": "关注跨境支付领域的技术进展。",
+                "subcategory": "stablecoin_payments",
+                "subcategoryName": "稳定币支付",
+                "tickers": [
+                    "Carrefour"
+                ]
+            },
+            {
+                "id": "2026-12-18-industry-41",
+                "title": "French retail giant Carrefour uses Circle’s USDC for first cross-border financial transfer - Crypto ",
+                "source": "Google News (cross-border stablecoin)",
+                "date": "2026-12-18",
+                "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNUlSeFRXZURjZDJtNnlJWHBzMHpwdDAzYmtHZ0xkbUt2RWVtRzFHcGF0UmNiTU4wbEFxQXE1ZFdCUlBpQndjc1BDaW1xTXdFXzRUU3BWQ1ZKYmRpQTc2RkUxY0ZocjRDZXpYTlQ1aXNQelpyQ0Vzc09kV180WU13WktXbjBwUzQ?oc=5",
+                "category": "industry",
+                "summary": "家乐福首次使用USDC进行跨境金融转账。",
+                "threatLevel": "high",
+                "impact": [
+                    "市场趋势",
+                    "技术发展"
+                ],
+                "action": "关注跨境支付领域的动态和技术进展。",
+                "subcategory": "stablecoin_payments",
+                "subcategoryName": "稳定币支付",
+                "tickers": [
+                    "Circle",
+                    "Carrefour"
+                ]
+            },
+            {
+                "id": "2026-12-18-industry-42",
+                "title": "OCC opens stablecoin licensing under Genius Act - DL News",
+                "source": "Google News (stablecoin license)",
+                "date": "2026-12-18",
+                "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQWF3RnJFVVZUMkVuSExvUnloaEt1QU9sZ3pQVURmakFTakVWVDgtNF81VlVrT1NVRHZveWs5OVFuY19UYUlPa0M0U2ZPbm50VFk0M2tVS0Y1c1VmUGE0ZFczSEtjRkVMS2ZxQXl1VGJBWHFQOWE0dG5qNE14eEFtRWczZkR3bGxPR3BZN1JsbWNhcktKVXc?oc=5",
+                "category": "industry",
+                "summary": "OCC根据Genius法案开启稳定币许可申请。",
+                "threatLevel": "high",
+                "impact": [
+                    "监管影响",
+                    "市场趋势"
+                ],
+                "action": "关注稳定币监管动态，调整合规策略。",
+                "subcategory": "regulation_licensing",
+                "subcategoryName": "监管牌照"
+            },
+            {
+                "id": "2026-12-18-industry-43",
+                "title": "Stablecoin Rules, Quantum Deadlines and a $400M AI Bet - FinanceX Magazine",
+                "source": "Google News (stablecoin license)",
+                "date": "2026-12-18",
+                "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNc3o2c1F1NEpZcHlWbDRQc1AzTzF3YnNYTmJuT0diTVpEdmtMMHVGM1paaHBId1Z2TkRuSGRsTEFuTUdXZHZ5VUt5bXVMZWJxVWZwSWllZE12emJyZ0Q5TVNUX0NfenVPNlhCaWt2RzVqV19MY1luSGVSeDhHdUNOUUpWTlZjeXJPMjc2eWlubVcwNU1jdGVfZ1M4ZTRaU29vWVc2X2JITGV1aVlrOE4ycnNRWUk1MGdob056bmhUTEZhQmNMLXc?oc=5",
+                "category": "industry",
+                "summary": "稳定币相关规则的讨论影响行业发展。",
+                "threatLevel": "high",
+                "impact": [
+                    "监管影响",
+                    "市场趋势"
+                ],
+                "action": "关注稳定币监管动态，调整合规策略。",
+                "subcategory": "stablecoin_payments",
+                "subcategoryName": "稳定币支付"
+            },
+            {
+                "id": "2026-12-18-industry-44",
+                "title": "OCC opens stablecoin licensing under Genius Act, sets January 15 waiver deadline - Cryptonews.net",
+                "source": "Google News (stablecoin license)",
+                "date": "2026-12-18",
+                "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBxNUM3UktOSUJlVXAtY1hCN1Y2VzBqMGt6czdVQkhJSWpLY1gteGxQZ3ItTDVZNjdOXzRhR2tNWTBSUXlNQ0ZXY3FJNXpPNGxSVlpwdW9R?oc=5",
+                "category": "industry",
+                "summary": "OCC启动稳定币许可，影响行业监管。",
+                "threatLevel": "high",
+                "impact": [
+                    "监管影响",
+                    "市场趋势"
+                ],
+                "action": "关注监管动态，调整合规策略。",
+                "subcategory": "regulation_licensing",
+                "subcategoryName": "监管牌照"
+            },
+            {
+                "id": "2026-12-18-industry-45",
+                "title": "United States opens licensing window for stablecoins - Observatorio Blockchain",
+                "source": "Google News (stablecoin license)",
+                "date": "2026-12-18",
+                "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWG5KWjAxYXpHOUg5R09FS3VGanZzcl9BY0w2b09mRFpab1YtU28xZUw2Y01LMlFndWtrbUxkUEJSR0x3N1FyMjlwV0IzbjhJdGh5LV9yeFp0QVI0c3VDSFVNSTVYM1ZOeHJtbS1BbEFOWlpzMTNLdmNock00Umk1VHVqalk1MXBiN28tc0t5UVZXRXhEWHlOZ1NqOVRlNlRGcm1YVEZla19sVXVoVGNmR3N1TnFkSjg5MEE?oc=5",
+                "category": "industry",
+                "summary": "美国开启稳定币许可窗口，影响行业发展。",
+                "threatLevel": "high",
+                "impact": [
+                    "监管影响",
+                    "市场趋势"
+                ],
+                "action": "关注稳定币监管动态，调整合规策略。",
+                "subcategory": "regulation_licensing",
+                "subcategoryName": "监管牌照"
+            },
+            {
+                "id": "2026-12-18-industry-46",
+                "title": "How Regulation Changed Digital Asset Markets in 2026 - insights4vc | Substack",
+                "source": "Google News (stablecoin regulation Hong Kong)",
+                "date": "2026-12-18",
+                "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBBSEtKVFdSZGpxdTl0VmxWRWFSWWtpN1BmLTdnbG1vX19teTd1S0Zta3VDSm9vbUR3R1V2Ni1KZkp0aTBrSUh1VVdPMTFQd1NmWlZDR2ExaHV5bC03NTZRbmV4LWt6dE44RFRJTTZEQi02NlZ2YURQMzhBNA?oc=5",
+                "category": "industry",
+                "summary": "监管变化影响数字资产市场",
+                "threatLevel": "high",
+                "impact": [
+                    "监管影响",
+                    "市场趋势"
+                ],
+                "action": "关注监管动态以调整策略",
+                "subcategory": "regulation_licensing",
+                "subcategoryName": "监管牌照"
+            },
+            {
+                "id": "2026-12-18-industry-47",
+                "title": "Why Is Robinhood Applying for a Bank Charter? What It Means for Crypto Custody - WEEX",
+                "source": "Google News (crypto custody institution)",
+                "date": "2026-12-18",
+                "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRkk4OEhZZV8tMWsyMW4xaGRpQ0Vlamp1Um8wR3dKTGd1ZmFaT0pBdXQ4RGZPR2c2bWJ4NGl4dUNlM1FPYy0zWldyaFljanVSbmppdExlcVdlYnVVcElmMjZaTXIxTHBRUng4X1lwckRmdS1ObmNzVm1sZHNSa2JsU1E0RUNPYkN1UF9DVjM3TmhkU2hHaVdndkFjRmZfVWV1MWIzbg?oc=5",
+                "category": "industry",
+                "summary": "Robinhood申请银行牌照可能影响加密托管市场。",
+                "threatLevel": "high",
+                "impact": [
+                    "监管影响",
+                    "市场趋势"
+                ],
+                "action": "关注Robinhood的监管动态与市场反应。",
+                "subcategory": "regulation_licensing",
+                "subcategoryName": "监管牌照",
+                "tickers": [
+                    "Robinhood"
+                ]
+            },
+            {
+                "id": "2026-12-18-industry-48",
+                "title": "Stablecoins, Explained - AIER",
+                "source": "Google News (stablecoin settlement)",
+                "date": "2026-12-18",
+                "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9lR2cxZTlWM1JwYlFFRC1VLVhiNFhnVFlZOHV5VEl2YVgzMVJUMW9UendjOE9UOHRzcmh6MzJlUGlRRzdCSk0xU0xCMWhtZS12N2YtOUJDdk9mdE0?oc=5",
+                "category": "industry",
+                "summary": "文章解释了稳定币的概念和相关内容。",
+                "threatLevel": "high",
+                "impact": [
+                    "市场趋势",
+                    "技术发展"
+                ],
+                "action": "关注稳定币市场动态，调整策略。",
+                "subcategory": "stablecoin_payments",
+                "subcategoryName": "稳定币支付"
+            },
+            {
+                "id": "2026-12-18-industry-49",
+                "title": "Claireline 2026 Stablecoin Report Finds Institutions Expect Treasury, Collateral and Settlement to L",
+                "source": "Google News (stablecoin settlement)",
+                "date": "2026-12-18",
+                "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOUWpTX1A2TmQ0cjZsWjRuZGF0RDZmaWF3Si1LbkxaWlRqcmhYWDhCanN4Z0dUMmhyQ0o5QVJ5RVZmMVczN3ZqWExfTDNvMkJjX3pmUURXMzFrTk1aalp3cHJ5RG9DTUhXY2pqZDJNbVRhVW5sR0ZoZDVDUGIzMU1KTUlDLWZObWwwQ1hEbC1PbnZ2Z1JGOWg5NGVXZ29ST2owemRldWZWaWtRMndKaG5URllhakVhelhKNTlqMWR5eU1pQkVKOFZsN21WRThhdU9WRFAtVjhCY0tFQUdnZXlJdzBtOHRGWW1lckFYX3RITE5keExP?oc=5",
+                "category": "industry",
+                "summary": "机构预计2027年稳定币市场将聚焦于财政和结算。",
+                "threatLevel": "high",
+                "impact": [
+                    "市场趋势",
+                    "竞争格局"
+                ],
+                "action": "关注稳定币市场动态，调整策略。",
+                "subcategory": "stablecoin_payments",
+                "subcategoryName": "稳定币支付"
+            },
+            {
+                "id": "2026-12-18-industry-50",
+                "title": "Extended agrees deal with Circle covering USDC settlement on Arc - The Paypers",
+                "source": "Google News (stablecoin settlement)",
+                "date": "2026-12-18",
+                "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZk1tdTZSeGR3QmFBd2JFX2h0bGw0SDRyem5RMngtOUpxOUIxejk2aVhManhxdFc0cjZQZXZwZjJZZEllYlpTd2lZWlhJV20wN19DSHlsM1N0S1hOd1VBTUluVldsaGZ4SDVuUy0yVGlIZk9zdnFtVzA2RFVCNEVIcEdYV1lXaUZId2ZwbVd5dXpsUzkyekRTeEU5WllHb1pqZWZ1M016TmE3NjJXM1JuV1hGUQ?oc=5",
+                "category": "industry",
+                "summary": "Extended与Circle达成USDC结算协议。",
+                "threatLevel": "medium",
+                "impact": [
+                    "市场趋势",
+                    "竞争格局"
+                ],
+                "action": "关注USDC在市场中的应用动态",
+                "subcategory": "stablecoin_payments",
+                "subcategoryName": "稳定币支付",
+                "tickers": [
+                    "Circle"
+                ]
+            },
+            {
+                "id": "2026-12-18-industry-51",
+                "title": "New Paybis Data Shows PSP Settlement Volume Doubled in 2026 - 99Bitcoins",
+                "source": "Google News (stablecoin settlement)",
+                "date": "2026-12-18",
+                "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWlhLNk5PdVQzcFNBWjl4eDJ5aXpVN0Q1cHNONWZlYkp2bHRnLVZXQ2hBTEdKcFlxOVktaThsTkhkdGVtNlZQSlpTRjQwWWN1VExDRlRtU1lwN2EtTkhvbzVvSDc4S2k2RjBRekRoX1FhbjhDeXlZQzVCOS15MlMyTnFSNVFKMTJXNkZtUElSM1A2Wi1qV2FGLWtNYzQ?oc=5",
+                "category": "industry",
+                "summary": "支付服务提供商结算量在增长。",
+                "threatLevel": "high",
+                "impact": [
+                    "市场趋势",
+                    "竞争格局"
+                ],
+                "action": "关注支付市场动态，调整策略。",
+                "subcategory": "stablecoin_payments",
+                "subcategoryName": "稳定币支付"
+            }
+        ],
+        "stats": {
+            "totalThreats": 1,
+            "highThreats": 1,
+            "mediumThreats": 0,
+            "lowThreats": 0,
+            "competitorUpdates": 1,
+            "customerUpdates": 0,
+            "industryUpdates": 52
+        },
+        "dailySummary": {
+            "competitorThreat": "今日最大的竞争威胁来自Robinhood，该公司申请国家信托银行以拓展其加密托管业务。这一举措可能会显著增强其在加密市场的竞争力，对现有稳定币项目构成压力。随着Robinhood的进军，行业内其他公司如Coinbase和Binance需关注其潜在影响。建议现有稳定币项目加强用户体验和安全性，同时探索合作机会，以提升市场竞争力并抵御新兴竞争者带来的挑战。",
+            "industryTrend": "今日行业热点包括特朗普家族加密资产大幅缩水以及SEC对某些DeFi借贷活动无需注册的声明。市场因美元强势和美联储加息预期下跌，显示出宏观经济因素对加密资产的显著影响。此外，Centre任命法律和市场顾问可能会影响稳定币的监管环境。值得关注的是，DeFi和稳定币的合规性将成为未来发展的关键，可能促使更多项目寻求合规路径，从而影响稳定币的托管和支付基础设施的设计与实施。"
+        },
+        "highlights": {
+            "competitors": [
+                {
+                    "id": "2026-12-18-competitor-0",
+                    "title": "Robinhood Pursues Crypto Custody With National Trust Bank Application",
+                    "source": "Biztoc.com",
+                    "date": "2026-12-18",
+                    "url": "https://biztoc.com/x/a45d60d3f660c769",
+                    "category": "competitor",
+                    "summary": "Robinhood申请国家信托银行以拓展加密托管业务。",
+                    "threatLevel": "high",
+                    "impact": [
+                        "产品竞争",
+                        "客户争夺",
+                        "市场定价"
+                    ],
+                    "action": "关注Robinhood的市场动态，制定应对策略。",
+                    "tickers": [
+                        "Robinhood"
+                    ]
+                }
+            ],
+            "clients": [],
+            "industry": [
+                {
+                    "id": "2026-12-18-industry-0",
+                    "title": "Centre to appoint legal, market advisers for longer terms for PSU stake sales, IPOs",
+                    "source": "Livemint",
+                    "date": "2026-12-18",
+                    "url": "https://www.livemint.com/companies/news/centre-appoint-legal-market-advisers-longer-terms-psu-stake-sales-ipo-11797404579118.html",
+                    "category": "industry",
+                    "summary": "Centre 将任命法律和市场顾问，影响市场动态。",
+                    "threatLevel": "medium",
+                    "impact": [
+                        "市场趋势",
+                        "竞争格局"
+                    ],
+                    "action": "关注监管政策变化对市场的影响",
+                    "subcategory": "other",
+                    "subcategoryName": "其他"
+                },
+                {
+                    "id": "2026-12-18-industry-1",
+                    "title": "Trump Family Crypto Holdings Shed Nearly $4 Billion in 2026 as Token Values, Stablecoin Circulation ",
+                    "source": "Naturalnews.com",
+                    "date": "2026-12-18",
+                    "url": "https://www.naturalnews.com/2026-12-17-trump-family-wealth-crypto-linked-holdings-evaporate.html",
+                    "category": "industry",
+                    "summary": "特朗普家族的加密资产大幅缩水，影响市场趋势。",
+                    "threatLevel": "high",
+                    "impact": [
+                        "市场趋势",
+                        "竞争格局"
+                    ],
+                    "action": "关注稳定币市场变化，调整策略。",
+                    "subcategory": "regulation_licensing",
+                    "subcategoryName": "监管牌照"
+                },
+                {
+                    "id": "2026-12-18-industry-2",
+                    "title": "CEO Interview: Owlting",
+                    "source": "Cbinsights.com",
+                    "date": "2026-12-18",
+                    "url": "https://www.cbinsights.com/research/ceo-interview-owlting/",
+                    "category": "industry",
+                    "summary": "",
+                    "threatLevel": "neutral",
+                    "impact": [],
+                    "action": "",
+                    "subcategory": "other",
+                    "subcategoryName": "其他"
+                }
+            ]
+        }
+    },
+    {
         "date": "2026-12-17",
         "title": "稳定币行业日报",
         "file": "reports/daily/daily_brief_2026-12-17.md",
@@ -92678,1133 +93713,6 @@ const dailyReports = [
                     "action": "关注相关监管政策变化",
                     "subcategory": "stablecoin_payments",
                     "subcategoryName": "稳定币支付"
-                }
-            ]
-        }
-    },
-    {
-        "date": "2026-09-18",
-        "title": "稳定币行业日报",
-        "file": "reports/daily/daily_brief_2026-09-18.md",
-        "newsItems": [
-            {
-                "id": "2026-09-18-competitor-0",
-                "title": "Stablecoin payments firm dtcpay closes $25 million Series A with SBI Group investment",
-                "source": "The Block",
-                "date": "2026-09-18",
-                "url": "https://www.theblock.co/news/business/2026-09-18-dtcpay-series-a-sbi-group-415483",
-                "category": "competitor",
-                "summary": "dtcpay获得2500万美元融资以扩展业务。",
-                "threatLevel": "medium",
-                "impact": [
-                    "产品竞争",
-                    "市场定价"
-                ],
-                "action": "关注dtcpay的产品动态和市场策略。",
-                "tickers": [
-                    "dtcpay",
-                    "SBI Group"
-                ]
-            },
-            {
-                "id": "2026-09-18-competitor-1",
-                "title": "What Is Arc? The Stablecoin Blockchain From USDC Issuer Circle",
-                "source": "Decrypt",
-                "date": "2026-09-18",
-                "url": "https://decrypt.co/resources/what-is-arc-the-stablecoin-blockchain-from-usdc-issuer-circle",
-                "category": "competitor",
-                "summary": "Circle推出专为稳定币设计的新区块链Arc。",
-                "threatLevel": "high",
-                "impact": [
-                    "产品竞争",
-                    "市场定价",
-                    "技术差距"
-                ],
-                "action": "关注Arc的技术进展，评估竞争策略。",
-                "tickers": [
-                    "Circle"
-                ]
-            },
-            {
-                "id": "2026-09-18-industry-0",
-                "title": "Can you put moss balls in an axolotl tank?",
-                "source": "Lifesciencesworld.com",
-                "date": "2026-09-18",
-                "url": "https://www.lifesciencesworld.com/can-you-put-moss-balls-in-an-axolotl-tank/",
-                "category": "industry",
-                "summary": "",
-                "threatLevel": "neutral",
-                "impact": [],
-                "action": "",
-                "subcategory": "other",
-                "subcategoryName": "其他"
-            },
-            {
-                "id": "2026-09-18-industry-1",
-                "title": "Dunamu partners with Kazakhstan’s Alatau City on digital finance push worth $6B",
-                "source": "Crypto Briefing",
-                "date": "2026-09-18",
-                "url": "https://cryptobriefing.com/dunamu-kazakhstan-alatau-city-digital-finance-mou/",
-                "category": "industry",
-                "summary": "Dunamu与哈萨克斯坦合作推动数字金融发展。",
-                "threatLevel": "medium",
-                "impact": [
-                    "市场趋势",
-                    "技术发展"
-                ],
-                "action": "关注哈萨克斯坦市场动态",
-                "subcategory": "other",
-                "subcategoryName": "其他"
-            },
-            {
-                "id": "2026-09-18-industry-2",
-                "title": "Circle opens Arc mainnet as it seeks an edge for USDC utility",
-                "source": "CryptoSlate",
-                "date": "2026-09-18",
-                "url": "https://cryptoslate.com/circle-opens-arc-mainnet-as-it-seeks-an-edge-for-usdc-utility/",
-                "category": "industry",
-                "summary": "Circle推出Arc主网以增强USDC的实用性。",
-                "threatLevel": "high",
-                "impact": [
-                    "市场趋势",
-                    "技术发展"
-                ],
-                "action": "关注USDC在市场中的应用动态。",
-                "subcategory": "stablecoin_payments",
-                "subcategoryName": "稳定币支付",
-                "tickers": [
-                    "Circle"
-                ]
-            },
-            {
-                "id": "2026-09-18-industry-3",
-                "title": "Guy Young builds Ethena Pay neobank to deliver yield directly to users",
-                "source": "Crypto Briefing",
-                "date": "2026-09-18",
-                "url": "https://cryptobriefing.com/ethena-pay-neobank-yield-usd/",
-                "category": "industry",
-                "summary": "Guy Young创建Ethena Pay新银行，直接向用户提供收益。",
-                "threatLevel": "medium",
-                "impact": [
-                    "市场趋势",
-                    "技术发展"
-                ],
-                "action": "关注支付领域的新兴趋势和技术。",
-                "subcategory": "other",
-                "subcategoryName": "其他"
-            },
-            {
-                "id": "2026-09-18-industry-4",
-                "title": "Show HN: Nexus-Arc – pay-per-call and job escrow for AI agents on Arc",
-                "source": "Pryx.dev",
-                "date": "2026-09-18",
-                "url": "https://nexus-arc.pryx.dev/",
-                "category": "industry",
-                "summary": "Nexus-Arc提供AI代理的支付和托管服务。",
-                "threatLevel": "medium",
-                "impact": [
-                    "市场趋势",
-                    "技术发展"
-                ],
-                "action": "关注AI支付领域的技术进展",
-                "subcategory": "other",
-                "subcategoryName": "其他"
-            },
-            {
-                "id": "2026-09-18-industry-5",
-                "title": "US Treasury wants banks to be better at filing cyber scam reports after noting nearly $13 billion in",
-                "source": "TechRadar",
-                "date": "2026-09-18",
-                "url": "https://www.techradar.com/pro/security/us-treasury-wants-banks-to-be-better-at-filing-cyber-scam-reports-after-noting-nearly-usd13-billion-in-losses-since-2023",
-                "category": "industry",
-                "summary": "美国财政部要求银行改善网络诈骗报告机制。",
-                "threatLevel": "high",
-                "impact": [
-                    "监管影响",
-                    "市场趋势"
-                ],
-                "action": "关注监管政策变化，调整合规策略。",
-                "subcategory": "stablecoin_payments",
-                "subcategoryName": "稳定币支付"
-            },
-            {
-                "id": "2026-09-18-industry-6",
-                "title": "Firm urges IG to probe Palmpay’s alleged N750m transfer",
-                "source": "The Punch",
-                "date": "2026-09-18",
-                "url": "https://punchng.com/firm-urges-ig-to-probe-palmpays-alleged-n750m-transfer/",
-                "category": "industry",
-                "summary": "呼吁调查Palmpay的转账事件",
-                "threatLevel": "medium",
-                "impact": [
-                    "监管影响",
-                    "市场趋势"
-                ],
-                "action": "关注相关监管动态",
-                "subcategory": "other",
-                "subcategoryName": "其他"
-            },
-            {
-                "id": "2026-09-18-industry-7",
-                "title": "US lawmakers advance bill to lock Trump’s Bitcoin reserve into law",
-                "source": "Cointelegraph",
-                "date": "2026-09-18",
-                "url": "https://cointelegraph.com/news/us-bitcoin-reserve-bill-passes-house-committee",
-                "category": "industry",
-                "summary": "美国立法者推进法案锁定特朗普比特币储备。",
-                "threatLevel": "medium",
-                "impact": [
-                    "监管影响",
-                    "市场趋势"
-                ],
-                "action": "关注相关监管政策变化。",
-                "subcategory": "regulation_licensing",
-                "subcategoryName": "监管牌照"
-            },
-            {
-                "id": "2026-09-18-industry-8",
-                "title": "Two major crypto bills advance in House committees despite Senate setback",
-                "source": "Crypto Briefing",
-                "date": "2026-09-18",
-                "url": "https://cryptobriefing.com/two-major-crypto-bills-advance-in-house-committees-despite-senate-setback/",
-                "category": "industry",
-                "summary": "两项主要加密法案在众议院推进。",
-                "threatLevel": "high",
-                "impact": [
-                    "监管影响",
-                    "市场趋势"
-                ],
-                "action": "关注监管动态以调整策略。",
-                "subcategory": "regulation_licensing",
-                "subcategoryName": "监管牌照"
-            },
-            {
-                "id": "2026-09-18-industry-9",
-                "title": "BlackRock ETF clients sell $110M worth of Ethereum as broader crypto fund outflows accelerate",
-                "source": "Crypto Briefing",
-                "date": "2026-09-18",
-                "url": "https://cryptobriefing.com/blackrock-etf-ethereum-110m-outflows/",
-                "category": "industry",
-                "summary": "BlackRock ETF客户出售以太坊，反映市场流出加速。",
-                "threatLevel": "medium",
-                "impact": [
-                    "市场趋势"
-                ],
-                "action": "关注市场流动性变化对稳定币的影响",
-                "subcategory": "regulation_licensing",
-                "subcategoryName": "监管牌照"
-            },
-            {
-                "id": "2026-09-18-industry-10",
-                "title": "Crypto bill’s defeat in U.S. shows limits of industry’s political machine",
-                "source": "Biztoc.com",
-                "date": "2026-09-18",
-                "url": "https://biztoc.com/x/192382804a06e707",
-                "category": "industry",
-                "summary": "美国加密法案的失败显示了行业的政治局限性。",
-                "threatLevel": "high",
-                "impact": [
-                    "监管影响",
-                    "市场趋势"
-                ],
-                "action": "关注未来的监管动态",
-                "subcategory": "regulation_licensing",
-                "subcategoryName": "监管牌照"
-            },
-            {
-                "id": "2026-09-18-industry-11",
-                "title": "ECB opens merchant applications for controlled 2027 digital euro pilot",
-                "source": "CryptoSlate",
-                "date": "2026-09-18",
-                "url": "https://cryptoslate.com/ecb-opens-merchant-applications-for-controlled-2027-digital-euro-pilot/",
-                "category": "industry",
-                "summary": "欧洲央行启动数字欧元商户申请。",
-                "threatLevel": "high",
-                "impact": [
-                    "监管影响",
-                    "市场趋势"
-                ],
-                "action": "关注数字货币监管动态",
-                "subcategory": "stablecoin_payments",
-                "subcategoryName": "稳定币支付"
-            },
-            {
-                "id": "2026-09-18-industry-12",
-                "title": "CBI mounts probe into US body's funding network",
-                "source": "The Times of India",
-                "date": "2026-09-18",
-                "url": "https://timesofindia.indiatimes.com/india/cbi-mounts-probe-into-us-bodys-funding-network/articleshow/134296981.cms",
-                "category": "industry",
-                "summary": "CBI正在调查美国机构的资金网络，涉及加密监管问题。",
-                "threatLevel": "medium",
-                "impact": [
-                    "监管影响",
-                    "市场趋势"
-                ],
-                "action": "关注监管动态，评估潜在影响。",
-                "subcategory": "funding_mna",
-                "subcategoryName": "融资并购"
-            },
-            {
-                "id": "2026-09-18-industry-13",
-                "title": "Open-weight model developer Arcee AI reaches $1B-plus valuation with undisclosed Series B funding",
-                "source": "SiliconANGLE News",
-                "date": "2026-09-18",
-                "url": "https://siliconangle.com/2026/09/16/open-weight-model-developer-arcee-ai-reaches-1b-plus-valuation-with-undisclosed-series-b-funding/",
-                "category": "industry",
-                "summary": "Arcee AI 获得超过 10 亿美元估值的融资消息。",
-                "threatLevel": "medium",
-                "impact": [
-                    "市场趋势",
-                    "投资机会"
-                ],
-                "action": "",
-                "subcategory": "funding_mna",
-                "subcategoryName": "融资并购"
-            },
-            {
-                "id": "2026-09-18-industry-14",
-                "title": "Fed Rate Hike Raises Costs of Funding Global Commerce",
-                "source": "pymnts.com",
-                "date": "2026-09-18",
-                "url": "https://www.pymnts.com/news/cross-border-payments/global-payments/2026/fed-rate-hike-raises-costs-of-funding-global-commerce/",
-                "category": "industry",
-                "summary": "美联储加息提高全球商业融资成本。",
-                "threatLevel": "high",
-                "impact": [
-                    "市场趋势",
-                    "竞争格局"
-                ],
-                "action": "关注加息对跨境支付的影响",
-                "subcategory": "funding_mna",
-                "subcategoryName": "融资并购"
-            },
-            {
-                "id": "2026-09-18-industry-15",
-                "title": "BizLink's expansion strategy signals a wider shift toward localized, risk-aware global supply chains",
-                "source": "Digitimes",
-                "date": "2026-09-18",
-                "url": "https://www.digitimes.com/news/a20260916PD209/bizlink-expansion-chairman-management-market.html",
-                "category": "industry",
-                "summary": "BizLink的扩展策略反映了全球供应链的变化。",
-                "threatLevel": "medium",
-                "impact": [
-                    "市场趋势"
-                ],
-                "action": "关注供应链风险管理的变化",
-                "subcategory": "custody_mpc_risk",
-                "subcategoryName": "托管与风险"
-            },
-            {
-                "id": "2026-09-18-industry-16",
-                "title": "Inside Cohere’s $20 Billion Sovereignty Bet, With Co-Founder Nick Frosst",
-                "source": "Observer",
-                "date": "2026-09-18",
-                "url": "https://observer.com/2026/09/nick-frosst-on-sovereign-a-i-agi-hype-and-cohere/",
-                "category": "industry",
-                "summary": "Cohere在加密监管方面的投资动态。",
-                "threatLevel": "medium",
-                "impact": [
-                    "监管影响",
-                    "市场趋势"
-                ],
-                "action": "关注加密监管政策变化",
-                "subcategory": "other",
-                "subcategoryName": "其他"
-            },
-            {
-                "id": "2026-09-18-industry-17",
-                "title": "Facilo、シリーズBラウンドで総額64億円の資金調達を実施",
-                "source": "Prtimes.jp",
-                "date": "2026-09-18",
-                "url": "https://prtimes.jp/main/html/rd/p/000000043.000113384.html",
-                "category": "industry",
-                "summary": "Facilo完成64亿日元的融资，影响行业动态。",
-                "threatLevel": "medium",
-                "impact": [
-                    "市场趋势",
-                    "投资机会"
-                ],
-                "action": "关注融资对行业的潜在影响",
-                "subcategory": "other",
-                "subcategoryName": "其他"
-            },
-            {
-                "id": "2026-09-18-industry-18",
-                "title": "Creem secures €5M to build financial infrastructure for AI-native startups",
-                "source": "Biztoc.com",
-                "date": "2026-09-18",
-                "url": "https://biztoc.com/x/7808e6716d537d2a",
-                "category": "industry",
-                "summary": "Creem获得融资以构建金融基础设施。",
-                "threatLevel": "medium",
-                "impact": [
-                    "市场趋势",
-                    "技术发展"
-                ],
-                "action": "关注AI与金融基础设施的结合",
-                "subcategory": "other",
-                "subcategoryName": "其他"
-            },
-            {
-                "id": "2026-09-18-industry-19",
-                "title": "Reducto Opens New York City Office to Expand East Coast Presence",
-                "source": "PRNewswire",
-                "date": "2026-09-18",
-                "url": "https://www.prnewswire.com/news-releases/reducto-opens-new-york-city-office-to-expand-east-coast-presence-302881326.html",
-                "category": "industry",
-                "summary": "Reducto在纽约开设新办公室，扩展东海岸市场。",
-                "threatLevel": "medium",
-                "impact": [
-                    "市场趋势"
-                ],
-                "action": "关注东海岸市场动态，评估影响。",
-                "subcategory": "other",
-                "subcategoryName": "其他"
-            },
-            {
-                "id": "2026-09-18-industry-20",
-                "title": "Savic seeks new backing and a future beyond its founder",
-                "source": "Mcnews.com.au",
-                "date": "2026-09-18",
-                "url": "https://www.mcnews.com.au/savic-motorcycles-buyer-investor-partner/",
-                "category": "industry",
-                "summary": "Savic 寻求新支持以超越创始人。",
-                "threatLevel": "medium",
-                "impact": [
-                    "市场趋势",
-                    "竞争格局"
-                ],
-                "action": "关注 Savic 的发展动态",
-                "subcategory": "other",
-                "subcategoryName": "其他"
-            },
-            {
-                "id": "2026-09-18-industry-21",
-                "title": "Το Ντόμινο της Ασφάλειας: Από την Ευρώπη ως τη Μέση Ανατολή",
-                "source": "Blogspot.com",
-                "date": "2026-09-18",
-                "url": "https://i-epikaira.blogspot.com/2026/09/blog-post_17.html",
-                "category": "industry",
-                "summary": "文章讨论了加密货币监管的动态。",
-                "threatLevel": "medium",
-                "impact": [
-                    "监管影响",
-                    "市场趋势"
-                ],
-                "action": "关注监管政策变化对业务的影响",
-                "subcategory": "other",
-                "subcategoryName": "其他"
-            },
-            {
-                "id": "2026-09-18-industry-22",
-                "title": "Interest rates hold expected but Bank of England facing tough choices",
-                "source": "Biztoc.com",
-                "date": "2026-09-18",
-                "url": "https://biztoc.com/x/2d5728a50c8e4a1a",
-                "category": "industry",
-                "summary": "英国央行面临艰难选择，利率维持不变。",
-                "threatLevel": "medium",
-                "impact": [
-                    "市场趋势",
-                    "监管影响"
-                ],
-                "action": "关注英国央行政策对市场的潜在影响",
-                "subcategory": "other",
-                "subcategoryName": "其他"
-            },
-            {
-                "id": "2026-09-18-industry-23",
-                "title": "Fed hike, high crude could push RBI towards tighter policy: Experts",
-                "source": "BusinessLine",
-                "date": "2026-09-18",
-                "url": "https://www.thehindubusinessline.com/money-and-banking/fed-hike-high-crude-could-push-rbi-towards-tighter-policy-experts/article71475304.ece",
-                "category": "industry",
-                "summary": "美联储加息和原油高价可能影响印度央行政策。",
-                "threatLevel": "medium",
-                "impact": [
-                    "监管影响",
-                    "市场趋势"
-                ],
-                "action": "关注印度央行政策变化对市场的潜在影响",
-                "subcategory": "other",
-                "subcategoryName": "其他"
-            },
-            {
-                "id": "2026-09-18-industry-24",
-                "title": "Ex-BOI boss urges firms to anchor growth on integrity",
-                "source": "The Punch",
-                "date": "2026-09-18",
-                "url": "https://punchng.com/ex-boi-boss-urges-firms-to-anchor-growth-on-integrity/",
-                "category": "industry",
-                "summary": "前BOI负责人呼吁企业以诚信为基础发展。",
-                "threatLevel": "medium",
-                "impact": [
-                    "市场趋势",
-                    "竞争格局"
-                ],
-                "action": "关注企业诚信对行业的影响",
-                "subcategory": "other",
-                "subcategoryName": "其他"
-            },
-            {
-                "id": "2026-09-18-industry-25",
-                "title": "From data residency to digital control: Why the Middle East’s cloud future depends on the ecosystem",
-                "source": "Redhat.com",
-                "date": "2026-09-18",
-                "url": "https://www.redhat.com/en/blog/data-residency-digital-control-why-middle-east-cloud-future-depends-on-ecosystem",
-                "category": "industry",
-                "summary": "中东云计算未来依赖生态系统发展。",
-                "threatLevel": "medium",
-                "impact": [
-                    "市场趋势",
-                    "技术发展"
-                ],
-                "action": "关注中东云计算政策变化。",
-                "subcategory": "other",
-                "subcategoryName": "其他"
-            },
-            {
-                "id": "2026-09-18-industry-26",
-                "title": "Four Ways the Market is Financing Stablecoin Payouts",
-                "source": "Fireblocks Blog",
-                "date": "2026-09-18",
-                "url": "https://www.fireblocks.com/blog/four-ways-market-financing-stablecoin-payouts",
-                "category": "industry",
-                "summary": "市场融资稳定币支付的方式分析。",
-                "threatLevel": "high",
-                "impact": [
-                    "市场趋势",
-                    "技术发展"
-                ],
-                "action": "关注稳定币支付的融资模式变化",
-                "subcategory": "stablecoin_payments",
-                "subcategoryName": "稳定币支付"
-            },
-            {
-                "id": "2026-09-18-industry-27",
-                "title": "US sanctions Iranian crypto exchange BitBank over alleged bitcoin transfers to IRGC",
-                "source": "The Block",
-                "date": "2026-09-18",
-                "url": "https://www.theblock.co/news/regulation/2026-09-17-us-sanctions-iranian-crypto-exchange-bitbank-alleged-bitcoin-transfers-to-irgc-415462",
-                "category": "industry",
-                "summary": "美国制裁伊朗加密货币交易所BitBank。",
-                "threatLevel": "high",
-                "impact": [
-                    "监管影响",
-                    "市场趋势"
-                ],
-                "action": "关注相关监管政策变化。",
-                "subcategory": "stablecoin_payments",
-                "subcategoryName": "稳定币支付",
-                "tickers": [
-                    "BitBank",
-                    "Hormuz Safe"
-                ]
-            },
-            {
-                "id": "2026-09-18-industry-28",
-                "title": "As RWA trading surges on Hyperliquid, Dragonfly’s Qureshi makes the case for a multichain future",
-                "source": "The Block",
-                "date": "2026-09-18",
-                "url": "https://www.theblock.co/news/ecosystems/2026-09-17-as-rwa-trading-surges-hyperliquid-dragonflys-qureshi-makes-case-multichain-future-415406",
-                "category": "industry",
-                "summary": "加密市场向真实资产交易转型。",
-                "threatLevel": "medium",
-                "impact": [
-                    "市场趋势",
-                    "技术发展"
-                ],
-                "action": "关注真实资产的交易动态，适时调整策略。",
-                "subcategory": "regulation_licensing",
-                "subcategoryName": "监管牌照"
-            },
-            {
-                "id": "2026-09-18-industry-29",
-                "title": "Regulators keep moving on crypto: CFTC follows SEC with developer-friendly no-action stance",
-                "source": "The Block",
-                "date": "2026-09-18",
-                "url": "https://www.theblock.co/news/regulation/2026-09-17-regulators-keep-moving-crypto-cftc-follows-sec-developer-friendly-no-action-stance-415425",
-                "category": "industry",
-                "summary": "CFTC对加密开发者的监管放松将影响行业发展。",
-                "threatLevel": "high",
-                "impact": [
-                    "监管影响",
-                    "市场趋势"
-                ],
-                "action": "关注监管政策变化对业务的影响。",
-                "subcategory": "regulation_licensing",
-                "subcategoryName": "监管牌照"
-            },
-            {
-                "id": "2026-09-18-industry-30",
-                "title": "‘There’s not enough blockspace’: Avalanche Treasury CEO says AI agents could crunch L1 blockchain ca",
-                "source": "The Block",
-                "date": "2026-09-18",
-                "url": "https://www.theblock.co/news/ecosystems/2026-09-17-not-enough-block-space-avalanche-treasury-ceo-says-ai-agents-crunch-blockchain-capacity-415397",
-                "category": "industry",
-                "summary": "Avalanche Treasury CEO 讨论区块链基础设施需求变化。",
-                "threatLevel": "medium",
-                "impact": [
-                    "市场趋势",
-                    "技术发展"
-                ],
-                "action": "关注区块链基础设施的技术进展。",
-                "subcategory": "stablecoin_payments",
-                "subcategoryName": "稳定币支付"
-            },
-            {
-                "id": "2026-09-18-industry-31",
-                "title": "World launches ‘World Money’ super app with stablecoins, Stripe integration and boosted rewards",
-                "source": "The Block",
-                "date": "2026-09-18",
-                "url": "https://www.theblock.co/news/business/2026-09-17-world-launches-world-money-super-app-stablecoins-stripe-integration-boosted-rewards-415394",
-                "category": "industry",
-                "summary": "World推出了集成稳定币的超级应用程序。",
-                "threatLevel": "high",
-                "impact": [
-                    "市场趋势",
-                    "技术发展"
-                ],
-                "action": "关注稳定币应用的发展动态",
-                "subcategory": "stablecoin_payments",
-                "subcategoryName": "稳定币支付",
-                "tickers": [
-                    "Stripe"
-                ]
-            },
-            {
-                "id": "2026-09-18-industry-32",
-                "title": "It’s here — SEC releases long-awaited innovation exemption to ‘bring America’s capital markets into ",
-                "source": "The Block",
-                "date": "2026-09-18",
-                "url": "https://www.theblock.co/news/regulation/2026-09-17-sec-releases-innovation-exemption-415324",
-                "category": "industry",
-                "summary": "SEC发布创新豁免以推动加密监管进程。",
-                "threatLevel": "high",
-                "impact": [
-                    "监管影响",
-                    "市场趋势"
-                ],
-                "action": "关注监管动态以调整业务策略。",
-                "subcategory": "regulation_licensing",
-                "subcategoryName": "监管牌照"
-            },
-            {
-                "id": "2026-09-18-industry-33",
-                "title": "Crypto.com registers with SEC for single-stock futures, plans US stock perps",
-                "source": "The Block",
-                "date": "2026-09-18",
-                "url": "https://www.theblock.co/news/business/2026-09-17-crypto-com-registers-with-sec-for-single-stock-futures-plans-us-stock-perps-415355",
-                "category": "industry",
-                "summary": "Crypto.com 正在与 SEC 合作推出新产品。",
-                "threatLevel": "medium",
-                "impact": [
-                    "监管影响",
-                    "市场趋势"
-                ],
-                "action": "关注监管动态，评估市场影响。",
-                "subcategory": "regulation_licensing",
-                "subcategoryName": "监管牌照",
-                "tickers": [
-                    "Crypto.com"
-                ]
-            },
-            {
-                "id": "2026-09-18-industry-34",
-                "title": "CFTC Opens Door for Crypto Apps to Offer Regulated Derivatives Access",
-                "source": "Decrypt",
-                "date": "2026-09-18",
-                "url": "https://decrypt.co/378560/cftc-crypto-apps-regulated-derivatives-access",
-                "category": "industry",
-                "summary": "CFTC允许加密应用接入受监管衍生品市场。",
-                "threatLevel": "high",
-                "impact": [
-                    "监管影响",
-                    "市场趋势"
-                ],
-                "action": "关注监管政策变化对业务的影响。",
-                "subcategory": "regulation_licensing",
-                "subcategoryName": "监管牌照"
-            },
-            {
-                "id": "2026-09-18-industry-35",
-                "title": "Ethereum Founder Vitalik Buterin Says AI Won’t Doom Crypto Security",
-                "source": "Decrypt",
-                "date": "2026-09-18",
-                "url": "https://decrypt.co/378544/ethereum-vitalik-buterin-ai-crypto-security",
-                "category": "industry",
-                "summary": "以太坊创始人表示AI可增强加密安全性。",
-                "threatLevel": "medium",
-                "impact": [
-                    "技术发展"
-                ],
-                "action": "关注AI在加密安全中的应用",
-                "subcategory": "regulation_licensing",
-                "subcategoryName": "监管牌照"
-            },
-            {
-                "id": "2026-09-18-industry-36",
-                "title": "Financial Data Giant S&#038;P Global Moves Deeper Into Crypto With OpenZeppelin Deal",
-                "source": "Decrypt",
-                "date": "2026-09-18",
-                "url": "https://decrypt.co/378505/sp-global-acquire-crypto-openzeppelin",
-                "category": "industry",
-                "summary": "S&P Global 加强对稳定币技术的关注",
-                "threatLevel": "high",
-                "impact": [
-                    "技术发展",
-                    "市场趋势"
-                ],
-                "action": "关注稳定币技术风险的动态",
-                "subcategory": "regulation_licensing",
-                "subcategoryName": "监管牌照",
-                "tickers": [
-                    "S&P Global",
-                    "OpenZeppelin"
-                ]
-            },
-            {
-                "id": "2026-09-18-industry-37",
-                "title": "FCA Targets Three More London Sites Over Unregistered P2P Crypto Trading",
-                "source": "Decrypt",
-                "date": "2026-09-18",
-                "url": "https://decrypt.co/378495/fca-targets-three-more-london-sites-over-unregistered-p2p-crypto-trading",
-                "category": "industry",
-                "summary": "FCA加大对无注册P2P加密交易的监管力度。",
-                "threatLevel": "high",
-                "impact": [
-                    "监管影响",
-                    "竞争格局"
-                ],
-                "action": "关注监管动态，调整合规策略。",
-                "subcategory": "regulation_licensing",
-                "subcategoryName": "监管牌照"
-            },
-            {
-                "id": "2026-09-18-industry-38",
-                "title": "SEC Clears a Path for Tokenized Stocks After Clarity Act Stumbles",
-                "source": "Decrypt",
-                "date": "2026-09-18",
-                "url": "https://decrypt.co/378492/sec-innovation-exemption-tokenized-stocks-clarity-act",
-                "category": "industry",
-                "summary": "SEC为代币化股票铺平道路。",
-                "threatLevel": "high",
-                "impact": [
-                    "监管影响",
-                    "市场趋势"
-                ],
-                "action": "关注代币化股票的监管动态。",
-                "subcategory": "other",
-                "subcategoryName": "其他"
-            },
-            {
-                "id": "2026-09-18-industry-39",
-                "title": "Revolut Hackers Demand $3M Monero Ransom, Threaten to Sell Customer Data: Report",
-                "source": "Decrypt",
-                "date": "2026-09-18",
-                "url": "https://decrypt.co/378472/revolut-hackers-demand-3m-monero-ransom-threaten-to-sell-customer-data-report",
-                "category": "industry",
-                "summary": "Revolut遭遇黑客攻击，客户数据面临威胁。",
-                "threatLevel": "high",
-                "impact": [
-                    "市场趋势",
-                    "竞争格局"
-                ],
-                "action": "关注加密安全事件对市场的影响",
-                "subcategory": "regulation_licensing",
-                "subcategoryName": "监管牌照",
-                "tickers": [
-                    "Revolut"
-                ]
-            },
-            {
-                "id": "2026-09-18-industry-40",
-                "title": "Morning Minute: Crypto Rebounds After The Fed’s First Hike Since 2023",
-                "source": "Decrypt",
-                "date": "2026-09-18",
-                "url": "https://decrypt.co/378462/morning-minute-crypto-rebounds-after-the-feds-first-hike-since-2023",
-                "category": "industry",
-                "summary": "加密货币市场在美联储加息后反弹。",
-                "threatLevel": "medium",
-                "impact": [
-                    "市场趋势"
-                ],
-                "action": "关注加息对市场的长期影响。",
-                "subcategory": "regulation_licensing",
-                "subcategoryName": "监管牌照"
-            },
-            {
-                "id": "2026-09-18-industry-41",
-                "title": "MoneyGram taps stablecoin ally - Payments Dive",
-                "source": "Google News (stablecoin payment)",
-                "date": "2026-09-18",
-                "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5KQTlNenRxd0Q5SHVueFVzS19RU3lxMU5rSExuOXNEbGpoNm1FXzE1S1gzOHpuQ19KV2RyVjNPb3hMcFNacTJvOUlEQTlJc0NOYkFvWVFLc1ZsQVlCOFQyc2RXMzhubHdPTW4weFBZRUdGZFN1Y3NQZG1odXU?oc=5",
-                "category": "industry",
-                "summary": "MoneyGram与稳定币合作，推动支付业务发展。",
-                "threatLevel": "high",
-                "impact": [
-                    "市场趋势",
-                    "技术发展",
-                    "竞争格局"
-                ],
-                "action": "关注稳定币支付市场动态，调整策略。",
-                "subcategory": "stablecoin_payments",
-                "subcategoryName": "稳定币支付",
-                "tickers": [
-                    "MoneyGram"
-                ]
-            },
-            {
-                "id": "2026-09-18-industry-42",
-                "title": "dtcpay closes $25M Series A as SBI Group joins stablecoin payments push - Dealroom",
-                "source": "Google News (stablecoin payment)",
-                "date": "2026-09-18",
-                "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQWwzNEk4V0cxa1ZHMlJUeWl1UU9VOXNxbmdieU9RZy1hdmJXQXd3RDNNellkdTFjMXRMUmw1czZsdUtfa3dnRURTbUJzQU5iZHVGUWNZcFJxMHVLbkYyVDAza21kbmN5WDNyRGROT0ppdGJ4cmVjVkgxRDJTLWdoYnE5V1lnVHlvWkhuaGRIYlNhZlZySmVwZWNxSmhRMlN2V09ETTJtRQ?oc=5",
-                "category": "industry",
-                "summary": "dtcpay完成2500万美元A轮融资，SBI集团加入稳定币支付领域。",
-                "threatLevel": "high",
-                "impact": [
-                    "市场趋势",
-                    "投资机会"
-                ],
-                "action": "关注稳定币支付市场动态",
-                "subcategory": "funding_mna",
-                "subcategoryName": "融资并购",
-                "tickers": [
-                    "dtcpay",
-                    "SBI Group"
-                ]
-            },
-            {
-                "id": "2026-09-18-industry-43",
-                "title": "What Hyundai learned from its stablecoin test drive - americanbanker.com",
-                "source": "Google News (stablecoin payment)",
-                "date": "2026-09-18",
-                "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTGVqSnhRWTBCWmVCMmxaNnU0dUxvVGs4RmFwMTdTSG02SFFrRnk2OEZDd2k5a0pybjVBX3dyQ0cxUG9rMVFZREFOdTBueU5jSHlTVzhqUDA3T0N1ZUlqaGxYWGU4NHlwMVRSc2VPU1VRZ0xEZjRsbVQzRkpLOEExN1IzLVJ5NGpyRnlQZFllMW1RbzREZnpNU1FQelA?oc=5",
-                "category": "industry",
-                "summary": "现代汽车对稳定币的测试经验分享。",
-                "threatLevel": "medium",
-                "impact": [
-                    "市场趋势",
-                    "技术发展"
-                ],
-                "action": "关注稳定币市场的动态与技术进展。",
-                "subcategory": "stablecoin_payments",
-                "subcategoryName": "稳定币支付",
-                "tickers": [
-                    "Hyundai"
-                ]
-            },
-            {
-                "id": "2026-09-18-industry-44",
-                "title": "Payment Giant Visa Is Doubling Down on Stablecoins. Here's What Crypto Investors Need to Know. - The",
-                "source": "Google News (stablecoin payment)",
-                "date": "2026-09-18",
-                "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMmF2TWR3MXBlSVE3QkNQRGRrMEwxNE5OSDZEdXdtbnc2bm1ybkxuMW5lYVlrSXRRNGk0cXF0Ykk2azlyMGxxdVNZeW5paFlUa3JiakttWTJ3VHhQVmNHWWtYSnh6bkVhZk5ZZlVEWDNxRVJqbDJZb0gwckNJcEROREd4NjloSUt4Yk5ZWTRaX0ljMDBkVkdRYg?oc=5",
-                "category": "industry",
-                "summary": "Visa 加大对稳定币的投入，影响支付行业发展。",
-                "threatLevel": "high",
-                "impact": [
-                    "市场趋势",
-                    "竞争格局"
-                ],
-                "action": "关注稳定币市场动态，调整业务策略。",
-                "subcategory": "regulation_licensing",
-                "subcategoryName": "监管牌照",
-                "tickers": [
-                    "Visa"
-                ]
-            },
-            {
-                "id": "2026-09-18-industry-45",
-                "title": "Hanwha Financial Units Forge Stablecoin Payment, Digital Finance Partnerships with Abu Dhabi - finan",
-                "source": "Google News (stablecoin payment)",
-                "date": "2026-09-18",
-                "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WS1duSU9HUVZrRFNKLUNWc3BnYnhpUlh5dVRERUd5OWtwVnpCX0VrYl9uTFRodTBzTjRrdUEyMC1sSF9ER1BGVC14NGtaaDlERDRxUEttWjR6WldGTFh1N3k3bnBiMVdsakJ6Qmc0OF9KQlYyanc?oc=5",
-                "category": "industry",
-                "summary": "汉华金融单位与阿布扎比合作稳定币支付业务。",
-                "threatLevel": "high",
-                "impact": [
-                    "市场趋势",
-                    "技术发展"
-                ],
-                "action": "关注稳定币支付市场动态",
-                "subcategory": "stablecoin_payments",
-                "subcategoryName": "稳定币支付"
-            },
-            {
-                "id": "2026-09-18-industry-46",
-                "title": "Hanwha Financial Partners With Abu Dhabi on Digital Finance, Stablecoin Payments - bloomingbit",
-                "source": "Google News (stablecoin payment)",
-                "date": "2026-09-18",
-                "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9rMlFGSFRCdmU3eHVEc1dVRVJNUXJlYlVwQ0NIRER2WW1ULXpYVWcyRFBmSzA2ajV1OFhYVVpjd2lHTzlXakgtb1Y2S1liOS1JaVM3NA?oc=5",
-                "category": "industry",
-                "summary": "Hanwha金融与阿布扎比合作推进数字金融和稳定币支付。",
-                "threatLevel": "high",
-                "impact": [
-                    "市场趋势",
-                    "技术发展"
-                ],
-                "action": "关注稳定币支付的市场动态",
-                "subcategory": "stablecoin_payments",
-                "subcategoryName": "稳定币支付",
-                "tickers": [
-                    "Hanwha Financial"
-                ]
-            },
-            {
-                "id": "2026-09-18-industry-47",
-                "title": "3 Stocks Exposed To Stablecoin Rules And Cross Border Payment Growth - webull.com",
-                "source": "Google News (cross-border stablecoin)",
-                "date": "2026-09-18",
-                "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE04SHN6d2lwTkcxdmVUTWtpUzZWTk0zRjhvcmNPYkkwd2RVUENWNnpDeWRsSnY2a1lfWng2WEM0eU1XSW51TkgwaUZxWkdnVkYycG1XdHZFVVM?oc=5",
-                "category": "industry",
-                "summary": "稳定币规则和跨境支付增长的股票分析",
-                "threatLevel": "high",
-                "impact": [
-                    "市场趋势",
-                    "监管影响"
-                ],
-                "action": "关注稳定币监管动态",
-                "subcategory": "stablecoin_payments",
-                "subcategoryName": "稳定币支付"
-            },
-            {
-                "id": "2026-09-18-industry-48",
-                "title": "South Korean Firms' Stablecoin Cross-Border Payments Hit ₩860 Billion as Regulation Stalls - finance",
-                "source": "Google News (cross-border stablecoin)",
-                "date": "2026-09-18",
-                "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPNHh2dWg2RVI5QW5UdFFleTA4QnF1WkJMeHJLYi1oRUJwV21qRGpFLWIzclRsZDNpNFBRblVqUkJUczBQaXRTMHk1N0FBdjM4MnNEbDJwbEJiS0FldF84ZlhFTnNmZ3Z1RkxKMWZuYnFHY3cwdUE?oc=5",
-                "category": "industry",
-                "summary": "韩国企业稳定币跨境支付达8600亿韩元",
-                "threatLevel": "high",
-                "impact": [
-                    "市场趋势",
-                    "监管影响"
-                ],
-                "action": "关注韩国稳定币监管动态",
-                "subcategory": "stablecoin_payments",
-                "subcategoryName": "稳定币支付"
-            },
-            {
-                "id": "2026-09-18-industry-49",
-                "title": "Victory Fintech Wins Hong Kong Crypto License - CoinMarketCap",
-                "source": "Google News (stablecoin license)",
-                "date": "2026-09-18",
-                "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdm9vNEk4OGQ1bzVENlhLanNpeW5pNEtnUUxYSDB6U2xmY3kzLU9Ga2xnWkNNX1hxRTRJdFNjSEpLdzlaV3BDejlFV0pycXJGNWFSdE9lcjJQVllPNHBPSXZ1SDZlRUNGUzJqVlludkNpRG52YU92ZlVKSGZvaTdZV2VFc2lPZUd5amxNS25vUXY?oc=5",
-                "category": "industry",
-                "summary": "Victory Fintech获得香港加密牌照。",
-                "threatLevel": "high",
-                "impact": [
-                    "监管影响",
-                    "市场趋势"
-                ],
-                "action": "关注香港加密监管政策变化。",
-                "subcategory": "regulation_licensing",
-                "subcategoryName": "监管牌照"
-            },
-            {
-                "id": "2026-09-18-industry-50",
-                "title": "Stablecoin Regulation Stalls as South Korea Payments Hit ₩860B - OneSafe.io",
-                "source": "Google News (stablecoin license)",
-                "date": "2026-09-18",
-                "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5mWHdKSGhXWm5sSHZhZ2ZndDZESkE2S1R3YzRDQTh6VHNiWmpwM21XY3NxYjg4WXlQbDZ4R1hJYUQ2Q3dmSGI1S19EU2xYUWJzRGYyQUlDOVFFakhsZ1hPakhIUFZlSnQ4WjlmSWJB?oc=5",
-                "category": "industry",
-                "summary": "韩国稳定币支付额达860亿韩元，监管进展滞缓。",
-                "threatLevel": "high",
-                "impact": [
-                    "监管影响",
-                    "市场趋势"
-                ],
-                "action": "关注韩国稳定币监管动态",
-                "subcategory": "stablecoin_payments",
-                "subcategoryName": "稳定币支付"
-            },
-            {
-                "id": "2026-09-18-industry-51",
-                "title": "How Crypto Custody Will Impact Deutsche Bank Stock Investors - simplywall.st",
-                "source": "Google News (crypto custody institution)",
-                "date": "2026-09-18",
-                "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPWHlhRzJhN1Z6STFuZWZoMVdSTjZ5SnFMZjBMcDlqS3NWS1daVlFnYlhqMnhnS3R0R0pDbEh5VkM0blpub1V3TG12UE9RS1dJTWdXQWVEVFUxVlFqSllHejBWTUwtamxYdER3NjB0SjZGVEp1eWV4VF9hcUJpWldrQzRrc0Z6MmlYa3RhN0RwYlF5RzdHZFhCTEFSNXJQZlEza3BKWm5lWEw2cnZLa3FOTHdkMDlaZUdXNVBDUEhnNHhSaXYtQ21LajFrVVJVWm0tN18yVl9YcERUX0ZJTFl6MTVHWdIB6AFBVV95cUxQbVM2UE1PenFRbjc4bE5vb3dTdEdaaGFzWFBMaFJsYUtTWXdPNkpCSmtJbGs1bXFDT1ZKN3pWR3Fndk9scFc0ZHhzVnVLMzczQU5sd2NwWFZPV0pzaWo2M2dPaUVna2M0VWI4eERUay12c3p1cWUxd2taVzVXN1VPVnB1Y1dlaWFiZTZJSm03RjY2eW9yalBtX25GVlprWWU3Qk1IVUNEVE5Dc0toMF9nWEZOakE3azFLVVlMczlyWjQyeWVKT0xxLV85RWRRY1hvc0RtNy1YUHhBaFZSa051a0xXUnJ0bVN6?oc=5",
-                "category": "industry",
-                "summary": "加密托管对德意志银行股东的影响分析。",
-                "threatLevel": "high",
-                "impact": [
-                    "市场趋势",
-                    "竞争格局"
-                ],
-                "action": "关注加密托管市场动态",
-                "subcategory": "regulation_licensing",
-                "subcategoryName": "监管牌照",
-                "tickers": [
-                    "Deutsche Bank"
-                ]
-            },
-            {
-                "id": "2026-09-18-industry-52",
-                "title": "Wavebridge Expands Korean Institutional Access to Onchain Stablecoin Settlement Infrastructure with ",
-                "source": "Google News (stablecoin settlement)",
-                "date": "2026-09-18",
-                "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQN21GOUE3YWRKWkxxZzZqTlhhUkRLRWJKYUo5M05JbVJrZnZqUnhNaExHQWxVd2JpOE5UTzhuaEM1WkVxcWlGMnRxemt2RkY1ZDNSYkdkQ0VoazZrbE1tM1BjUndJZlJwQ3JqTE1Ncjk0V3pGck81ZS1zSW11VERkRWlndkNfX2YwMlBFSVJQNjJwem8zTFBEWmI3Y3Ffbzh2aFMxR1Zna3JHZlg0OVlTZXdZbXpYRVh0a2ZmLTJjVTNJZFZxTjVFNkdDbXBnN3pGVmFoaTlwZ3J0YWhnVzZBNW43c2xvaXlxeV9HXy1XcVV2NGtURlJkaXUtUzJfRndWZU92VjBfNFRBU1FPd1E?oc=5",
-                "category": "industry",
-                "summary": "Wavebridge推出稳定币结算基础设施，扩大韩国市场接入。",
-                "threatLevel": "high",
-                "impact": [
-                    "市场趋势",
-                    "技术发展"
-                ],
-                "action": "关注稳定币结算技术的进展。",
-                "subcategory": "stablecoin_payments",
-                "subcategoryName": "稳定币支付"
-            },
-            {
-                "id": "2026-09-18-industry-53",
-                "title": "Stablecoin Settlement Rails Are Expanding to the Countries That Need Them Most - forkast.news",
-                "source": "Google News (stablecoin settlement)",
-                "date": "2026-09-18",
-                "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOV2FVZkdyam1BQ0dZYWE3RC1DbVRSZkpXc2U2NnMxX2U3Zk4tZ2dTQm5Jc3VSamVwYXhjNG9UWEJrRFJ5cUxXS3NjTk8ycVBueVZyR1RpejFZZlp2VV9qanJsX2hjY0hST1VsXzdSaEFjWEJqcDZNcHZ2WjZ6bXV2bGxoTEhQZ2ppaXRmbVZxSlQ5VFFXcWdoOFJDSFZEYkFSN0E?oc=5",
-                "category": "industry",
-                "summary": "稳定币结算在需求高的国家扩展。",
-                "threatLevel": "high",
-                "impact": [
-                    "市场趋势",
-                    "技术发展",
-                    "竞争格局"
-                ],
-                "action": "关注稳定币市场的监管动态。",
-                "subcategory": "stablecoin_payments",
-                "subcategoryName": "稳定币支付"
-            },
-            {
-                "id": "2026-09-18-industry-54",
-                "title": "SBI and Kyobo Test Japan-Korea Stablecoin Settlement Model - finance.yahoo.com",
-                "source": "Google News (stablecoin settlement)",
-                "date": "2026-09-18",
-                "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNDFIVWZYNVpDa1l4LUtKaXpwX1Y4TWZXOXdCUW9qTWJtOWdoUDBkbl9QMnByM0phSTdBdGlORFlma09MUjV0dGlmcjM5dXYySTlULUtGLU0wS2lROTNyRlVmLWxjWVhNNFJFRXdLVzhOcHc1alRnUkJWV2puTXA3dmd1M1BOaU10bWk4YURzSnlhS2dqX1E?oc=5",
-                "category": "industry",
-                "summary": "SBI与Kyobo测试日韩稳定币结算模型。",
-                "threatLevel": "high",
-                "impact": [
-                    "市场趋势",
-                    "技术发展",
-                    "竞争格局"
-                ],
-                "action": "关注稳定币结算技术的进展。",
-                "subcategory": "stablecoin_payments",
-                "subcategoryName": "稳定币支付",
-                "tickers": [
-                    "SBI",
-                    "Kyobo"
-                ]
-            }
-        ],
-        "stats": {
-            "totalThreats": 2,
-            "highThreats": 1,
-            "mediumThreats": 1,
-            "lowThreats": 0,
-            "competitorUpdates": 2,
-            "customerUpdates": 0,
-            "industryUpdates": 55
-        },
-        "dailySummary": {
-            "competitorThreat": "今日最大的竞争威胁来自Circle，其推出的专为稳定币设计的新区块链Arc，可能会对市场格局产生深远影响。与此同时，dtcpay获得了SBI Group的2500万美元投资，显示出其扩展业务的决心和潜力。面对这些动态，建议加强技术创新和用户体验，以提升竞争力。同时，关注行业合作机会，寻求与金融机构或技术平台的战略联盟，以增强市场地位。",
-            "industryTrend": "今日行业热点集中在数字金融合作与稳定币实用性提升上。Dunamu与哈萨克斯坦的合作标志着全球范围内对数字金融的重视，而Circle推出Arc主网则旨在增强USDC的应用场景。同时，美国财政部对网络诈骗的关注可能推动金融机构在合规和安全性方面的投资。BlackRock ETF客户的大规模以太坊抛售显示市场流动性紧张，可能影响投资者对稳定币的需求。整体来看，稳定币托管和支付基础设施行业需关注合规性提升与市场流动性变化，以适应不断演变的金融环境。"
-        },
-        "highlights": {
-            "competitors": [
-                {
-                    "id": "2026-09-18-competitor-0",
-                    "title": "Stablecoin payments firm dtcpay closes $25 million Series A with SBI Group investment",
-                    "source": "The Block",
-                    "date": "2026-09-18",
-                    "url": "https://www.theblock.co/news/business/2026-09-18-dtcpay-series-a-sbi-group-415483",
-                    "category": "competitor",
-                    "summary": "dtcpay获得2500万美元融资以扩展业务。",
-                    "threatLevel": "medium",
-                    "impact": [
-                        "产品竞争",
-                        "市场定价"
-                    ],
-                    "action": "关注dtcpay的产品动态和市场策略。",
-                    "tickers": [
-                        "dtcpay",
-                        "SBI Group"
-                    ]
-                },
-                {
-                    "id": "2026-09-18-competitor-1",
-                    "title": "What Is Arc? The Stablecoin Blockchain From USDC Issuer Circle",
-                    "source": "Decrypt",
-                    "date": "2026-09-18",
-                    "url": "https://decrypt.co/resources/what-is-arc-the-stablecoin-blockchain-from-usdc-issuer-circle",
-                    "category": "competitor",
-                    "summary": "Circle推出专为稳定币设计的新区块链Arc。",
-                    "threatLevel": "high",
-                    "impact": [
-                        "产品竞争",
-                        "市场定价",
-                        "技术差距"
-                    ],
-                    "action": "关注Arc的技术进展，评估竞争策略。",
-                    "tickers": [
-                        "Circle"
-                    ]
-                }
-            ],
-            "clients": [],
-            "industry": [
-                {
-                    "id": "2026-09-18-industry-0",
-                    "title": "Can you put moss balls in an axolotl tank?",
-                    "source": "Lifesciencesworld.com",
-                    "date": "2026-09-18",
-                    "url": "https://www.lifesciencesworld.com/can-you-put-moss-balls-in-an-axolotl-tank/",
-                    "category": "industry",
-                    "summary": "",
-                    "threatLevel": "neutral",
-                    "impact": [],
-                    "action": "",
-                    "subcategory": "other",
-                    "subcategoryName": "其他"
-                },
-                {
-                    "id": "2026-09-18-industry-1",
-                    "title": "Dunamu partners with Kazakhstan’s Alatau City on digital finance push worth $6B",
-                    "source": "Crypto Briefing",
-                    "date": "2026-09-18",
-                    "url": "https://cryptobriefing.com/dunamu-kazakhstan-alatau-city-digital-finance-mou/",
-                    "category": "industry",
-                    "summary": "Dunamu与哈萨克斯坦合作推动数字金融发展。",
-                    "threatLevel": "medium",
-                    "impact": [
-                        "市场趋势",
-                        "技术发展"
-                    ],
-                    "action": "关注哈萨克斯坦市场动态",
-                    "subcategory": "other",
-                    "subcategoryName": "其他"
-                },
-                {
-                    "id": "2026-09-18-industry-2",
-                    "title": "Circle opens Arc mainnet as it seeks an edge for USDC utility",
-                    "source": "CryptoSlate",
-                    "date": "2026-09-18",
-                    "url": "https://cryptoslate.com/circle-opens-arc-mainnet-as-it-seeks-an-edge-for-usdc-utility/",
-                    "category": "industry",
-                    "summary": "Circle推出Arc主网以增强USDC的实用性。",
-                    "threatLevel": "high",
-                    "impact": [
-                        "市场趋势",
-                        "技术发展"
-                    ],
-                    "action": "关注USDC在市场中的应用动态。",
-                    "subcategory": "stablecoin_payments",
-                    "subcategoryName": "稳定币支付",
-                    "tickers": [
-                        "Circle"
-                    ]
                 }
             ]
         }
