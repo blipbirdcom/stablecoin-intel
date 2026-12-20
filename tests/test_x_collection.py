@@ -17,13 +17,34 @@ class ReadTests(unittest.TestCase):
         reader = TwitterAPIioCollector(daily_budget=0.0007)
         self.assertEqual(len(reader.search_tweets("usdc", max_results=1)), 1)
         self.assertEqual(len(reader.get_user_tweets("issuer")), 1)
-        self.assertAlmostEqual(reader.estimated_cost, 0.00075)
+        self.assertAlmostEqual(reader.estimated_cost, 0.00080)
         self.assertEqual(reader.search_tweets("usdt"), [])
         self.assertEqual(get.call_count, 2)
         for call in get.call_args_list:
             self.assertTrue(call.args[0].startswith("https://api.blipbird.com/twitter/"))
             self.assertEqual(call.kwargs["headers"]["X-API-Key"], "new")
             self.assertFalse(call.kwargs["allow_redirects"])
+
+    def test_empty_pages_spend_budget_without_adding_tweets(self, get):
+        response = Mock(status_code=200)
+        response.json.return_value = {"tweets": []}
+        get.return_value = response
+        reader = TwitterAPIioCollector(daily_budget=0.00050)
+        reader.search_tweets("usdc")
+        reader.get_user_tweets("issuer")
+        self.assertEqual(reader.tweet_count, 0)
+        self.assertAlmostEqual(reader.estimated_cost, 0.00050)
+        reader.search_tweets("dai")
+        self.assertEqual(get.call_count, 2)
+
+    def test_failed_requests_do_not_trigger_the_minimum(self, get):
+        response = Mock(status_code=200)
+        response.json.return_value = {"status": "error", "tweets": []}
+        get.side_effect = [response, Mock(status_code=429)]
+        reader = TwitterAPIioCollector()
+        reader.search_tweets("usdc")
+        reader.get_user_tweets("issuer")
+        self.assertEqual(reader.estimated_cost, 0)
 
     def test_zero_budget_prevents_requests(self, get):
         reader = TwitterAPIioCollector(daily_budget=0)

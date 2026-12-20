@@ -35,6 +35,8 @@ class TwitterAPIioCollector:
         self.base_url = "https://api.blipbird.com/twitter" if new_key else self.BASE_URL
         self.search_rate = 0.00030 if new_key else self.COST_PER_TWEET
         self.search_count = 0
+        self._page_minimum_adjustment = 0.0
+        self._blipbird = bool(new_key)
         if not self.api_key:
             raise ValueError("请配置 BLIPBIRD_API_KEY 或传入原服务 api_key")
 
@@ -85,7 +87,17 @@ class TwitterAPIioCollector:
     @property
     def estimated_cost(self) -> float:
         timeline_count = self.tweet_count - self.search_count
-        return self.search_count * self.search_rate + timeline_count * self.COST_PER_TWEET
+        return round(self.search_count * self.search_rate + timeline_count * self.COST_PER_TWEET
+                     + self._page_minimum_adjustment, 6)
+
+    def _record_page(self, count: int, *, search: bool) -> None:
+        self.tweet_count += count
+        if search:
+            self.search_count += count
+        if self._blipbird:
+            rate = self.search_rate if search else self.COST_PER_TWEET
+            minimum = 0.00030 if search else 0.00020
+            self._page_minimum_adjustment += max(0, minimum - count * rate)
 
     def _check_budget(self) -> bool:
         """检查是否超出预算"""
@@ -146,14 +158,14 @@ class TwitterAPIioCollector:
                 if data.get("error") or data.get("status") in ("failed", "error"):
                     print("  ✗ 搜索请求失败")
                     break
-                tweets = data.get("tweets", [])
-
+                tweets = data.get("tweets")
+                if not isinstance(tweets, list):
+                    break
+                self._record_page(len(tweets), search=True)
                 if not tweets:
                     break
 
                 all_tweets.extend(tweets)
-                self.search_count += len(tweets)
-                self.tweet_count += len(tweets)
 
                 # 获取下一页游标
                 cursor = data.get("next_cursor")
@@ -206,10 +218,12 @@ class TwitterAPIioCollector:
             # 用户推文 API 返回结构: {"data": {"tweets": [...]}}
             # 搜索 API 返回结构: {"tweets": [...]}
             if "data" in data and isinstance(data["data"], dict):
-                tweets = data["data"].get("tweets", [])
+                tweets = data["data"].get("tweets")
             else:
-                tweets = data.get("tweets", [])
-            self.tweet_count += len(tweets)
+                tweets = data.get("tweets")
+            if not isinstance(tweets, list):
+                return []
+            self._record_page(len(tweets), search=False)
 
             return tweets[:max_results]
 
